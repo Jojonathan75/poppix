@@ -7,7 +7,7 @@ import path from 'node:path';
 // ======= À RÉGLER =======
 const BRAND = 'Poppix';                        // nom du site
 const SITE_URL = 'https://poppix.app';  // adresse finale du site, sans / à la fin
-const SOURCE_URL = 'https://github.com/Jojonathan75/bgone';                        // lien du dépôt GitHub public (obligatoire pour la licence AGPL)
+const SOURCE_URL = 'https://github.com/Jojonathan75/poppix';                        // lien du dépôt GitHub public (obligatoire pour la licence AGPL)
 // Ordre d'affichage dans le menu des langues
 const ORDER = ['en', 'es', 'fr', 'de', 'pt', 'it', 'nl', 'ar', 'hi', 'zh', 'ja', 'ko', 'ru', 'tr', 'id'];
 const RTL = new Set(['ar', 'he', 'fa', 'ur']);
@@ -122,7 +122,7 @@ if (pages.length) {
 }
 
 // ads.txt (Google AdSense) : mettre l'identifiant d'éditeur « pub-… » une fois le compte AdSense créé
-const ADSENSE_PUB = '';
+const ADSENSE_PUB = 'pub-8431223760130789';
 fs.writeFileSync('site/ads.txt', ADSENSE_PUB
   ? `google.com, ${ADSENSE_PUB}, DIRECT, f08c47fec0942fa0\n`
   : '# À compléter : google.com, pub-XXXXXXXXXXXXXXXX, DIRECT, f08c47fec0942fa0\n');
@@ -138,3 +138,17 @@ fs.writeFileSync('site/site.webmanifest', JSON.stringify({
     { src: '/assets/icon-512.png', sizes: '512x512', type: 'image/png' },
   ],
 }, null, 2) + '\n');
+
+// ======= Google AdSense : code de validation dans le <head> de toutes les pages =======
+if (ADSENSE_PUB) {
+  const snippet = `<meta name="google-adsense-account" content="ca-${ADSENSE_PUB}">\n<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-${ADSENSE_PUB}" crossorigin="anonymous"></script>\n`;
+  const walkSite = (d) => fs.readdirSync(d, { withFileTypes: true }).flatMap(e => e.isDirectory() ? walkSite(path.join(d, e.name)) : [path.join(d, e.name)]);
+  let n = 0;
+  for (const f of walkSite('site').filter(f => f.endsWith('.html'))) {
+    const h = fs.readFileSync(f, 'utf8');
+    if (h.includes('google-adsense-account') || !h.includes('</head>')) continue;
+    fs.writeFileSync(f, h.replace('</head>', snippet + '</head>'));
+    n++;
+  }
+  console.log(`AdSense ajouté à ${n} pages`);
+}

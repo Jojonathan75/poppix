@@ -1,0 +1,245 @@
+{
+  "_ui": { "guide": "Schritt-für-Schritt-Anleitung:" },
+  "transparent-background": {
+    "name": "Transparenter Hintergrund",
+    "card": "Mach aus jedem Foto ein PNG mit transparentem Hintergrund.",
+    "meta_title": "Hintergrund transparent machen, online und kostenlos (PNG)",
+    "meta_desc": "Mach den Hintergrund jedes Fotos in Sekunden transparent und lade ein sauberes PNG herunter. Kostenlos, ohne Anmeldung, dein Bild verlässt nie dein Gerät.",
+    "eyebrow": "Transparentes PNG erstellen · kostenlos",
+    "h1a": "Mach den Hintergrund",
+    "h1b": "transparent.",
+    "lead": "Lade ein Foto hoch: Die KI stellt das Motiv frei und entfernt alles dahinter. Lade ein PNG mit transparentem Hintergrund herunter, bereit für ein Logo, eine Präsentation oder ein Design.",
+    "intro_h": "Wofür ein transparenter Hintergrund gut ist",
+    "intro": [
+      "Transparenter Hintergrund heißt: Die Pixel rund um das Motiv sind leer statt weiß oder farbig. Auf einer Website, einer Folie oder einem anderen Bild fügt sich das Motiv so natürlich ein, ohne Kasten drumherum.",
+      "Nur manche Formate können Transparenz speichern. PNG ist die sicherste Wahl und funktioniert überall. WEBP behält sie ebenfalls und ist kleiner. JPG kann das nicht: Speicherst du als JPG, wird die leere Fläche weiß gefüllt."
+    ],
+    "uses_h": "Typische Anwendungen",
+    "uses": [
+      ["Logos und Unterschriften", "Entferne den weißen Kasten um ein gescanntes Logo oder eine Unterschrift, damit sie sauber auf Dokumenten und Websites sitzen."],
+      ["Sticker und Designs", "Stelle eine Person, ein Haustier oder einen Gegenstand frei, für Sticker, T-Shirts, Thumbnails oder Posts."],
+      ["Präsentationen", "Setze Produkte oder Porträts auf Folien in jeder Farbe, ohne hässliches Rechteck dahinter."]
+    ],
+    "tips_h": "Tipps für ein sauberes transparentes PNG",
+    "tips": [
+      "Wähle im Download-Fenster PNG (oder WEBP). JPG fügt immer einen weißen Hintergrund hinzu.",
+      "Aktiviere „Auf Motiv zuschneiden“, um leere Ränder um die Freistellung zu entfernen.",
+      "Prüfe die Kanten auf dem Schachbrett: Radieren entfernt Reste, Wiederherstellen holt fehlende Teile zurück.",
+      "Bei Haaren oder Fell sorgt etwas Kantenglättung für ein natürlicheres Ergebnis auf hellem und dunklem Grund."
+    ],
+    "guide_t": "",
+    "faq": [
+      ["Warum ist mein PNG beim Öffnen nicht transparent?", "Manche Bildbetrachter zeigen transparente Flächen weiß oder schwarz an. Öffne die Datei im Browser oder in einem Bildbearbeitungsprogramm, oder lege sie auf einen farbigen Hintergrund."],
+      ["Kann ich ein JPG transparent machen?", "Ja: Lade dein JPG hoch, der Hintergrund wird entfernt, dann lädst du es als PNG oder WEBP herunter. Das JPG-Format selbst kann keine Transparenz speichern."],
+      ["Wie groß darf das Bild sein?", "Downloads gehen bis 2.500 Pixel an der längsten Seite, kostenlos und ohne Wasserzeichen."],
+      ["Funktioniert es mit Logos und Zeichnungen?", "Ja, solange sich das Motiv vom Hintergrund abhebt. Bei einfachen Logos auf einfarbigem Grund ist das Ergebnis meist sofort sauber."]
+    ]
+  },
+  "white-background": {
+    "name": "Weißer Hintergrund",
+    "card": "Stell dein Produkt oder Porträt auf reinweißen Hintergrund.",
+    "meta_title": "Foto mit weißem Hintergrund erstellen, kostenlos online",
+    "meta_desc": "Ersetze jeden Hintergrund mit einem Klick durch reines Weiß. Ideal für Produktfotos, Marktplatz-Angebote und Bewerbungsfotos. Kostenlos, privat, ohne Anmeldung.",
+    "eyebrow": "Weißer Hintergrund automatisch · kostenlos",
+    "h1a": "Sauberer weißer Hintergrund,",
+    "h1b": "mit einem Klick.",
+    "lead": "Lade ein Foto hoch: Der Hintergrund wird entfernt und automatisch durch reines Weiß ersetzt. Perfekt für Angebote, Kataloge und professionelle Profilbilder.",
+    "intro_h": "Warum ein reinweißer Hintergrund",
+    "intro": [
+      "Ein weißer Hintergrund beseitigt Ablenkungen und lenkt die ganze Aufmerksamkeit auf das Produkt oder die Person. Er sorgt außerdem für einen einheitlichen Look im ganzen Katalog, auch wenn die Fotos an verschiedenen Orten entstanden sind.",
+      "Auf weißem Papier zu fotografieren reicht selten: Es wirkt meist grau oder ungleichmäßig. Den Hintergrund zu ersetzen garantiert echtes Weiß (RGB 255, 255, 255), wie es viele Marktplätze für das Hauptbild verlangen."
+    ],
+    "uses_h": "Für wen",
+    "uses": [
+      ["Online-Händler", "Hauptbilder für Marktplätze und Onlineshops, bei denen ein schlichter weißer Hintergrund oft Pflicht ist."],
+      ["Kataloge und Websites", "Ein einheitlicher Look für alle Produkte, ohne Studio oder Lichtzelt."],
+      ["Profilbilder", "Ein neutraler, professioneller Hintergrund für Lebenslauf, LinkedIn oder die Teamseite."]
+    ],
+    "tips_h": "Tipps für einen professionellen weißen Hintergrund",
+    "tips": [
+      "Lade für Marktplätze als JPG herunter: Das Weiß ist vollflächig und die Datei bleibt klein.",
+      "Aktiviere den Schatten für einen natürlichen Look, oder lass ihn aus, wenn die Plattform einen schlichten Hintergrund will.",
+      "Nutze „Auf Motiv zuschneiden“ und achte darauf, dass das Produkt den Großteil des Bildes füllt.",
+      "Bearbeite die Farben nicht zu stark: Käufer erwarten, dass das Produkt wie in echt aussieht."
+    ],
+    "guide_t": "",
+    "faq": [
+      ["Ist das Weiß wirklich reinweiß?", "Ja. Der Hintergrund wird mit #FFFFFF (RGB 255, 255, 255) gefüllt, nicht mit Hellgrau."],
+      ["Kann ich eine andere Farbe nehmen?", "Ja. Im Tab Hintergrund kannst du jede Farbe, einen Verlauf, ein eigenes Bild oder eine weichgezeichnete Version des Originals wählen."],
+      ["Klappt das mit einem Handyfoto?", "Ja. Handyfotos funktionieren sehr gut, solange das Produkt scharf ist und nicht vom Bildrand abgeschnitten wird."],
+      ["Darf ich die Bilder gewerblich nutzen?", "Ja. Du kannst die erstellten Bilder für deinen Shop oder dein Unternehmen nutzen, ohne Wasserzeichen und ohne Gebühren."]
+    ]
+  },
+  "change-background": {
+    "name": "Hintergrund ändern",
+    "card": "Tausche den Hintergrund gegen eine Farbe, einen Verlauf oder ein Foto.",
+    "meta_title": "Hintergrund eines Fotos ändern, online und kostenlos",
+    "meta_desc": "Ersetze den Hintergrund jedes Bildes durch eine Farbe, einen Verlauf oder ein eigenes Foto. Automatisches Freistellen, Pinsel-Retusche und Sofortvorschau. Kostenlos und privat.",
+    "eyebrow": "Bildhintergrund ändern · kostenlos",
+    "h1a": "Hintergrund ändern,",
+    "h1b": "Motiv behalten.",
+    "lead": "Lade ein Foto hoch, das Motiv wird automatisch freigestellt, dann probiere einen neuen Hintergrund: Farbe, Verlauf, Weichzeichnung oder ein eigenes Bild.",
+    "intro_h": "Ein neuer Hintergrund ohne Bildbearbeitungs-Kenntnisse",
+    "intro": [
+      "Früher hieß Hintergrund ändern: mühsame Auswahl in einem Bildbearbeitungsprogramm. Hier übernimmt die KI die Auswahl, und du kannst beliebig viele Hintergründe ausprobieren, bevor du herunterlädst.",
+      "Alles passiert in deinem Browser: Das Foto wird nie hochgeladen, du kannst also auch private Fotos, Passbilder oder noch unveröffentlichte Produkte bedenkenlos bearbeiten."
+    ],
+    "uses_h": "Ideen",
+    "uses": [
+      ["Markenfarben", "Setze alle Produktfotos auf deine Markenfarbe, für einen einheitlichen Shop oder Feed."],
+      ["Neue Kulisse", "Platziere ein Porträt oder Objekt auf einem Foto deiner Wahl: Landschaft, Büro, Textur."],
+      ["Thumbnails und Posts", "Kräftige Verläufe lassen Motive auf YouTube-Thumbnails, Stories und Anzeigen hervorstechen."]
+    ],
+    "tips_h": "Tipps für ein realistisches Ergebnis",
+    "tips": [
+      "Wähle einen Hintergrund, bei dem das Licht von derselben Seite kommt wie bei deinem Motiv.",
+      "Füge den Schatten hinzu, damit das Motiv nicht zu schweben scheint.",
+      "Wirken die Kanten zu hart, erhöhe die Glättung im Tab Retusche ein wenig.",
+      "Gleiche im Tab Verbessern Helligkeit und Wärme des Motivs an den neuen Hintergrund an."
+    ],
+    "guide_t": "",
+    "faq": [
+      ["Kann ich ein eigenes Bild als Hintergrund nehmen?", "Ja. Wähle im Tab Hintergrund „Eigenes Bild“ und eine Datei von deinem Gerät. Sie wird so skaliert, dass sie den Rahmen füllt."],
+      ["Welche Farben gibt es?", "Eine Palette gängiger Farben, eine Farbauswahl für jeden Farbton und mehrere fertige Verläufe."],
+      ["Kann ich zu einem transparenten Hintergrund zurück?", "Ja, jederzeit: Klicke auf das Schachbrett-Feld und lade als PNG herunter."],
+      ["Verändert das die Qualität meines Fotos?", "Nein. Nur der Hintergrund wird ersetzt. Das Motiv behält seine Originalpixel, bis 2.500 Pixel an der längsten Seite."]
+    ]
+  },
+  "blur-background": {
+    "name": "Hintergrund unscharf machen",
+    "card": "Mach den Hintergrund unscharf, wie im Porträtmodus.",
+    "meta_title": "Hintergrund unscharf machen, online und kostenlos",
+    "meta_desc": "Porträtmodus-Look für jedes Foto: Das Motiv bleibt scharf, der Hintergrund wird automatisch weichgezeichnet. Kostenlos, ohne Anmeldung, nichts wird hochgeladen.",
+    "eyebrow": "Hintergrund weichzeichnen · kostenlos",
+    "h1a": "Hintergrund unscharf,",
+    "h1b": "Motiv bleibt scharf.",
+    "lead": "Lade ein Foto hoch: Das Motiv wird erkannt und der Original-Hintergrund automatisch weichgezeichnet, wie im Porträtmodus einer guten Kamera.",
+    "intro_h": "Porträtmodus-Effekt für jedes Foto",
+    "intro": [
+      "Ein unscharfer Hintergrund hebt das Motiv aus einer unruhigen Szene hervor und lenkt den Blick auf das Wesentliche. Kameras erreichen das mit offener Blende; hier findet die KI das Motiv und zeichnet nur weich, was dahinter liegt.",
+      "Da die Unschärfe aus deinem eigenen Foto entsteht, bleiben Farben und Licht der Szene gleich. Das Ergebnis wirkt natürlich, nicht wie eine Fotomontage."
+    ],
+    "uses_h": "Wann es sich lohnt",
+    "uses": [
+      ["Porträts", "Mach aus einem Handyfoto ein Profilbild mit weichem, unscharfem Hintergrund."],
+      ["Unruhige Hintergründe", "Verstecke Unordnung, Passanten oder ein chaotisches Zimmer hinter einem Produkt oder einer Person."],
+      ["Privatsphäre", "Mach den Aufnahmeort weniger erkennbar, bevor du ein Foto teilst."]
+    ],
+    "tips_h": "Tipps für eine natürliche Unschärfe",
+    "tips": [
+      "Fotos, bei denen sich das Motiv gut vom Hintergrund abhebt, liefern das überzeugendste Ergebnis.",
+      "Prüfe Haare und feine Kanten: Wiederherstellen holt Strähnen zurück, Radieren entfernt Hintergrundreste.",
+      "Lade einen unscharfen Hintergrund lieber als JPG oder WEBP herunter: Die Datei ist viel kleiner als ein PNG.",
+      "Mehr Kontrast gewünscht? Kombiniere die Unschärfe mit etwas automatischer Verbesserung."
+    ],
+    "guide_t": "",
+    "faq": [
+      ["Wird die Unschärfe auf dieser Seite automatisch angewendet?", "Ja. Sobald das Motiv freigestellt ist, wird das weichgezeichnete Original als Hintergrund gesetzt. Im Tab Hintergrund kannst du jederzeit wechseln."],
+      ["Kann ich Gesichter oder Gegenstände im Hintergrund unkenntlich machen?", "Der gesamte Hintergrund wird gleichmäßig weichgezeichnet, sodass Personen und Gegenstände hinter dem Motiv schwer erkennbar werden."],
+      ["Funktioniert es mit Gruppenfotos?", "Am besten mit einem Hauptmotiv. Bei mehreren Personen prüfe das Ergebnis und nutze die Pinsel, um Bereiche ein- oder auszuschließen."],
+      ["Wird mein Foto hochgeladen?", "Nein. Freistellung und Weichzeichnung berechnet dein Browser, auf deinem Gerät."]
+    ]
+  },
+  "compress-jpeg": {
+    "name": "JPEG komprimieren",
+    "card": "Verkleinere JPG-Fotos ohne sichtbaren Qualitätsverlust.",
+    "meta_title": "JPEG online komprimieren, kostenlos: JPG verkleinern",
+    "meta_desc": "Verkleinere deine JPG- und JPEG-Fotos um 50 bis 80 % ohne sichtbaren Unterschied. Stapelverarbeitung, Größe ändern, nichts wird hochgeladen. Kostenlos, ohne Anmeldung.",
+    "eyebrow": "JPEG-Kompressor · 100 % im Browser",
+    "h1a": "JPEG-Fotos komprimieren.",
+    "h1b": "Qualität behalten.",
+    "lead": "Zieh eine oder mehrere JPG-Dateien hierher und erhalte in Sekunden viel kleinere Fotos, kodiert mit MozJPEG. Ideal für E-Mails, Formulare mit Größenlimit und schnellere Websites.",
+    "intro_h": "So funktioniert JPEG-Komprimierung",
+    "intro": [
+      "Fotos direkt vom Handy oder von der Kamera sind oft 3 bis 10 MB groß, viel mehr als auf einem Bildschirm nötig. Ein moderner Encoder wie MozJPEG behält, was das Auge sieht, und verwirft den Rest, sodass Dateien oft um die Hälfte oder mehr schrumpfen.",
+      "Der Qualitätsregler steuert den Kompromiss. Zwischen 75 und 85 ist der Unterschied kaum zu sehen, während die Datei um ein Vielfaches kleiner ist. Große Fotos zu verkleinern (zum Beispiel auf 1.920 Pixel) spart noch mehr."
+    ],
+    "uses_h": "Warum JPGs komprimieren",
+    "uses": [
+      ["E-Mail und Messenger", "Verschicke Fotos, die ins Anhang-Limit passen, ohne sie zu zippen."],
+      ["Online-Formulare", "Bleib unter den 1- oder 2-MB-Grenzen von Behördenportalen, Jobbörsen und Bewerbungen."],
+      ["Schnellere Websites", "Kleinere Bilder laden schneller, das hilft Besuchern und dem Ranking."]
+    ],
+    "tips_h": "Tipps",
+    "tips": [
+      "Starte bei Qualität 75 und vergleiche vorher und nachher in der Vergleichsansicht.",
+      "Für eine Website die längste Seite auf 1.920 oder 1.600 Pixel setzen: Das spart am meisten.",
+      "Ein strenges Limit? Senke die Qualität schrittweise, bis die Datei klein genug ist.",
+      "Komprimiere immer vom Original aus: Ein JPG immer wieder neu zu speichern, verschlechtert es nach und nach."
+    ],
+    "guide_t": "",
+    "faq": [
+      ["Wie viel kleiner wird mein JPG?", "Meist 40 bis 80 % bei Handy- und Kamerafotos. Bereits optimierte Bilder schrumpfen weniger; wäre das Ergebnis größer, bleibt das Original erhalten."],
+      ["Was ist der Unterschied zwischen JPG und JPEG?", "Keiner. Es sind zwei Namen für dasselbe Format; „.jpg“ setzte sich durch, weil alte Systeme Dateiendungen auf drei Buchstaben begrenzten."],
+      ["Wird der Aufnahmeort entfernt?", "Ja. EXIF-Metadaten, einschließlich GPS-Standort, werden aus komprimierten Bildern entfernt."]
+    ]
+  },
+  "compress-png": {
+    "name": "PNG komprimieren",
+    "card": "Verkleinere PNG-Dateien und behalte die Transparenz.",
+    "meta_title": "PNG online komprimieren, kostenlos: kleinere PNGs mit Transparenz",
+    "meta_desc": "Verkleinere PNG-Dateien um bis zu 70 % und behalte die Transparenz. Intelligente Farbreduktion und verlustfreie Optimierung im Browser. Kostenlos, ohne Anmeldung.",
+    "eyebrow": "PNG-Kompressor · 100 % im Browser",
+    "h1a": "Kleinere PNG-Dateien,",
+    "h1b": "Transparenz bleibt.",
+    "lead": "Zieh deine PNG-Bilder hierher und verkleinere sie in Sekunden. Transparente Bereiche bleiben transparent, und du entscheidest, wie weit du gehst, von verlustfrei bis stark komprimiert.",
+    "intro_h": "So funktioniert PNG-Komprimierung",
+    "intro": [
+      "PNG ist ein verlustfreies Format: Es speichert jedes Pixel exakt, deshalb sind Screenshots, Logos und transparente Bilder groß. Die größte Ersparnis bringt die Reduzierung auf eine intelligente Palette von 256 Farben oder weniger, was bei Grafiken oft unsichtbar ist.",
+      "Danach wird die Datei mit OxiPNG optimiert, das die Daten neu packt, ohne ein einziges Pixel zu ändern. Ab Qualität 95 wird nur dieser verlustfreie Schritt angewendet."
+    ],
+    "uses_h": "Ideal für",
+    "uses": [
+      ["Screenshots", "Screenshots schrumpfen oft um 60 % oder mehr, ohne sichtbare Veränderung."],
+      ["Logos und Icons", "Flächige Farben lassen sich mit reduzierter Palette sehr gut komprimieren, die Transparenz bleibt."],
+      ["Freistellungen", "Transparente PNGs aus dem Hintergrund-Entferner werden fürs Web deutlich kleiner."]
+    ],
+    "tips_h": "Tipps",
+    "tips": [
+      "Logos und Screenshots: Qualität 55 bis 75 (64 bis 256 Farben) sieht meist identisch aus.",
+      "Fotos mit Verläufen: 256 Farben oder mehr behalten, oder in WEBP umwandeln, um klein zu bleiben.",
+      "Exakt dieselben Pixel nötig? Stell die Qualität auf 95 oder höher für rein verlustfreie Optimierung.",
+      "Für Fotos ohne Transparenz sind JPG oder WEBP immer deutlich kleiner als PNG."
+    ],
+    "guide_t": "",
+    "faq": [
+      ["Bleibt die Transparenz erhalten?", "Ja. Transparente und halbtransparente Pixel bleiben beim Komprimieren zu PNG oder WEBP erhalten."],
+      ["Ist die PNG-Komprimierung verlustfrei?", "Sie kann es sein. Ab Qualität 95 wird das Bild nur neu gepackt und jedes Pixel bleibt identisch. Darunter wird die Farbanzahl reduziert, was viel mehr spart."],
+      ["Warum ist mein PNG immer noch groß?", "PNG ist nicht für Fotos gemacht. Wähle für ein Foto WEBP oder JPG als Ausgabeformat: Die Datei wird oft 5- bis 10-mal kleiner."]
+    ]
+  },
+  "convert-to-webp": {
+    "name": "In WebP umwandeln",
+    "card": "Wandle JPG- und PNG-Bilder in kleine WebP-Dateien um.",
+    "meta_title": "JPG und PNG in WebP umwandeln, online und kostenlos",
+    "meta_desc": "Wandle deine JPG- und PNG-Bilder in Sekunden in WebP um, im Stapel und mit einstellbarer Qualität. Kleinere Dateien für eine schnellere Website. Kostenlos, privat, ohne Anmeldung.",
+    "eyebrow": "WebP-Konverter · 100 % im Browser",
+    "h1a": "Wandle deine Bilder",
+    "h1b": "in WebP um.",
+    "lead": "Zieh JPG-, PNG- oder andere Bilder hierher und erhalte WebP-Dateien, die bei gleicher Bildqualität meist deutlich kleiner sind. Transparenz bleibt erhalten.",
+    "intro_h": "Warum auf WebP umsteigen",
+    "intro": [
+      "WebP ist ein Bildformat, das fürs Web entwickelt wurde. Bei gleicher Bildqualität ist eine WebP-Datei meist etwa 25 bis 35 % kleiner als ein JPG und viel kleiner als ein PNG, und sie unterstützt Transparenz.",
+      "Alle aktuellen Browser zeigen WebP an, und die meisten Homepage-Baukästen und CMS akzeptieren es. Kleinere Bilder bedeuten schnellere Seiten, was Besucher merken und Suchmaschinen berücksichtigen."
+    ],
+    "uses_h": "Gut zu wissen",
+    "uses": [
+      ["Websites und Blogs", "Ersetze große JPG- und PNG-Bilder, um deine Seiten zu beschleunigen."],
+      ["Transparente Bilder", "WebP behält die Transparenz und kann freigestellte PNGs und Logos ersetzen."],
+      ["Stapelumwandlung", "Wandle einen ganzen Ordner auf einmal um und lade alles als ZIP-Datei herunter."]
+    ],
+    "tips_h": "Tipps",
+    "tips": [
+      "Qualität 75 bis 80 ist ein guter Standard für Fotos; bei Bildern mit Text höher gehen.",
+      "Sehr große Fotos gleichzeitig verkleinern, um noch mehr zu sparen.",
+      "Behalte deine Originale: WebP ist ideal zum Veröffentlichen, aber manche ältere Software kann es nicht öffnen.",
+      "Noch kleinere Dateien gewünscht? Probiere AVIF im Formatmenü, das alle aktuellen Browser unterstützen."
+    ],
+    "guide_t": "",
+    "faq": [
+      ["Kann jeder Browser WebP öffnen?", "Ja. Chrome, Edge, Firefox, Safari (seit 2020) und mobile Browser unterstützen WebP."],
+      ["Unterstützt WebP Transparenz?", "Ja. Transparente PNGs behalten nach der Umwandlung in WebP ihren transparenten Hintergrund."],
+      ["Kann ich WebP zurück in JPG oder PNG umwandeln?", "Ja. Zieh die WebP-Datei hierher und wähle JPG oder PNG als Ausgabeformat."]
+    ]
+  }
+}

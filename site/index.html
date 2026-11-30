@@ -3,17 +3,21 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <title>Poppix · Remove image backgrounds for free</title>
+  <title>Remove image backgrounds for free · Poppix</title>
   <meta name="description" content="Remove the background from any photo in one click, refine the cutout with a brush, add a new background and enhance your image. Runs in your browser: your photos never leave your device.">
   <meta name="theme-color" content="#101418">
+  <link rel="canonical" href="https://poppix.app/">
   <link rel="icon" href="favicon.ico" sizes="any">
   <link rel="icon" href="assets/favicon-32.png" type="image/png" sizes="32x32">
   <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
   <link rel="manifest" href="site.webmanifest">
   <link rel="stylesheet" href="assets/styles.css">
-  <meta property="og:title" content="Poppix · Remove image backgrounds for free">
+  <meta property="og:title" content="Remove image backgrounds for free · Poppix">
   <meta property="og:description" content="Remove the background from any photo in one click, refine the cutout with a brush, add a new background and enhance your image. Runs in your browser: your photos never leave your device.">
   <meta property="og:type" content="website">
+  <meta property="og:url" content="https://poppix.app/">
+  <meta property="og:site_name" content="Poppix">
+  <meta name="twitter:card" content="summary_large_image">
   <meta property="og:image" content="https://poppix.app/assets/og-image.png">
   <link rel="alternate" hreflang="en" href="https://poppix.app/">
   <link rel="alternate" hreflang="es" href="https://poppix.app/es/">
@@ -31,11 +35,12 @@
   <link rel="alternate" hreflang="tr" href="https://poppix.app/tr/">
   <link rel="alternate" hreflang="id" href="https://poppix.app/id/">
   <link rel="alternate" hreflang="x-default" href="https://poppix.app/">
-<script>(function(){try{var L=["es","fr","de","pt","it","nl","ar","hi","zh","ja","ko","ru","tr","id"],s=localStorage.getItem('lang');if(s){if(L.indexOf(s)>-1)location.replace(s+'/');return}var p=navigator.languages||[navigator.language||''];for(var i=0;i<p.length;i++){var c=String(p[i]).slice(0,2).toLowerCase();if(c==='en')return;if(L.indexOf(c)>-1){location.replace(c+'/');return}}}catch(e){}})()</script>
+  <script type="application/ld+json">[{"@context":"https://schema.org","@type":"WebApplication","name":"Poppix","url":"https://poppix.app/","applicationCategory":"MultimediaApplication","operatingSystem":"Any","browserRequirements":"Requires JavaScript and WebAssembly","inLanguage":"en","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"description":"Remove the background from any photo in one click, refine the cutout with a brush, add a new background and enhance your image. Runs in your browser: your photos never leave your device."},{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Are my photos uploaded to a server?","acceptedAnswer":{"@type":"Answer","text":"No. Background removal and editing are computed by your browser, on your device. No image is sent or stored by this site."}},{"@type":"Question","name":"Why is the first cutout slower?","acceptedAnswer":{"@type":"Answer","text":"The first time, your browser downloads the AI model (about 30 to 80 MB depending on the quality). It is then cached, and the next cutouts are much faster."}},{"@type":"Question","name":"The result isn't perfect. What can I do?","acceptedAnswer":{"@type":"Answer","text":"Open the Touch up tab: the eraser removes leftover background, the Restore brush brings back parts removed by mistake, and smoothing softens the edges."}},{"@type":"Question","name":"Which formats can I download?","acceptedAnswer":{"@type":"Answer","text":"PNG (with transparency), JPG and WEBP. Choose PNG to keep a transparent background."}},{"@type":"Question","name":"Does it work on my phone?","acceptedAnswer":{"@type":"Answer","text":"Yes, in a recent browser. On phones, the standard quality model is used by default to keep the download small."}}]},{"@context":"https://schema.org","@type":"WebSite","name":"Poppix","url":"https://poppix.app/","inLanguage":"en"},{"@context":"https://schema.org","@type":"Organization","name":"Poppix","url":"https://poppix.app/","logo":"https://poppix.app/assets/icon-512.png"}]</script>
+<script>(function(){try{var L=["es","fr","de","pt","it","nl","ar","hi","zh","ja","ko","ru","tr","id"],s=localStorage.getItem('lang');if(s){if(L.indexOf(s)>-1)location.replace(s+'/');return}var p=navigator.languages||[navigator.language||''];for(var i=0;i<p.length;i++){var c=String(p[i]).slice(0,2).toLowerCase();if(c==='en')return;if(L.indexOf(c)>-1){s=c;location.replace(s+'/');return}}}catch(e){}})()</script>
 <meta name="google-adsense-account" content="ca-pub-8431223760130789">
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8431223760130789" crossorigin="anonymous"></script>
 </head>
-<body>
+<body data-preset="">
   <header class="site-header">
     <a class="brand" href="#top" aria-label="Poppix">
       <img class="brand-logo" src="assets/logo-40.png" srcset="assets/logo-80.png 2x" width="43" height="40" alt="">
@@ -47,7 +52,7 @@
       <a href="#how">How it works</a>
       <a href="#faq">FAQ</a>
     </nav>
-    <label class="lang-select"><span class="sr-only">Language</span><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M3 12h18M12 3c2.5 2.7 3.8 5.7 3.8 9s-1.3 6.3-3.8 9c-2.5-2.7-3.8-5.7-3.8-9S9.5 5.7 12 3z" fill="none" stroke="currentColor" stroke-width="1.8"/></svg><select id="lang" data-base=""><option value="en" selected>English</option><option value="es">Español</option><option value="fr">Français</option><option value="de">Deutsch</option><option value="pt">Português</option><option value="it">Italiano</option><option value="nl">Nederlands</option><option value="ar">العربية</option><option value="hi">हिन्दी</option><option value="zh">简体中文</option><option value="ja">日本語</option><option value="ko">한국어</option><option value="ru">Русский</option><option value="tr">Türkçe</option><option value="id">Bahasa Indonesia</option></select></label>
+    <label class="lang-select"><span class="sr-only">Language</span><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M3 12h18M12 3c2.5 2.7 3.8 5.7 3.8 9s-1.3 6.3-3.8 9c-2.5-2.7-3.8-5.7-3.8-9S9.5 5.7 12 3z" fill="none" stroke="currentColor" stroke-width="1.8"/></svg><select id="lang" data-base="" data-slug="" data-langs="en,es,fr,de,pt,it,nl,ar,hi,zh,ja,ko,ru,tr,id"><option value="en" selected>English</option><option value="es">Español</option><option value="fr">Français</option><option value="de">Deutsch</option><option value="pt">Português</option><option value="it">Italiano</option><option value="nl">Nederlands</option><option value="ar">العربية</option><option value="hi">हिन्दी</option><option value="zh">简体中文</option><option value="ja">日本語</option><option value="ko">한국어</option><option value="ru">Русский</option><option value="tr">Türkçe</option><option value="id">Bahasa Indonesia</option></select></label>
     <button class="btn btn-primary btn-sm header-cta" data-action="pick">Upload a photo</button>
   </header>
 
@@ -110,6 +115,7 @@
       </ol>
     </section>
 
+
     <section class="faq" id="faq">
       <h2 class="section-title">Frequently asked questions</h2>
       <details><summary>Are my photos uploaded to a server?</summary><p>No. Background removal and editing are computed by your browser, on your device. No image is sent or stored by this site.</p></details>
@@ -117,6 +123,20 @@
       <details><summary>The result isn't perfect. What can I do?</summary><p>Open the Touch up tab: the eraser removes leftover background, the Restore brush brings back parts removed by mistake, and smoothing softens the edges.</p></details>
       <details><summary>Which formats can I download?</summary><p>PNG (with transparency), JPG and WEBP. Choose PNG to keep a transparent background.</p></details>
       <details><summary>Does it work on my phone?</summary><p>Yes, in a recent browser. On phones, the standard quality model is used by default to keep the download small.</p></details>
+    </section>
+    <section class="more-tools">
+      <h2 class="section-title">More free tools</h2>
+      <div class="tool-links">
+        <a class="tool-link" href="transparent-background/"><strong>Transparent background</strong><span>Turn any photo into a PNG with a transparent background.</span></a>
+        <a class="tool-link" href="white-background/"><strong>White background</strong><span>Put your product or portrait on a pure white background.</span></a>
+        <a class="tool-link" href="change-background/"><strong>Change background</strong><span>Swap the background for a color, a gradient or another photo.</span></a>
+        <a class="tool-link" href="blur-background/"><strong>Blur background</strong><span>Blur the background of a photo for a portrait-mode look.</span></a>
+        <a class="tool-link" href="compress-image/"><strong>Compress images</strong><span>Shrink JPG, PNG, WEBP and AVIF images, one by one or in batches.</span></a>
+        <a class="tool-link" href="compress-jpeg/"><strong>Compress JPEG</strong><span>Reduce the size of JPG photos without visible quality loss.</span></a>
+        <a class="tool-link" href="compress-png/"><strong>Compress PNG</strong><span>Shrink PNG files and keep transparency.</span></a>
+        <a class="tool-link" href="convert-to-webp/"><strong>Convert to WebP</strong><span>Convert JPG and PNG images to light WebP files.</span></a>
+        <a class="tool-link" href="compress-pdf/"><strong>Compress PDF</strong><span>Make PDF files smaller while keeping the text sharp and selectable.</span></a>
+      </div>
     </section>
   </main>
 

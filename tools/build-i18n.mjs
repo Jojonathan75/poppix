@@ -3,6 +3,7 @@
 // L'anglais est à la racine (site/index.html), les autres langues dans site/<code>/index.html.
 import fs from 'node:fs';
 import path from 'node:path';
+import { LANDINGS, loadLandingTexts, landingLangs, landingSection, faqSection, faqLd, ldScript, moreToolsSection } from './seo.mjs';
 
 // ======= À RÉGLER =======
 const BRAND = 'Poppix';                        // nom du site
@@ -33,42 +34,76 @@ for (const code of ORDER) {
 const esc = (s) => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
 const urlFor = (code) => code === 'en' ? `${SITE_URL}/` : `${SITE_URL}/${code}/`;
 
-const alternates = ORDER.map(c => `  <link rel="alternate" hreflang="${HREFLANG[c] || c}" href="${urlFor(c)}">`).join('\n')
-  + `\n  <link rel="alternate" hreflang="x-default" href="${urlFor('en')}">`;
-
 const nonEn = ORDER.filter(c => c !== 'en');
-const redirect = `<script>(function(){try{var L=${JSON.stringify(nonEn)},s=localStorage.getItem('lang');if(s){if(L.indexOf(s)>-1)location.replace(s+'/');return}var p=navigator.languages||[navigator.language||''];for(var i=0;i<p.length;i++){var c=String(p[i]).slice(0,2).toLowerCase();if(c==='en')return;if(L.indexOf(c)>-1){location.replace(c+'/');return}}}catch(e){}})()</script>`;
+// Redirection de la première visite (page anglaise) vers la langue du navigateur, si la page existe dans cette langue
+const redirectTo = (langs, target) => `<script>(function(){try{var L=${JSON.stringify(langs.filter(c => c !== 'en'))},s=localStorage.getItem('lang');if(s){if(L.indexOf(s)>-1)location.replace(${target});return}var p=navigator.languages||[navigator.language||''];for(var i=0;i<p.length;i++){var c=String(p[i]).slice(0,2).toLowerCase();if(c==='en')return;if(L.indexOf(c)>-1){s=c;location.replace(${target});return}}}catch(e){}})()</script>`;
+const altLinks = (langs, url) => langs.map(c => `  <link rel="alternate" hreflang="${HREFLANG[c] || c}" href="${url(c)}">`).join('\n')
+  + (langs.includes('en') ? `\n  <link rel="alternate" hreflang="x-default" href="${url('en')}">` : '');
 
-for (const code of ORDER) {
+const LTEXTS = loadLandingTexts(ORDER);
+
+// Page de l'éditeur de détourage : accueil (slug vide) ou page d'atterrissage (slug = nom du dossier)
+function renderMain(code, { slug = '', L = null, preset = '', langs = ORDER, guide = null } = {}) {
   const d = { ...en, ...dicts[code] };
-  const base = code === 'en' ? '' : '../';
+  const ui = { ...(LTEXTS.en._ui || {}), ...(LTEXTS[code]._ui || {}) };
+  const base = (code === 'en' ? '' : '../') + (slug ? '../' : '');
+  const home = slug ? '../' : '';
+  const url = (c) => `${SITE_URL}/${c === 'en' ? '' : c + '/'}${slug ? slug + '/' : ''}`;
   const options = ORDER.map(c => `<option value="${c}"${c === code ? ' selected' : ''}>${esc(dicts[c]._name)}</option>`).join('');
-  const langselect = `<label class="lang-select"><span class="sr-only">${esc(d.lang_label)}</span><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M3 12h18M12 3c2.5 2.7 3.8 5.7 3.8 9s-1.3 6.3-3.8 9c-2.5-2.7-3.8-5.7-3.8-9S9.5 5.7 12 3z" fill="none" stroke="currentColor" stroke-width="1.8"/></svg><select id="lang" data-base="${base}">${options}</select></label>`;
+  const langselect = `<label class="lang-select"><span class="sr-only">${esc(d.lang_label)}</span><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M3 12h18M12 3c2.5 2.7 3.8 5.7 3.8 9s-1.3 6.3-3.8 9c-2.5-2.7-3.8-5.7-3.8-9S9.5 5.7 12 3z" fill="none" stroke="currentColor" stroke-width="1.8"/></svg><select id="lang" data-base="${base}" data-slug="${slug}" data-langs="${langs.join(',')}">${options}</select></label>`;
   const jsKeys = Object.fromEntries(Object.entries(d).filter(([k]) => k.startsWith('js_') || k.startsWith('dl_') || k.startsWith('bg_')));
+  const over = L ? {
+    meta_title: L.meta_title, meta_desc: L.meta_desc, hero_eyebrow: L.eyebrow, hero_h1a: L.h1a, hero_h1b: L.h1b, hero_lead: L.lead,
+  } : {};
+  const dd = { ...d, ...over };
+  const faqItems = L ? [...L.faq, [d.q1, d.a1], [d.q2, d.a2]] : [1, 2, 3, 4, 5].map(i => [d[`q${i}`], d[`a${i}`]]);
+  const ld = [
+    { '@context': 'https://schema.org', '@type': 'WebApplication', name: L ? `${BRAND} · ${L.name}` : BRAND, url: url(code), applicationCategory: 'MultimediaApplication', operatingSystem: 'Any', browserRequirements: 'Requires JavaScript and WebAssembly', inLanguage: code, isAccessibleForFree: true, offers: { '@type': 'Offer', price: '0', priceCurrency: 'USD' }, description: dd.meta_desc },
+    faqLd(faqItems),
+  ];
+  if (!slug) ld.push({ '@context': 'https://schema.org', '@type': 'WebSite', name: BRAND, url: url(code), inLanguage: code }, { '@context': 'https://schema.org', '@type': 'Organization', name: BRAND, url: `${SITE_URL}/`, logo: `${SITE_URL}/assets/icon-512.png` });
+  else ld.push({ '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [{ '@type': 'ListItem', position: 1, name: BRAND, item: urlFor(code) }, { '@type': 'ListItem', position: 2, name: L.name, item: url(code) }] });
+  const guideHref = guide && (guide[code] ? base + guide[code] : null);
   const vars = {
-    lang: code, dir: RTL.has(code) ? 'rtl' : 'ltr', brand: esc(BRAND), base, site_url: SITE_URL, guides: base + (code === 'fr' ? 'fr/guides/' : 'guides/'),
-    alternates, redirect: code === 'en' ? redirect : '', langselect,
+    lang: code, dir: RTL.has(code) ? 'rtl' : 'ltr', brand: esc(BRAND), base, home, site_url: SITE_URL, guides: base + (code === 'fr' ? 'fr/guides/' : 'guides/'),
+    canonical: url(code), alternates: altLinks(langs, url), jsonld: ldScript(ld), preset,
+    redirect: code === 'en' ? redirectTo(langs, slug ? `'../'+s+'/${slug}/'` : `s+'/'`) : '', langselect,
+    landing: L ? landingSection(L, ui, guideHref) : '',
+    faq: faqSection(d.faq_title, faqItems),
+    moretools: moreToolsSection({ code, d, texts: LTEXTS, current: slug, rootRel: home, ORDER }),
     i18njson: JSON.stringify(jsKeys).replace(/</g, '\\u003c'),
   };
   const html = tpl.replace(/\{\{(\w+)\}\}/g, (_, k) => {
     if (k in vars) return vars[k];
-    if (k in d) return esc(d[k]);
+    if (k in dd) return esc(dd[k]);
     console.warn(`[${code}] clé inconnue dans le modèle : ${k}`);
     return k;
   });
-  const out = code === 'en' ? 'site/index.html' : `site/${code}/index.html`;
+  const out = `site/${code === 'en' ? '' : code + '/'}${slug ? slug + '/' : ''}index.html`;
   fs.mkdirSync(path.dirname(out), { recursive: true });
   fs.writeFileSync(out, html);
 }
 
+// Accueil dans chaque langue
+for (const code of ORDER) renderMain(code);
+const SITEMAP = [{ url: urlFor, langs: ORDER }];
+
+// Pages d'atterrissage « détourage » (fond transparent, fond blanc…)
+for (const Ld of LANDINGS.filter(l => l.kind === 'bg')) {
+  const langs = landingLangs(LTEXTS, ORDER, Ld.slug);
+  for (const code of langs) renderMain(code, { slug: Ld.slug, L: LTEXTS[code][Ld.slug], preset: Ld.preset, langs, guide: Ld.guide });
+  SITEMAP.push({ url: (c) => `${SITE_URL}/${c === 'en' ? '' : c + '/'}${Ld.slug}/`, langs });
+}
+console.log(`OK : ${LANDINGS.filter(l => l.kind === 'bg').length} pages d'atterrissage « détourage »`);
+
 // Pages des outils (compression d'images, de PDF) : une page par outil et par langue
-const TOOL_PAGES = await import('./build-tools.mjs').then(m => m.buildTools({ ORDER, RTL, HREFLANG, dicts, BRAND, SITE_URL, esc }));
+SITEMAP.push(...await import('./build-tools.mjs').then(m => m.buildTools({ ORDER, RTL, HREFLANG, dicts, BRAND, SITE_URL, esc, LTEXTS })));
 
 // Plan du site pour Google
-const sitemapGroup = (url) => ORDER.map(c => `  <url><loc>${url(c)}</loc>\n${ORDER.map(a => `    <xhtml:link rel="alternate" hreflang="${HREFLANG[a] || a}" href="${url(a)}"/>`).join('\n')}\n  </url>`).join('\n');
+const sitemapGroup = ({ url, langs }) => langs.map(c => `  <url><loc>${url(c)}</loc>\n${langs.map(a => `    <xhtml:link rel="alternate" hreflang="${HREFLANG[a] || a}" href="${url(a)}"/>`).join('\n')}${langs.includes('en') ? `\n    <xhtml:link rel="alternate" hreflang="x-default" href="${url('en')}"/>` : ''}\n  </url>`).join('\n');
 const sitemap = `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
-${[urlFor, ...TOOL_PAGES].map(sitemapGroup).join('\n')}
+${SITEMAP.map(sitemapGroup).join('\n')}
 </urlset>
 `;
 fs.writeFileSync('site/sitemap.xml', sitemap);
@@ -138,6 +173,22 @@ fs.writeFileSync('site/site.webmanifest', JSON.stringify({
     { src: '/assets/icon-512.png', sizes: '512x512', type: 'image/png' },
   ],
 }, null, 2) + '\n');
+
+// ======= Google Search Console et Bing Webmaster Tools =======
+// Inutile si le site est validé par DNS (propriété « Domaine », recommandé avec Cloudflare).
+// Sinon, coller ici le code donné par Google (balise meta « google-site-verification », la partie content="…")
+// et/ou par Bing (balise meta « msvalidate.01 »), puis relancer ce script et pousser.
+const GOOGLE_SITE_VERIFICATION = '';
+const BING_SITE_VERIFICATION = '';
+{
+  const tags = (GOOGLE_SITE_VERIFICATION ? `<meta name="google-site-verification" content="${esc(GOOGLE_SITE_VERIFICATION)}">\n` : '')
+    + (BING_SITE_VERIFICATION ? `<meta name="msvalidate.01" content="${esc(BING_SITE_VERIFICATION)}">\n` : '');
+  if (tags) {
+    const h = fs.readFileSync('site/index.html', 'utf8');
+    fs.writeFileSync('site/index.html', h.replace('</head>', tags + '</head>'));
+    console.log('Balises de vérification Google / Bing ajoutées à la page d\'accueil');
+  }
+}
 
 // ======= Google AdSense : code de validation dans le <head> de toutes les pages =======
 if (ADSENSE_PUB) {

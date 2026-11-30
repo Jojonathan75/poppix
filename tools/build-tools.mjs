@@ -3,31 +3,41 @@
 // Anglais : site/<outil>/index.html ; autres langues : site/<code>/<outil>/index.html
 import fs from 'node:fs';
 import path from 'node:path';
+import { LANDINGS, landingLangs, landingSection, faqSection, faqLd, ldScript, moreToolsSection } from './seo.mjs';
 
 export const TOOLS = [
   { slug: 'compress-image', tpl: 'src/tools/compress-image.html', key: 'ci', nav: 'nav_compress_img', desc: 'tool_img_d' },
   { slug: 'compress-pdf', tpl: 'src/tools/compress-pdf.html', key: 'cp', nav: 'nav_compress_pdf', desc: 'tool_pdf_d' },
 ];
 
-export function buildTools({ ORDER, RTL, HREFLANG, dicts, BRAND, SITE_URL, esc }) {
+export function buildTools({ ORDER, RTL, HREFLANG, dicts, BRAND, SITE_URL, esc, LTEXTS }) {
   const en = dicts.en;
   const nonEn = ORDER.filter(c => c !== 'en');
   const urls = [];
 
-  for (const tool of TOOLS) {
+  // Outils de base + pages d'atterrissage construites sur le compresseur d'images (JPEG, PNG, WebP)
+  const pages = [
+    ...TOOLS.map(t => ({ ...t, langs: ORDER })),
+    ...LANDINGS.filter(l => l.kind === 'ci').map(l => ({ slug: l.slug, tpl: 'src/tools/compress-image.html', key: 'ci', nav: 'nav_compress_img', fmt: l.preset, landing: true, parent: 'compress-image', langs: landingLangs(LTEXTS, ORDER, l.slug) })),
+  ];
+  for (const tool of pages) {
     const tpl = fs.readFileSync(tool.tpl, 'utf8');
+    const langs = tool.langs;
     const urlFor = (code) => code === 'en' ? `${SITE_URL}/${tool.slug}/` : `${SITE_URL}/${code}/${tool.slug}/`;
-    urls.push(urlFor);
-    const alternates = ORDER.map(c => `  <link rel="alternate" hreflang="${HREFLANG[c] || c}" href="${urlFor(c)}">`).join('\n')
-      + `\n  <link rel="alternate" hreflang="x-default" href="${urlFor('en')}">`;
+    urls.push({ url: urlFor, langs });
+    const alternates = langs.map(c => `  <link rel="alternate" hreflang="${HREFLANG[c] || c}" href="${urlFor(c)}">`).join('\n')
+      + (langs.includes('en') ? `\n  <link rel="alternate" hreflang="x-default" href="${urlFor('en')}">` : '');
     // Même logique que la page d'accueil : première visite en anglais → langue du navigateur
-    const redirect = `<script>(function(){try{var L=${JSON.stringify(nonEn)},s=localStorage.getItem('lang');if(s){if(L.indexOf(s)>-1)location.replace('../'+s+'/${tool.slug}/');return}var p=navigator.languages||[navigator.language||''];for(var i=0;i<p.length;i++){var c=String(p[i]).slice(0,2).toLowerCase();if(c==='en')return;if(L.indexOf(c)>-1){location.replace('../'+c+'/${tool.slug}/');return}}}catch(e){}})()</script>`;
+    const redirect = `<script>(function(){try{var L=${JSON.stringify(langs.filter(c => c !== 'en'))},s=localStorage.getItem('lang');if(s){if(L.indexOf(s)>-1)location.replace('../'+s+'/${tool.slug}/');return}var p=navigator.languages||[navigator.language||''];for(var i=0;i<p.length;i++){var c=String(p[i]).slice(0,2).toLowerCase();if(c==='en')return;if(L.indexOf(c)>-1){location.replace('../'+c+'/${tool.slug}/');return}}}catch(e){}})()</script>`;
 
-    for (const code of ORDER) {
-      const d = { ...en, ...dicts[code] };
+    for (const code of langs) {
+      const L = tool.landing ? LTEXTS[code][tool.slug] : null;
+      const ui = { ...(LTEXTS.en._ui || {}), ...(LTEXTS[code]._ui || {}) };
+      const d0 = { ...en, ...dicts[code] };
+      const d = L ? { ...d0, ci_meta_title: L.meta_title, ci_meta_desc: L.meta_desc, ci_eyebrow: L.eyebrow, ci_h1a: L.h1a, ci_h1b: L.h1b, ci_lead: L.lead } : d0;
       const base = code === 'en' ? '../' : '../../';
       const options = ORDER.map(c => `<option value="${c}"${c === code ? ' selected' : ''}>${esc(dicts[c]._name)}</option>`).join('');
-      const langselect = `<label class="lang-select"><span class="sr-only">${esc(d.lang_label)}</span><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M3 12h18M12 3c2.5 2.7 3.8 5.7 3.8 9s-1.3 6.3-3.8 9c-2.5-2.7-3.8-5.7-3.8-9S9.5 5.7 12 3z" fill="none" stroke="currentColor" stroke-width="1.8"/></svg><select id="lang" data-base="${base}" data-slug="${tool.slug}">${options}</select></label>`;
+      const langselect = `<label class="lang-select"><span class="sr-only">${esc(d.lang_label)}</span><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M3 12h18M12 3c2.5 2.7 3.8 5.7 3.8 9s-1.3 6.3-3.8 9c-2.5-2.7-3.8-5.7-3.8-9S9.5 5.7 12 3z" fill="none" stroke="currentColor" stroke-width="1.8"/></svg><select id="lang" data-base="${base}" data-slug="${tool.slug}" data-langs="${langs.join(',')}" data-fallback="${tool.parent || tool.slug}">${options}</select></label>`;
       const link = (slug) => slug ? `../${slug}/` : '../';
       const navItems = [
         ['', d.nav_remove_bg],
@@ -39,17 +49,11 @@ export function buildTools({ ORDER, RTL, HREFLANG, dicts, BRAND, SITE_URL, esc }
       <span class="brand-name">${esc(BRAND)}</span>
     </a>
     <nav class="site-nav tool-nav" aria-label="${esc(d.foot_tools)}">
-${navItems.map(([s, label]) => `      <a href="${link(s)}"${s === tool.slug ? ' aria-current="page"' : ''}>${esc(label)}</a>`).join('\n')}
+${navItems.map(([s, label]) => `      <a href="${link(s)}"${s === (tool.parent || tool.slug) ? ' aria-current="page"' : ''}>${esc(label)}</a>`).join('\n')}
     </nav>
     ${langselect}
   </header>`;
-      const moretools = `    <section class="more-tools">
-      <h2 class="section-title">${esc(d.tools_title)}</h2>
-      <div class="tool-links">
-        <a class="tool-link" href="../"><strong>${esc(d.nav_remove_bg)}</strong><span>${esc(d.tool_bg_d)}</span></a>
-${TOOLS.filter(t => t.slug !== tool.slug).map(t => `        <a class="tool-link" href="../${t.slug}/"><strong>${esc(d[t.nav])}</strong><span>${esc(d[t.desc])}</span></a>`).join('\n')}
-      </div>
-    </section>`;
+      const moretools = moreToolsSection({ code, d, texts: LTEXTS, current: tool.slug, rootRel: '../', ORDER });
       const footer = `  <footer class="site-footer">
     <p>© ${new Date().getFullYear()} ${esc(BRAND)}</p>
     <nav aria-label="${esc(d.foot_tools)}">
@@ -62,16 +66,19 @@ ${navItems.map(([s, label]) => `      <a href="${link(s)}">${esc(label)}</a>`).j
     </nav>
   </footer>`;
       const k = tool.key;
-      const faq = [1, 2, 3, 4].map(i => ({ '@type': 'Question', name: d[`${k}q${i}`], acceptedAnswer: { '@type': 'Answer', text: d[`${k}a${i}`] } }));
-      const jsonld = `  <script type="application/ld+json">${JSON.stringify([
-        { '@context': 'https://schema.org', '@type': 'WebApplication', name: `${BRAND} · ${d[tool.nav]}`, url: urlFor(code), applicationCategory: 'MultimediaApplication', operatingSystem: 'Any', browserRequirements: 'Requires JavaScript and WebAssembly', inLanguage: code, offers: { '@type': 'Offer', price: '0', priceCurrency: 'USD' }, description: d[`${k}_meta_desc`] },
-        { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: faq },
-      ]).replace(/</g, '\\u003c')}</script>`;
+      const faqItems = L ? [...L.faq, [d[`${k}q3`], d[`${k}a3`]]] : [1, 2, 3, 4].map(i => [d[`${k}q${i}`], d[`${k}a${i}`]]);
+      const ld = [
+        { '@context': 'https://schema.org', '@type': 'WebApplication', name: `${BRAND} · ${L ? L.name : d[tool.nav]}`, url: urlFor(code), applicationCategory: 'MultimediaApplication', operatingSystem: 'Any', browserRequirements: 'Requires JavaScript and WebAssembly', inLanguage: code, isAccessibleForFree: true, offers: { '@type': 'Offer', price: '0', priceCurrency: 'USD' }, description: d[`${k}_meta_desc`] },
+        faqLd(faqItems),
+        { '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [{ '@type': 'ListItem', position: 1, name: BRAND, item: `${SITE_URL}/${code === 'en' ? '' : code + '/'}` }, { '@type': 'ListItem', position: 2, name: L ? L.name : d[tool.nav], item: urlFor(code) }] },
+      ];
+      const jsonld = ldScript(ld);
       const jsKeys = Object.fromEntries(Object.entries(d).filter(([key]) => key.startsWith('tj_')));
       const vars = {
         lang: code, dir: RTL.has(code) ? 'rtl' : 'ltr', brand: esc(BRAND), base, site_url: SITE_URL, slug: tool.slug,
         canonical: urlFor(code), alternates, jsonld, redirect: code === 'en' ? redirect : '',
-        header, footer, moretools, i18njson: JSON.stringify(jsKeys).replace(/</g, '\\u003c'),
+        header, footer, moretools, fmt: tool.fmt || '',
+        landing: L ? landingSection(L, ui, null) : '', faq: faqSection(d.faq_title, faqItems), i18njson: JSON.stringify(jsKeys).replace(/</g, '\\u003c'),
       };
       const html = tpl.replace(/\{\{(\w+)\}\}/g, (_, key) => {
         if (key in vars) return vars[key];
@@ -84,6 +91,6 @@ ${navItems.map(([s, label]) => `      <a href="${link(s)}">${esc(label)}</a>`).j
       fs.writeFileSync(out, html);
     }
   }
-  console.log(`OK : ${TOOLS.length} outils × ${ORDER.length} langues`);
+  console.log(`OK : ${pages.length} pages outils (dont ${pages.length - TOOLS.length} pages d'atterrissage)`);
   return urls;
 }

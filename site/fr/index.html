@@ -3,17 +3,21 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <title>Poppix · Supprimer l'arrière-plan d'une image gratuitement</title>
+  <title>Supprimer l'arrière-plan d'une image gratuitement · Poppix</title>
   <meta name="description" content="Supprimez le fond de vos photos en un clic, affinez le détourage au pinceau, changez l'arrière-plan et améliorez l'image. Tout se passe dans votre navigateur : vos photos ne quittent pas votre appareil.">
   <meta name="theme-color" content="#101418">
+  <link rel="canonical" href="https://poppix.app/fr/">
   <link rel="icon" href="../favicon.ico" sizes="any">
   <link rel="icon" href="../assets/favicon-32.png" type="image/png" sizes="32x32">
   <link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
   <link rel="manifest" href="../site.webmanifest">
   <link rel="stylesheet" href="../assets/styles.css">
-  <meta property="og:title" content="Poppix · Supprimer l'arrière-plan d'une image gratuitement">
+  <meta property="og:title" content="Supprimer l'arrière-plan d'une image gratuitement · Poppix">
   <meta property="og:description" content="Supprimez le fond de vos photos en un clic, affinez le détourage au pinceau, changez l'arrière-plan et améliorez l'image. Tout se passe dans votre navigateur : vos photos ne quittent pas votre appareil.">
   <meta property="og:type" content="website">
+  <meta property="og:url" content="https://poppix.app/fr/">
+  <meta property="og:site_name" content="Poppix">
+  <meta name="twitter:card" content="summary_large_image">
   <meta property="og:image" content="https://poppix.app/assets/og-image.png">
   <link rel="alternate" hreflang="en" href="https://poppix.app/">
   <link rel="alternate" hreflang="es" href="https://poppix.app/es/">
@@ -31,11 +35,12 @@
   <link rel="alternate" hreflang="tr" href="https://poppix.app/tr/">
   <link rel="alternate" hreflang="id" href="https://poppix.app/id/">
   <link rel="alternate" hreflang="x-default" href="https://poppix.app/">
+  <script type="application/ld+json">[{"@context":"https://schema.org","@type":"WebApplication","name":"Poppix","url":"https://poppix.app/fr/","applicationCategory":"MultimediaApplication","operatingSystem":"Any","browserRequirements":"Requires JavaScript and WebAssembly","inLanguage":"fr","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"description":"Supprimez le fond de vos photos en un clic, affinez le détourage au pinceau, changez l'arrière-plan et améliorez l'image. Tout se passe dans votre navigateur : vos photos ne quittent pas votre appareil."},{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Mes photos sont-elles envoyées sur un serveur ?","acceptedAnswer":{"@type":"Answer","text":"Non. Le détourage et les retouches sont calculés par votre navigateur, sur votre appareil. Aucune image n'est transmise ni stockée par le site."}},{"@type":"Question","name":"Pourquoi le premier détourage est-il plus long ?","acceptedAnswer":{"@type":"Answer","text":"La première fois, votre navigateur télécharge le modèle d'IA (environ 30 à 80 Mo selon la qualité). Il est ensuite gardé en cache, et les détourages suivants sont bien plus rapides."}},{"@type":"Question","name":"Le résultat n'est pas parfait, que faire ?","acceptedAnswer":{"@type":"Answer","text":"Ouvrez l'onglet Retoucher : la gomme enlève les restes de fond, le pinceau Restaurer fait revenir les parties effacées par erreur, et le lissage adoucit les bords."}},{"@type":"Question","name":"Quels formats puis-je télécharger ?","acceptedAnswer":{"@type":"Answer","text":"PNG (avec transparence), JPG et WEBP. Choisissez PNG pour garder un fond transparent."}},{"@type":"Question","name":"Est-ce que ça marche sur téléphone ?","acceptedAnswer":{"@type":"Answer","text":"Oui, sur un navigateur récent. Sur téléphone, le modèle de qualité standard est utilisé par défaut pour limiter le téléchargement."}}]},{"@context":"https://schema.org","@type":"WebSite","name":"Poppix","url":"https://poppix.app/fr/","inLanguage":"fr"},{"@context":"https://schema.org","@type":"Organization","name":"Poppix","url":"https://poppix.app/","logo":"https://poppix.app/assets/icon-512.png"}]</script>
 
 <meta name="google-adsense-account" content="ca-pub-8431223760130789">
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8431223760130789" crossorigin="anonymous"></script>
 </head>
-<body>
+<body data-preset="">
   <header class="site-header">
     <a class="brand" href="#top" aria-label="Poppix">
       <img class="brand-logo" src="../assets/logo-40.png" srcset="../assets/logo-80.png 2x" width="43" height="40" alt="">
@@ -47,7 +52,7 @@
       <a href="#how">Comment ça marche</a>
       <a href="#faq">FAQ</a>
     </nav>
-    <label class="lang-select"><span class="sr-only">Langue</span><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M3 12h18M12 3c2.5 2.7 3.8 5.7 3.8 9s-1.3 6.3-3.8 9c-2.5-2.7-3.8-5.7-3.8-9S9.5 5.7 12 3z" fill="none" stroke="currentColor" stroke-width="1.8"/></svg><select id="lang" data-base="../"><option value="en">English</option><option value="es">Español</option><option value="fr" selected>Français</option><option value="de">Deutsch</option><option value="pt">Português</option><option value="it">Italiano</option><option value="nl">Nederlands</option><option value="ar">العربية</option><option value="hi">हिन्दी</option><option value="zh">简体中文</option><option value="ja">日本語</option><option value="ko">한국어</option><option value="ru">Русский</option><option value="tr">Türkçe</option><option value="id">Bahasa Indonesia</option></select></label>
+    <label class="lang-select"><span class="sr-only">Langue</span><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M3 12h18M12 3c2.5 2.7 3.8 5.7 3.8 9s-1.3 6.3-3.8 9c-2.5-2.7-3.8-5.7-3.8-9S9.5 5.7 12 3z" fill="none" stroke="currentColor" stroke-width="1.8"/></svg><select id="lang" data-base="../" data-slug="" data-langs="en,es,fr,de,pt,it,nl,ar,hi,zh,ja,ko,ru,tr,id"><option value="en">English</option><option value="es">Español</option><option value="fr" selected>Français</option><option value="de">Deutsch</option><option value="pt">Português</option><option value="it">Italiano</option><option value="nl">Nederlands</option><option value="ar">العربية</option><option value="hi">हिन्दी</option><option value="zh">简体中文</option><option value="ja">日本語</option><option value="ko">한국어</option><option value="ru">Русский</option><option value="tr">Türkçe</option><option value="id">Bahasa Indonesia</option></select></label>
     <button class="btn btn-primary btn-sm header-cta" data-action="pick">Importer une photo</button>
   </header>
 
@@ -110,6 +115,7 @@
       </ol>
     </section>
 
+
     <section class="faq" id="faq">
       <h2 class="section-title">Questions fréquentes</h2>
       <details><summary>Mes photos sont-elles envoyées sur un serveur ?</summary><p>Non. Le détourage et les retouches sont calculés par votre navigateur, sur votre appareil. Aucune image n'est transmise ni stockée par le site.</p></details>
@@ -117,6 +123,20 @@
       <details><summary>Le résultat n'est pas parfait, que faire ?</summary><p>Ouvrez l'onglet Retoucher : la gomme enlève les restes de fond, le pinceau Restaurer fait revenir les parties effacées par erreur, et le lissage adoucit les bords.</p></details>
       <details><summary>Quels formats puis-je télécharger ?</summary><p>PNG (avec transparence), JPG et WEBP. Choisissez PNG pour garder un fond transparent.</p></details>
       <details><summary>Est-ce que ça marche sur téléphone ?</summary><p>Oui, sur un navigateur récent. Sur téléphone, le modèle de qualité standard est utilisé par défaut pour limiter le téléchargement.</p></details>
+    </section>
+    <section class="more-tools">
+      <h2 class="section-title">Autres outils gratuits</h2>
+      <div class="tool-links">
+        <a class="tool-link" href="transparent-background/"><strong>Fond transparent</strong><span>Transformez n'importe quelle photo en PNG à fond transparent.</span></a>
+        <a class="tool-link" href="white-background/"><strong>Fond blanc</strong><span>Mettez votre produit ou votre portrait sur un fond blanc pur.</span></a>
+        <a class="tool-link" href="change-background/"><strong>Changer le fond</strong><span>Remplacez le fond par une couleur, un dégradé ou une autre photo.</span></a>
+        <a class="tool-link" href="blur-background/"><strong>Flouter le fond</strong><span>Floutez l'arrière-plan d'une photo, comme le mode portrait.</span></a>
+        <a class="tool-link" href="compress-image/"><strong>Compresser des images</strong><span>Allégez vos images JPG, PNG, WEBP et AVIF, une par une ou par lots.</span></a>
+        <a class="tool-link" href="compress-jpeg/"><strong>Compresser un JPEG</strong><span>Réduisez le poids de vos photos JPG sans perte visible.</span></a>
+        <a class="tool-link" href="compress-png/"><strong>Compresser un PNG</strong><span>Allégez vos fichiers PNG en gardant la transparence.</span></a>
+        <a class="tool-link" href="convert-to-webp/"><strong>Convertir en WebP</strong><span>Convertissez vos JPG et PNG en fichiers WebP légers.</span></a>
+        <a class="tool-link" href="compress-pdf/"><strong>Compresser un PDF</strong><span>Réduisez le poids de vos PDF en gardant un texte net et sélectionnable.</span></a>
+      </div>
     </section>
   </main>
 

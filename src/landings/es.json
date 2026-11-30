@@ -1,0 +1,245 @@
+{
+  "_ui": { "guide": "Guía paso a paso:" },
+  "transparent-background": {
+    "name": "Fondo transparente",
+    "card": "Convierte cualquier foto en un PNG con fondo transparente.",
+    "meta_title": "Poner fondo transparente a una imagen, gratis (PNG)",
+    "meta_desc": "Haz transparente el fondo de cualquier foto en segundos y descarga un PNG limpio. Gratis, sin registro y tu imagen nunca sale de tu dispositivo.",
+    "eyebrow": "Crear PNG transparente · gratis",
+    "h1a": "Haz el fondo",
+    "h1b": "transparente.",
+    "lead": "Sube una foto: la IA recorta el sujeto y elimina todo lo que hay detrás. Descarga un PNG con fondo transparente, listo para un logo, una presentación o un diseño.",
+    "intro_h": "Para qué sirve un fondo transparente",
+    "intro": [
+      "Un fondo transparente significa que los píxeles alrededor del sujeto están vacíos en lugar de ser blancos o de color. Sobre una web, una diapositiva u otra imagen, el sujeto se integra de forma natural, sin un recuadro alrededor.",
+      "Solo algunos formatos guardan la transparencia. PNG es la opción más segura y funciona en todas partes. WEBP también la conserva y pesa menos. JPG no puede: si guardas en JPG, la zona vacía se rellena de blanco."
+    ],
+    "uses_h": "Usos habituales",
+    "uses": [
+      ["Logos y firmas", "Quita el recuadro blanco de un logo o una firma escaneada para colocarla limpiamente en documentos y webs."],
+      ["Stickers y diseños", "Recorta una persona, una mascota o un objeto para stickers, camisetas, miniaturas o publicaciones."],
+      ["Presentaciones", "Coloca productos o retratos sobre diapositivas de cualquier color, sin un rectángulo feo detrás."]
+    ],
+    "tips_h": "Consejos para un PNG transparente limpio",
+    "tips": [
+      "Elige PNG (o WEBP) en la ventana de descarga. JPG siempre añade un fondo blanco.",
+      "Activa «Recortar al sujeto» para eliminar los márgenes vacíos alrededor del recorte.",
+      "Revisa los bordes sobre el damero: Borrar elimina restos y Restaurar recupera las partes que faltan.",
+      "Para pelo o pelaje, un poco de suavizado de bordes da un resultado más natural sobre fondos claros y oscuros."
+    ],
+    "guide_t": "",
+    "faq": [
+      ["¿Por qué mi PNG no se ve transparente?", "Algunos visores muestran las zonas transparentes en blanco o negro. Abre el archivo en un navegador o un editor, o colócalo sobre un fondo de color para ver la transparencia."],
+      ["¿Se puede hacer transparente un JPG?", "Sí: sube tu JPG, se elimina el fondo y lo descargas en PNG o WEBP. El formato JPG en sí no puede guardar transparencia."],
+      ["¿Cuál es el tamaño máximo?", "Las descargas llegan hasta 2.500 píxeles en el lado más largo, gratis y sin marca de agua."],
+      ["¿Funciona con logos y dibujos?", "Sí, siempre que el sujeto se distinga del fondo. Con logos sencillos sobre fondo liso, el resultado suele quedar limpio a la primera."]
+    ]
+  },
+  "white-background": {
+    "name": "Fondo blanco",
+    "card": "Pon tu producto o tu retrato sobre un fondo blanco puro.",
+    "meta_title": "Poner fondo blanco a una foto, gratis en línea",
+    "meta_desc": "Sustituye cualquier fondo por blanco puro en un clic. Ideal para fotos de producto, anuncios en marketplaces y retratos profesionales. Gratis, privado y sin registro.",
+    "eyebrow": "Fondo blanco automático · gratis",
+    "h1a": "Un fondo blanco limpio,",
+    "h1b": "en un clic.",
+    "lead": "Sube una foto: el fondo se elimina y se sustituye automáticamente por blanco puro. Perfecto para anuncios, catálogos y fotos de perfil profesionales.",
+    "intro_h": "Por qué un fondo blanco puro",
+    "intro": [
+      "Un fondo blanco elimina distracciones y pone toda la atención en el producto o la persona. También da coherencia a todo un catálogo, aunque las fotos se hayan hecho en lugares distintos.",
+      "Fotografiar sobre papel blanco rara vez basta: suele salir gris o irregular. Sustituir el fondo garantiza un blanco real (RGB 255, 255, 255), que es lo que piden muchos marketplaces para la imagen principal."
+    ],
+    "uses_h": "Para quién",
+    "uses": [
+      ["Vendedores en línea", "Imágenes principales para marketplaces y tiendas online, donde a menudo se exige un fondo blanco liso."],
+      ["Catálogos y webs", "Un aspecto uniforme para todos tus productos, sin estudio ni caja de luz."],
+      ["Fotos de perfil", "Un fondo neutro y profesional para el CV, LinkedIn o la página del equipo."]
+    ],
+    "tips_h": "Consejos para un fondo blanco profesional",
+    "tips": [
+      "Descarga en JPG para marketplaces: el blanco es sólido y el archivo pesa poco.",
+      "Activa la sombra para un aspecto natural, o déjala desactivada si la plataforma pide un fondo liso.",
+      "Usa «Recortar al sujeto» y comprueba que el producto ocupa la mayor parte de la imagen.",
+      "No retoques demasiado los colores: el comprador espera recibir el producto tal como lo vio."
+    ],
+    "guide_t": "",
+    "faq": [
+      ["¿El blanco es realmente puro?", "Sí. El fondo se rellena con #FFFFFF (RGB 255, 255, 255), no con un gris claro."],
+      ["¿Puedo usar otro color?", "Sí. En la pestaña Fondo puedes elegir cualquier color, un degradado, tu propia imagen o un desenfoque del original."],
+      ["¿Funciona con una foto del móvil?", "Sí. Las fotos de móvil dan muy buenos resultados, siempre que el producto esté enfocado y no quede cortado por el borde."],
+      ["¿Puedo usarlo con fines comerciales?", "Sí. Puedes usar las imágenes que crees para tu tienda o tu negocio, sin marca de agua ni coste."]
+    ]
+  },
+  "change-background": {
+    "name": "Cambiar fondo",
+    "card": "Cambia el fondo por un color, un degradado u otra foto.",
+    "meta_title": "Cambiar el fondo de una foto en línea, gratis",
+    "meta_desc": "Sustituye el fondo de cualquier imagen por un color, un degradado o tu propia foto. Recorte automático, retoque con pincel y vista previa al instante. Gratis y privado.",
+    "eyebrow": "Cambiar fondo de fotos · gratis",
+    "h1a": "Cambia el fondo,",
+    "h1b": "conserva el sujeto.",
+    "lead": "Sube una foto, el sujeto se recorta automáticamente y luego prueba un fondo nuevo: color liso, degradado, desenfoque o una imagen tuya.",
+    "intro_h": "Un fondo nuevo sin saber editar",
+    "intro": [
+      "Cambiar un fondo exigía selecciones minuciosas en un editor de fotos. Aquí la IA hace la selección por ti y puedes probar tantos fondos como quieras antes de descargar.",
+      "Todo ocurre en tu navegador: la foto nunca se sube, así que puedes editar sin miedo fotos personales, fotos de carné o productos aún no lanzados."
+    ],
+    "uses_h": "Ideas",
+    "uses": [
+      ["Colores de marca", "Pon todas tus fotos de producto sobre el color de tu marca para una tienda o un feed coherente."],
+      ["Nuevo escenario", "Coloca un retrato o un objeto sobre la foto que quieras: un paisaje, una oficina, una textura."],
+      ["Miniaturas y posts", "Los degradados vivos hacen destacar al sujeto en miniaturas de YouTube, stories y anuncios."]
+    ],
+    "tips_h": "Consejos para un resultado realista",
+    "tips": [
+      "Elige un fondo con la luz llegando desde el mismo lado que en tu sujeto.",
+      "Añade la sombra para que el sujeto no parezca flotar.",
+      "Si los bordes se ven demasiado duros, sube un poco el suavizado en la pestaña Retocar.",
+      "Usa la pestaña Mejorar para igualar el brillo y la calidez del sujeto con el fondo nuevo."
+    ],
+    "guide_t": "",
+    "faq": [
+      ["¿Puedo usar mi propia imagen como fondo?", "Sí. En la pestaña Fondo, elige «Mi propia imagen» y selecciona un archivo de tu dispositivo. Se ajusta para llenar el encuadre."],
+      ["¿Qué colores hay disponibles?", "Una paleta de colores habituales, un selector para cualquier tono y varios degradados listos para usar."],
+      ["¿Puedo volver a un fondo transparente?", "Sí, en cualquier momento: pulsa la muestra de damero y descarga en PNG."],
+      ["¿Cambia la calidad de mi foto?", "No. Solo se sustituye el fondo. El sujeto conserva sus píxeles originales, hasta 2.500 píxeles en el lado más largo."]
+    ]
+  },
+  "blur-background": {
+    "name": "Desenfocar fondo",
+    "card": "Desenfoca el fondo de una foto, como el modo retrato.",
+    "meta_title": "Desenfocar el fondo de una foto en línea, gratis",
+    "meta_desc": "Consigue el efecto modo retrato en cualquier foto: el sujeto queda nítido y el fondo se desenfoca automáticamente. Gratis, sin registro y sin subir nada.",
+    "eyebrow": "Desenfoque de fondo · gratis",
+    "h1a": "Desenfoca el fondo,",
+    "h1b": "el sujeto sigue nítido.",
+    "lead": "Sube una foto: el sujeto se detecta y el fondo original se desenfoca automáticamente, como el modo retrato de una buena cámara.",
+    "intro_h": "Efecto modo retrato para cualquier foto",
+    "intro": [
+      "Un fondo desenfocado separa al sujeto de una escena recargada y dirige la mirada a lo importante. Las cámaras lo logran con una gran apertura; aquí la IA encuentra al sujeto y solo desenfoca lo que está detrás.",
+      "Como el desenfoque se crea a partir de tu propia foto, los colores y la luz de la escena se mantienen. El resultado parece natural, no un recorte pegado."
+    ],
+    "uses_h": "Cuándo usarlo",
+    "uses": [
+      ["Retratos", "Convierte una foto del móvil en una foto de perfil con un fondo suave y desenfocado."],
+      ["Fondos recargados", "Oculta el desorden, a los transeúntes o una habitación desordenada detrás de un producto o una persona."],
+      ["Privacidad", "Haz menos reconocible el lugar donde se tomó la foto antes de compartirla."]
+    ],
+    "tips_h": "Consejos para un desenfoque natural",
+    "tips": [
+      "Las fotos en las que el sujeto se separa bien del fondo dan el resultado más convincente.",
+      "Revisa el pelo y los detalles finos: Restaurar recupera mechones y Borrar elimina restos de fondo.",
+      "Descarga en JPG o WEBP un fondo desenfocado: el archivo pesará mucho menos que en PNG.",
+      "¿Quieres más contraste? Combina el desenfoque con un poco de mejora automática."
+    ],
+    "guide_t": "",
+    "faq": [
+      ["¿El desenfoque se aplica automáticamente en esta página?", "Sí. Una vez recortado el sujeto, el original desenfocado se pone como fondo. Puedes cambiar a cualquier otro fondo en la pestaña Fondo."],
+      ["¿Se pueden desenfocar caras u objetos del fondo?", "Todo el fondo se desenfoca por igual, así que las personas y objetos detrás del sujeto se vuelven difíciles de reconocer."],
+      ["¿Funciona con fotos de grupo?", "Funciona mejor con un sujeto principal. Con varias personas, revisa el resultado y usa los pinceles para incluir o excluir partes."],
+      ["¿Se sube mi foto?", "No. El recorte y el desenfoque se calculan en tu navegador, en tu dispositivo."]
+    ]
+  },
+  "compress-jpeg": {
+    "name": "Comprimir JPEG",
+    "card": "Reduce el peso de tus fotos JPG sin pérdida visible.",
+    "meta_title": "Comprimir JPEG en línea, gratis: reducir el peso de un JPG",
+    "meta_desc": "Reduce el peso de tus fotos JPG y JPEG entre un 50 y un 80 % sin diferencia visible. Compresión por lotes, opción de redimensionar, sin subir nada. Gratis y sin registro.",
+    "eyebrow": "Compresor JPEG · 100 % en tu navegador",
+    "h1a": "Comprime tus JPEG.",
+    "h1b": "Conserva la calidad.",
+    "lead": "Suelta uno o varios archivos JPG y obtén fotos mucho más ligeras en segundos, codificadas con MozJPEG. Ideal para el correo, formularios con límite de tamaño y webs más rápidas.",
+    "intro_h": "Cómo funciona la compresión JPEG",
+    "intro": [
+      "Las fotos que salen de un móvil o una cámara suelen pesar de 3 a 10 MB, mucho más de lo necesario en pantalla. Un codificador moderno como MozJPEG conserva lo que ve el ojo y descarta el resto, así que los archivos a menudo se reducen a la mitad o más.",
+      "El control de calidad ajusta el equilibrio. Entre 75 y 85, la diferencia es muy difícil de ver y el archivo es varias veces más ligero. Redimensionar las fotos grandes (por ejemplo a 1.920 píxeles) ahorra todavía más."
+    ],
+    "uses_h": "Por qué comprimir tus JPG",
+    "uses": [
+      ["Correo y mensajería", "Envía fotos que caben en el límite de adjuntos sin comprimirlas en ZIP."],
+      ["Formularios en línea", "Cumple los límites de 1 o 2 MB de trámites, portales de empleo y solicitudes."],
+      ["Webs más rápidas", "Las imágenes ligeras cargan antes, lo que ayuda a los visitantes y al posicionamiento."]
+    ],
+    "tips_h": "Consejos",
+    "tips": [
+      "Empieza con calidad 75 y compara el antes y el después con la vista de comparación.",
+      "Para una web, ajusta el lado más largo a 1.920 o 1.600 píxeles: es el mayor ahorro.",
+      "¿Tienes un límite estricto? Baja la calidad poco a poco hasta que el archivo sea lo bastante ligero.",
+      "Parte siempre del original: guardar un JPG una y otra vez lo degrada poco a poco."
+    ],
+    "guide_t": "",
+    "faq": [
+      ["¿Cuánto se reducirá mi JPG?", "Normalmente entre un 40 y un 80 % en fotos de móvil y cámara. Las imágenes ya optimizadas se reducen menos; si el resultado pesara más, se conserva el original."],
+      ["¿Qué diferencia hay entre JPG y JPEG?", "Ninguna. Son dos nombres del mismo formato; «.jpg» se popularizó porque sistemas antiguos limitaban las extensiones a tres letras."],
+      ["¿Se elimina la ubicación de la foto?", "Sí. Los metadatos EXIF, incluida la ubicación GPS, se eliminan de las imágenes comprimidas."]
+    ]
+  },
+  "compress-png": {
+    "name": "Comprimir PNG",
+    "card": "Reduce el peso de tus PNG conservando la transparencia.",
+    "meta_title": "Comprimir PNG en línea, gratis: PNG más ligero con transparencia",
+    "meta_desc": "Reduce el peso de tus PNG hasta un 70 % conservando la transparencia. Reducción inteligente de colores y optimización sin pérdida, en tu navegador. Gratis y sin registro.",
+    "eyebrow": "Compresor PNG · 100 % en tu navegador",
+    "h1a": "PNG más ligeros,",
+    "h1b": "con transparencia.",
+    "lead": "Suelta tus imágenes PNG y redúcelas en segundos. Las zonas transparentes siguen transparentes y tú eliges hasta dónde llegar, desde sin pérdida hasta compresión fuerte.",
+    "intro_h": "Cómo funciona la compresión PNG",
+    "intro": [
+      "PNG es un formato sin pérdida: guarda cada píxel exactamente, lo que hace pesadas las capturas de pantalla, los logos y las imágenes transparentes. El mayor ahorro viene de reducir el número de colores a una paleta inteligente de 256 o menos, algo que en gráficos suele ser invisible.",
+      "Después, el archivo se optimiza con OxiPNG, que reorganiza los datos sin cambiar un solo píxel. Con calidad 95 o más, solo se aplica este paso sin pérdida."
+    ],
+    "uses_h": "Ideal para",
+    "uses": [
+      ["Capturas de pantalla", "Las capturas suelen reducirse un 60 % o más sin cambios visibles."],
+      ["Logos e iconos", "Los colores planos se comprimen muy bien con una paleta reducida, y se conserva la transparencia."],
+      ["Recortes", "Los PNG transparentes creados con el quitafondos pesan mucho menos para la web."]
+    ],
+    "tips_h": "Consejos",
+    "tips": [
+      "Logos y capturas: una calidad de 55 a 75 (64 a 256 colores) suele verse idéntica.",
+      "Fotos con degradados: mantén 256 colores o más, o convierte a WEBP para que pese poco.",
+      "¿Necesitas exactamente los mismos píxeles? Pon la calidad en 95 o más para una optimización sin pérdida.",
+      "Para fotos sin transparencia, JPG o WEBP siempre pesarán mucho menos que PNG."
+    ],
+    "guide_t": "",
+    "faq": [
+      ["¿Se conserva la transparencia?", "Sí. Los píxeles transparentes y semitransparentes se conservan al comprimir a PNG o WEBP."],
+      ["¿La compresión PNG es sin pérdida?", "Puede serlo. Con calidad 95 o más, la imagen solo se reorganiza y cada píxel queda idéntico. Por debajo, se reduce el número de colores, lo que ahorra mucho más."],
+      ["¿Por qué mi PNG sigue pesando mucho?", "PNG no está pensado para fotos. Para una foto, elige WEBP o JPG como formato de salida: el archivo suele ser de 5 a 10 veces más pequeño."]
+    ]
+  },
+  "convert-to-webp": {
+    "name": "Convertir a WebP",
+    "card": "Convierte imágenes JPG y PNG en archivos WebP ligeros.",
+    "meta_title": "Convertir JPG y PNG a WebP en línea, gratis",
+    "meta_desc": "Convierte tus imágenes JPG y PNG a WebP en segundos, por lotes y con calidad ajustable. Archivos más ligeros para una web más rápida. Gratis, privado y sin registro.",
+    "eyebrow": "Conversor WebP · 100 % en tu navegador",
+    "h1a": "Convierte tus imágenes",
+    "h1b": "a WebP.",
+    "lead": "Suelta imágenes JPG, PNG u otras y obtén archivos WebP normalmente mucho más ligeros con la misma calidad visual. Se conserva la transparencia.",
+    "intro_h": "Por qué pasarse a WebP",
+    "intro": [
+      "WebP es un formato de imagen pensado para la web. Con la misma calidad visual, un archivo WebP suele pesar entre un 25 y un 35 % menos que un JPG, y mucho menos que un PNG, y además admite transparencia.",
+      "Todos los navegadores actuales muestran WebP, y la mayoría de creadores de webs y CMS lo aceptan. Imágenes más ligeras significan páginas más rápidas, algo que notan los visitantes y que los buscadores tienen en cuenta."
+    ],
+    "uses_h": "Bueno saber",
+    "uses": [
+      ["Webs y blogs", "Sustituye los JPG y PNG pesados para acelerar tus páginas."],
+      ["Imágenes transparentes", "WebP conserva la transparencia, así que puede sustituir recortes PNG y logos."],
+      ["Conversión por lotes", "Convierte toda una carpeta de imágenes a la vez y descárgalas en un archivo ZIP."]
+    ],
+    "tips_h": "Consejos",
+    "tips": [
+      "Una calidad de 75 a 80 va bien para fotos; súbela para imágenes con texto.",
+      "Redimensiona las fotos muy grandes a la vez para ahorrar aún más.",
+      "Guarda tus originales: WebP es ideal para publicar, pero algunos programas antiguos no lo abren.",
+      "¿Quieres archivos aún más pequeños? Prueba AVIF en el menú de formatos, compatible con todos los navegadores recientes."
+    ],
+    "guide_t": "",
+    "faq": [
+      ["¿Todos los navegadores abren WebP?", "Sí. Chrome, Edge, Firefox, Safari (desde 2020) y los navegadores móviles admiten WebP."],
+      ["¿WebP admite transparencia?", "Sí. Los PNG transparentes convertidos a WebP conservan su fondo transparente."],
+      ["¿Puedo volver a convertir un WebP a JPG o PNG?", "Sí. Suelta el archivo WebP y elige JPG o PNG como formato de salida."]
+    ]
+  }
+}

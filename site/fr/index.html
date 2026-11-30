@@ -45,7 +45,6 @@
       <a href="compress-image/">Compresser des images</a>
       <a href="compress-pdf/">Compresser un PDF</a>
       <a href="#how">Comment ça marche</a>
-      <a href="#pricing">Tarifs</a>
       <a href="#faq">FAQ</a>
     </nav>
     <label class="lang-select"><span class="sr-only">Langue</span><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M3 12h18M12 3c2.5 2.7 3.8 5.7 3.8 9s-1.3 6.3-3.8 9c-2.5-2.7-3.8-5.7-3.8-9S9.5 5.7 12 3z" fill="none" stroke="currentColor" stroke-width="1.8"/></svg><select id="lang" data-base="../"><option value="en">English</option><option value="es">Español</option><option value="fr" selected>Français</option><option value="de">Deutsch</option><option value="pt">Português</option><option value="it">Italiano</option><option value="nl">Nederlands</option><option value="ar">العربية</option><option value="hi">हिन्दी</option><option value="zh">简体中文</option><option value="ja">日本語</option><option value="ko">한국어</option><option value="ru">Русский</option><option value="tr">Türkçe</option><option value="id">Bahasa Indonesia</option></select></label>
@@ -59,7 +58,7 @@
         <h1>Le fond disparaît.<br><em>Votre sujet reste.</em></h1>
         <p class="lead">Importez une photo : l'arrière-plan est retiré automatiquement. Corrigez les détails au pinceau, posez un nouveau fond, améliorez les couleurs, puis téléchargez.</p>
         <ul class="hero-points">
-          <li>Gratuit en qualité standard</li>
+          <li>100 % gratuit</li>
           <li>Vos photos restent sur votre appareil</li>
           <li>Sans inscription</li>
         </ul>
@@ -111,33 +110,6 @@
       </ol>
     </section>
 
-    <section class="pricing" id="pricing">
-      <h2 class="section-title">Tarifs</h2>
-      <div class="plans">
-        <div class="plan">
-          <h3>Gratuit</h3>
-          <p class="price">0 €</p>
-          <ul>
-            <li>Détourage illimité</li>
-            <li>Retouche, fonds et amélioration</li>
-            <li>Téléchargement jusqu'à 1500 px</li>
-          </ul>
-          <button class="btn btn-ghost" data-action="pick">Commencer</button>
-        </div>
-        <div class="plan plan-hd">
-          <span class="badge">Bientôt</span>
-          <h3>Packs HD</h3>
-          <p class="price">Crédits</p>
-          <ul>
-            <li>Résolution d'origine</li>
-            <li>Agrandissement IA ×2 et ×4</li>
-            <li>1 crédit = 1 image HD, sans abonnement</li>
-          </ul>
-          <button class="btn btn-ghost" data-action="hd-info">En savoir plus</button>
-        </div>
-      </div>
-    </section>
-
     <section class="faq" id="faq">
       <h2 class="section-title">Questions fréquentes</h2>
       <details><summary>Mes photos sont-elles envoyées sur un serveur ?</summary><p>Non. Le détourage et les retouches sont calculés par votre navigateur, sur votre appareil. Aucune image n'est transmise ni stockée par le site.</p></details>
@@ -159,7 +131,6 @@
       <a href="../fr/guides/">Guides</a>
       <a href="../contact.html">Contact</a>
       <a href="../terms.html">CGU</a>
-      <a href="../sales.html">CGV</a>
       <a href="../privacy.html">Confidentialité</a>
       <a href="../cookies.html">Cookies</a>
       <a href="../legal.html">Mentions légales</a>
@@ -288,34 +259,18 @@
       <p class="fmt-note" id="fmt-note"></p>
       <div class="dl-options">
         <button class="dl-opt" value="std" id="dl-std">
-          <strong>Standard</strong>
+          <strong>Télécharger</strong>
           <span id="dl-std-size"></span>
           <em>Gratuit</em>
-        </button>
-        <button class="dl-opt dl-hd" value="hd" id="dl-hd">
-          <strong>HD</strong>
-          <span id="dl-hd-size"></span>
-          <em>Bientôt · crédits</em>
         </button>
       </div>
       <button class="modal-x" value="cancel" aria-label="Fermer">×</button>
     </form>
   </dialog>
 
-  <dialog class="modal" id="hd-modal">
-    <form method="dialog" class="modal-card">
-      <h2>HD : bientôt disponible</h2>
-      <p>Le téléchargement HD vous donnera votre image en résolution d'origine, avec un agrandissement IA ×2 ou ×4 pour l'impression et les grands écrans.</p>
-      <p>Il fonctionnera avec des packs de crédits, sans abonnement : 1 crédit = 1 image HD.</p>
-      <p class="muted">En attendant, le téléchargement standard est gratuit.</p>
-      <button class="btn btn-primary" value="ok">Compris</button>
-      <button class="modal-x" value="cancel" aria-label="Fermer">×</button>
-    </form>
-  </dialog>
-
   <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
 
-  <script type="application/json" id="i18n">{"bg_color":"Couleur","bg_gradients":"Dégradés","bg_image":"Image","bg_blur":"Flouter l'original","bg_own":"Ma propre image","bg_shadow":"Ombre portée sous le sujet","bg_transparent":"Transparent","bg_custom":"Couleur personnalisée","dl_format":"Format","dl_crop":"Recadrer sur le sujet","dl_std":"Standard","dl_free":"Gratuit","dl_hd_soon":"Bientôt · crédits","dl_upto":"jusqu'à {w} × {h} px","dl_jpg_note":"Le JPG ne gère pas la transparence : le fond sera blanc.","dl_png_note":"Fond transparent conservé.","js_preparing":"Préparation de l'IA…","js_download_once":"Téléchargement unique : {a} / {b} Mo","js_removing":"Détourage en cours…","js_analyzing":"Analyse de l'image","js_edges":"Finition des contours","js_starting":"Démarrage du moteur","js_not_image":"Ce fichier n'est pas une image.","js_cant_read":"Impossible de lire cette image. Essayez en JPG ou PNG (les photos HEIC d'iPhone ne sont pas lues par tous les navigateurs).","js_done":"Arrière-plan supprimé en {s} s","js_failed":"Le détourage a échoué : {e}. Essayez un navigateur récent (Chrome, Edge, Firefox, Safari).","js_enhanced":"Amélioration automatique appliquée","js_export_fail":"Export impossible dans ce navigateur.","js_downloaded":"Image téléchargée ({w} × {h} px)","js_mask_reset":"Détourage automatique rétabli","js_bg_fail":"Impossible de lire cette image de fond."}</script>
+  <script type="application/json" id="i18n">{"bg_color":"Couleur","bg_gradients":"Dégradés","bg_image":"Image","bg_blur":"Flouter l'original","bg_own":"Ma propre image","bg_shadow":"Ombre portée sous le sujet","bg_transparent":"Transparent","bg_custom":"Couleur personnalisée","dl_format":"Format","dl_crop":"Recadrer sur le sujet","dl_free":"Gratuit","dl_jpg_note":"Le JPG ne gère pas la transparence : le fond sera blanc.","dl_png_note":"Fond transparent conservé.","js_preparing":"Préparation de l'IA…","js_download_once":"Téléchargement unique : {a} / {b} Mo","js_removing":"Détourage en cours…","js_analyzing":"Analyse de l'image","js_edges":"Finition des contours","js_starting":"Démarrage du moteur","js_not_image":"Ce fichier n'est pas une image.","js_cant_read":"Impossible de lire cette image. Essayez en JPG ou PNG (les photos HEIC d'iPhone ne sont pas lues par tous les navigateurs).","js_done":"Arrière-plan supprimé en {s} s","js_failed":"Le détourage a échoué : {e}. Essayez un navigateur récent (Chrome, Edge, Firefox, Safari).","js_enhanced":"Amélioration automatique appliquée","js_export_fail":"Export impossible dans ce navigateur.","js_downloaded":"Image téléchargée ({w} × {h} px)","js_mask_reset":"Détourage automatique rétabli","js_bg_fail":"Impossible de lire cette image de fond."}</script>
   <script type="module" src="../assets/app.js"></script>
 </body>
 </html>

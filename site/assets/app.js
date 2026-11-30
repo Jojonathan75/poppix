@@ -3,7 +3,7 @@
 
 const MODEL_PRO = 'isnet', MODEL_FAST = 'isnet-q8';
 const WORK_MAX = 2500;   // taille max (px, côté le plus long) de travail dans l'éditeur
-const STD_MAX = 1500;    // taille max du téléchargement gratuit
+const STD_MAX = WORK_MAX; // taille max du téléchargement (gratuit, sans autre limite)
 const UNDO_LIMIT = 20;
 
 const $ = (s, r = document) => r.querySelector(s);
@@ -745,10 +745,6 @@ function updateDlInfo() {
   const crop = $('#crop').checked ? subjectBBox() : null;
   const { w, h } = exportSize(crop);
   $('#dl-std-size').textContent = `${w} × ${h} px`;
-  const k = crop ? S.fullW / S.W : 1;
-  $('#dl-hd-size').textContent = crop
-    ? t('dl_upto', { w: Math.round(crop.w * k * 4), h: Math.round(crop.h * k * 4) })
-    : t('dl_upto', { w: S.fullW * 4, h: S.fullH * 4 });
   const transparent = S.bg.type === 'none';
   $('#fmt-note').textContent = fmt === 'jpg' && transparent
     ? t('dl_jpg_note')
@@ -806,7 +802,6 @@ document.addEventListener('click', (e) => {
       if (S.autoAlpha) { pushUndo(); writeAlpha(S.mask, S.autoAlpha); resetRefineUI(); render(); toast(t('js_mask_reset')); }
       break;
     case 'rerun-precise': segment(MODEL_PRO); break;
-    case 'hd-info': $('#hd-modal').showModal(); break;
   }
 });
 
@@ -857,11 +852,6 @@ $('#dl-std').addEventListener('click', (e) => {
   e.preventDefault();
   $('#dl-modal').close();
   download($('input[name=fmt]:checked').value, $('#crop').checked);
-});
-$('#dl-hd').addEventListener('click', (e) => {
-  e.preventDefault();
-  $('#dl-modal').close();
-  $('#hd-modal').showModal();
 });
 
 // Clavier

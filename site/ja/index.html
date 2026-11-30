@@ -45,7 +45,6 @@
       <a href="compress-image/">画像を圧縮</a>
       <a href="compress-pdf/">PDFを圧縮</a>
       <a href="#how">使い方</a>
-      <a href="#pricing">料金</a>
       <a href="#faq">よくある質問</a>
     </nav>
     <label class="lang-select"><span class="sr-only">言語</span><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M3 12h18M12 3c2.5 2.7 3.8 5.7 3.8 9s-1.3 6.3-3.8 9c-2.5-2.7-3.8-5.7-3.8-9S9.5 5.7 12 3z" fill="none" stroke="currentColor" stroke-width="1.8"/></svg><select id="lang" data-base="../"><option value="en">English</option><option value="es">Español</option><option value="fr">Français</option><option value="de">Deutsch</option><option value="pt">Português</option><option value="it">Italiano</option><option value="nl">Nederlands</option><option value="ar">العربية</option><option value="hi">हिन्दी</option><option value="zh">简体中文</option><option value="ja" selected>日本語</option><option value="ko">한국어</option><option value="ru">Русский</option><option value="tr">Türkçe</option><option value="id">Bahasa Indonesia</option></select></label>
@@ -59,7 +58,7 @@
         <h1>背景は消える。<br><em>被写体は残る。</em></h1>
         <p class="lead">写真をアップロードすると背景が自動で削除されます。ブラシで細部を整え、新しい背景を選び、色を補正してダウンロード。</p>
         <ul class="hero-points">
-          <li>標準画質は無料</li>
+          <li>完全無料</li>
           <li>写真は端末から出ません</li>
           <li>登録不要</li>
         </ul>
@@ -111,33 +110,6 @@
       </ol>
     </section>
 
-    <section class="pricing" id="pricing">
-      <h2 class="section-title">料金</h2>
-      <div class="plans">
-        <div class="plan">
-          <h3>無料</h3>
-          <p class="price">¥0</p>
-          <ul>
-            <li>背景削除は無制限</li>
-            <li>修正、背景、画質補正</li>
-            <li>最大1500pxでダウンロード</li>
-          </ul>
-          <button class="btn btn-ghost" data-action="pick">はじめる</button>
-        </div>
-        <div class="plan plan-hd">
-          <span class="badge">近日公開</span>
-          <h3>HDパック</h3>
-          <p class="price">クレジット</p>
-          <ul>
-            <li>元の解像度</li>
-            <li>AIで2倍・4倍に拡大</li>
-            <li>1クレジット＝HD画像1枚、サブスクなし</li>
-          </ul>
-          <button class="btn btn-ghost" data-action="hd-info">詳しく見る</button>
-        </div>
-      </div>
-    </section>
-
     <section class="faq" id="faq">
       <h2 class="section-title">よくある質問</h2>
       <details><summary>写真はサーバーにアップロードされますか？</summary><p>いいえ。背景削除と編集はお使いの端末のブラウザで処理されます。このサイトが画像を送信・保存することはありません。</p></details>
@@ -159,7 +131,6 @@
       <a href="../guides/">ガイド</a>
       <a href="../contact.html">お問い合わせ</a>
       <a href="../terms.html">利用規約</a>
-      <a href="../sales.html">販売条件</a>
       <a href="../privacy.html">プライバシー</a>
       <a href="../cookies.html">Cookie</a>
       <a href="../legal.html">法的情報</a>
@@ -288,34 +259,18 @@
       <p class="fmt-note" id="fmt-note"></p>
       <div class="dl-options">
         <button class="dl-opt" value="std" id="dl-std">
-          <strong>標準</strong>
+          <strong>ダウンロード</strong>
           <span id="dl-std-size"></span>
           <em>無料</em>
-        </button>
-        <button class="dl-opt dl-hd" value="hd" id="dl-hd">
-          <strong>HD</strong>
-          <span id="dl-hd-size"></span>
-          <em>近日公開 · クレジット</em>
         </button>
       </div>
       <button class="modal-x" value="cancel" aria-label="閉じる">×</button>
     </form>
   </dialog>
 
-  <dialog class="modal" id="hd-modal">
-    <form method="dialog" class="modal-card">
-      <h2>HD：近日公開</h2>
-      <p>HDダウンロードでは元の解像度で画像を取得でき、印刷や大画面向けにAIで2倍・4倍に拡大できます。</p>
-      <p>クレジットパック制で、サブスクはありません：1クレジット＝HD画像1枚。</p>
-      <p class="muted">それまでは標準ダウンロードを無料でご利用いただけます。</p>
-      <button class="btn btn-primary" value="ok">OK</button>
-      <button class="modal-x" value="cancel" aria-label="閉じる">×</button>
-    </form>
-  </dialog>
-
   <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
 
-  <script type="application/json" id="i18n">{"bg_color":"カラー","bg_gradients":"グラデーション","bg_image":"画像","bg_blur":"元画像をぼかす","bg_own":"自分の画像","bg_shadow":"被写体の下に影","bg_transparent":"透明","bg_custom":"カスタムカラー","dl_format":"形式","dl_crop":"被写体に合わせてトリミング","dl_std":"標準","dl_free":"無料","dl_hd_soon":"近日公開 · クレジット","dl_upto":"最大 {w} × {h} px","dl_jpg_note":"JPGは透過に対応していないため、背景は白になります。","dl_png_note":"透明な背景を保持します。","js_preparing":"AIを準備中…","js_download_once":"初回のみのダウンロード：{a} / {b} MB","js_removing":"背景を削除中…","js_analyzing":"画像を解析中","js_edges":"輪郭を仕上げ中","js_starting":"エンジンを起動中","js_not_image":"このファイルは画像ではありません。","js_cant_read":"この画像を読み込めません。JPGまたはPNGをお試しください（iPhoneのHEIC写真は一部のブラウザで非対応です）。","js_done":"{s}秒で背景を削除しました","js_failed":"背景を削除できませんでした：{e}。最新のブラウザ（Chrome、Edge、Firefox、Safari）をお試しください。","js_enhanced":"自動補正を適用しました","js_export_fail":"このブラウザでは書き出しできません。","js_downloaded":"画像をダウンロードしました（{w} × {h} px）","js_mask_reset":"自動切り抜きに戻しました","js_bg_fail":"この背景画像を読み込めません。"}</script>
+  <script type="application/json" id="i18n">{"bg_color":"カラー","bg_gradients":"グラデーション","bg_image":"画像","bg_blur":"元画像をぼかす","bg_own":"自分の画像","bg_shadow":"被写体の下に影","bg_transparent":"透明","bg_custom":"カスタムカラー","dl_format":"形式","dl_crop":"被写体に合わせてトリミング","dl_free":"無料","dl_jpg_note":"JPGは透過に対応していないため、背景は白になります。","dl_png_note":"透明な背景を保持します。","js_preparing":"AIを準備中…","js_download_once":"初回のみのダウンロード：{a} / {b} MB","js_removing":"背景を削除中…","js_analyzing":"画像を解析中","js_edges":"輪郭を仕上げ中","js_starting":"エンジンを起動中","js_not_image":"このファイルは画像ではありません。","js_cant_read":"この画像を読み込めません。JPGまたはPNGをお試しください（iPhoneのHEIC写真は一部のブラウザで非対応です）。","js_done":"{s}秒で背景を削除しました","js_failed":"背景を削除できませんでした：{e}。最新のブラウザ（Chrome、Edge、Firefox、Safari）をお試しください。","js_enhanced":"自動補正を適用しました","js_export_fail":"このブラウザでは書き出しできません。","js_downloaded":"画像をダウンロードしました（{w} × {h} px）","js_mask_reset":"自動切り抜きに戻しました","js_bg_fail":"この背景画像を読み込めません。"}</script>
   <script type="module" src="../assets/app.js"></script>
 </body>
 </html>

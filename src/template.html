@@ -28,7 +28,6 @@
       <a href="compress-image/">{{nav_compress_img}}</a>
       <a href="compress-pdf/">{{nav_compress_pdf}}</a>
       <a href="#how">{{nav_how}}</a>
-      <a href="#pricing">{{nav_pricing}}</a>
       <a href="#faq">{{nav_faq}}</a>
     </nav>
     {{langselect}}
@@ -94,33 +93,6 @@
       </ol>
     </section>
 
-    <section class="pricing" id="pricing">
-      <h2 class="section-title">{{nav_pricing}}</h2>
-      <div class="plans">
-        <div class="plan">
-          <h3>{{plan_free}}</h3>
-          <p class="price">{{plan_free_price}}</p>
-          <ul>
-            <li>{{plan_free_1}}</li>
-            <li>{{plan_free_2}}</li>
-            <li>{{plan_free_3}}</li>
-          </ul>
-          <button class="btn btn-ghost" data-action="pick">{{plan_free_cta}}</button>
-        </div>
-        <div class="plan plan-hd">
-          <span class="badge">{{soon}}</span>
-          <h3>{{plan_hd}}</h3>
-          <p class="price">{{plan_hd_price}}</p>
-          <ul>
-            <li>{{plan_hd_1}}</li>
-            <li>{{plan_hd_2}}</li>
-            <li>{{plan_hd_3}}</li>
-          </ul>
-          <button class="btn btn-ghost" data-action="hd-info">{{plan_hd_cta}}</button>
-        </div>
-      </div>
-    </section>
-
     <section class="faq" id="faq">
       <h2 class="section-title">{{faq_title}}</h2>
       <details><summary>{{q1}}</summary><p>{{a1}}</p></details>
@@ -142,7 +114,6 @@
       <a href="{{guides}}">{{foot_guides}}</a>
       <a href="{{base}}contact.html">{{foot_contact}}</a>
       <a href="{{base}}terms.html">{{foot_terms}}</a>
-      <a href="{{base}}sales.html">{{foot_sales}}</a>
       <a href="{{base}}privacy.html">{{foot_privacy}}</a>
       <a href="{{base}}cookies.html">{{foot_cookies}}</a>
       <a href="{{base}}legal.html">{{foot_legal}}</a>
@@ -271,27 +242,11 @@
       <p class="fmt-note" id="fmt-note"></p>
       <div class="dl-options">
         <button class="dl-opt" value="std" id="dl-std">
-          <strong>{{dl_std}}</strong>
+          <strong>{{ed_download}}</strong>
           <span id="dl-std-size"></span>
           <em>{{dl_free}}</em>
         </button>
-        <button class="dl-opt dl-hd" value="hd" id="dl-hd">
-          <strong>HD</strong>
-          <span id="dl-hd-size"></span>
-          <em>{{dl_hd_soon}}</em>
-        </button>
       </div>
-      <button class="modal-x" value="cancel" aria-label="{{close}}">×</button>
-    </form>
-  </dialog>
-
-  <dialog class="modal" id="hd-modal">
-    <form method="dialog" class="modal-card">
-      <h2>{{hd_title}}</h2>
-      <p>{{hd_p1}}</p>
-      <p>{{hd_p2}}</p>
-      <p class="muted">{{hd_p3}}</p>
-      <button class="btn btn-primary" value="ok">{{hd_ok}}</button>
       <button class="modal-x" value="cancel" aria-label="{{close}}">×</button>
     </form>
   </dialog>

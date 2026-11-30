@@ -45,7 +45,6 @@
       <a href="compress-image/">इमेज कंप्रेस करें</a>
       <a href="compress-pdf/">PDF कंप्रेस करें</a>
       <a href="#how">यह कैसे काम करता है</a>
-      <a href="#pricing">कीमतें</a>
       <a href="#faq">सवाल-जवाब</a>
     </nav>
     <label class="lang-select"><span class="sr-only">भाषा</span><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M3 12h18M12 3c2.5 2.7 3.8 5.7 3.8 9s-1.3 6.3-3.8 9c-2.5-2.7-3.8-5.7-3.8-9S9.5 5.7 12 3z" fill="none" stroke="currentColor" stroke-width="1.8"/></svg><select id="lang" data-base="../"><option value="en">English</option><option value="es">Español</option><option value="fr">Français</option><option value="de">Deutsch</option><option value="pt">Português</option><option value="it">Italiano</option><option value="nl">Nederlands</option><option value="ar">العربية</option><option value="hi" selected>हिन्दी</option><option value="zh">简体中文</option><option value="ja">日本語</option><option value="ko">한국어</option><option value="ru">Русский</option><option value="tr">Türkçe</option><option value="id">Bahasa Indonesia</option></select></label>
@@ -59,7 +58,7 @@
         <h1>बैकग्राउंड गायब।<br><em>आपका सब्जेक्ट बरकरार।</em></h1>
         <p class="lead">फ़ोटो अपलोड करें और बैकग्राउंड अपने-आप हट जाएगा। ब्रश से बारीकियाँ ठीक करें, नया बैकग्राउंड लगाएँ, रंग निखारें और डाउनलोड करें।</p>
         <ul class="hero-points">
-          <li>स्टैंडर्ड क्वालिटी में मुफ़्त</li>
+          <li>100% मुफ़्त</li>
           <li>आपकी फ़ोटो आपके डिवाइस पर ही रहती हैं</li>
           <li>साइन-अप की ज़रूरत नहीं</li>
         </ul>
@@ -111,33 +110,6 @@
       </ol>
     </section>
 
-    <section class="pricing" id="pricing">
-      <h2 class="section-title">कीमतें</h2>
-      <div class="plans">
-        <div class="plan">
-          <h3>मुफ़्त</h3>
-          <p class="price">₹0</p>
-          <ul>
-            <li>असीमित बैकग्राउंड रिमूवल</li>
-            <li>टच-अप, बैकग्राउंड और सुधार</li>
-            <li>1500 px तक डाउनलोड</li>
-          </ul>
-          <button class="btn btn-ghost" data-action="pick">शुरू करें</button>
-        </div>
-        <div class="plan plan-hd">
-          <span class="badge">जल्द आ रहा है</span>
-          <h3>HD पैक</h3>
-          <p class="price">क्रेडिट</p>
-          <ul>
-            <li>ओरिजिनल रिज़ॉल्यूशन</li>
-            <li>AI से ×2 और ×4 बड़ा करें</li>
-            <li>1 क्रेडिट = 1 HD इमेज, कोई सब्सक्रिप्शन नहीं</li>
-          </ul>
-          <button class="btn btn-ghost" data-action="hd-info">और जानें</button>
-        </div>
-      </div>
-    </section>
-
     <section class="faq" id="faq">
       <h2 class="section-title">अक्सर पूछे जाने वाले सवाल</h2>
       <details><summary>क्या मेरी फ़ोटो किसी सर्वर पर अपलोड होती हैं?</summary><p>नहीं। बैकग्राउंड हटाना और एडिटिंग आपके ब्राउज़र में, आपके डिवाइस पर होती है। यह साइट कोई इमेज न भेजती है, न सेव करती है।</p></details>
@@ -159,7 +131,6 @@
       <a href="../guides/">गाइड</a>
       <a href="../contact.html">संपर्क</a>
       <a href="../terms.html">उपयोग की शर्तें</a>
-      <a href="../sales.html">बिक्री की शर्तें</a>
       <a href="../privacy.html">प्राइवेसी</a>
       <a href="../cookies.html">कुकीज़</a>
       <a href="../legal.html">कानूनी जानकारी</a>
@@ -288,34 +259,18 @@
       <p class="fmt-note" id="fmt-note"></p>
       <div class="dl-options">
         <button class="dl-opt" value="std" id="dl-std">
-          <strong>स्टैंडर्ड</strong>
+          <strong>डाउनलोड</strong>
           <span id="dl-std-size"></span>
           <em>मुफ़्त</em>
-        </button>
-        <button class="dl-opt dl-hd" value="hd" id="dl-hd">
-          <strong>HD</strong>
-          <span id="dl-hd-size"></span>
-          <em>जल्द · क्रेडिट</em>
         </button>
       </div>
       <button class="modal-x" value="cancel" aria-label="बंद करें">×</button>
     </form>
   </dialog>
 
-  <dialog class="modal" id="hd-modal">
-    <form method="dialog" class="modal-card">
-      <h2>HD: जल्द आ रहा है</h2>
-      <p>HD डाउनलोड आपको ओरिजिनल रिज़ॉल्यूशन में इमेज देगा, प्रिंट और बड़ी स्क्रीन के लिए AI से ×2 या ×4 बड़ा करके।</p>
-      <p>यह क्रेडिट पैक से चलेगा, कोई सब्सक्रिप्शन नहीं: 1 क्रेडिट = 1 HD इमेज।</p>
-      <p class="muted">तब तक स्टैंडर्ड डाउनलोड मुफ़्त है।</p>
-      <button class="btn btn-primary" value="ok">समझ गया</button>
-      <button class="modal-x" value="cancel" aria-label="बंद करें">×</button>
-    </form>
-  </dialog>
-
   <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
 
-  <script type="application/json" id="i18n">{"bg_color":"रंग","bg_gradients":"ग्रेडिएंट","bg_image":"इमेज","bg_blur":"ओरिजिनल धुंधला करें","bg_own":"मेरी अपनी इमेज","bg_shadow":"सब्जेक्ट के नीचे परछाईं","bg_transparent":"ट्रांसपेरेंट","bg_custom":"अपना रंग","dl_format":"फ़ॉर्मैट","dl_crop":"सब्जेक्ट के अनुसार क्रॉप करें","dl_std":"स्टैंडर्ड","dl_free":"मुफ़्त","dl_hd_soon":"जल्द · क्रेडिट","dl_upto":"{w} × {h} px तक","dl_jpg_note":"JPG ट्रांसपेरेंसी सपोर्ट नहीं करता: बैकग्राउंड सफ़ेद होगा।","dl_png_note":"ट्रांसपेरेंट बैकग्राउंड बना रहेगा।","js_preparing":"AI तैयार हो रहा है…","js_download_once":"एक बार का डाउनलोड: {a} / {b} MB","js_removing":"बैकग्राउंड हटाया जा रहा है…","js_analyzing":"इमेज का विश्लेषण","js_edges":"किनारों को निखारा जा रहा है","js_starting":"इंजन शुरू हो रहा है","js_not_image":"यह फ़ाइल इमेज नहीं है।","js_cant_read":"यह इमेज पढ़ी नहीं जा सकी। JPG या PNG आज़माएँ (iPhone की HEIC फ़ोटो हर ब्राउज़र में नहीं चलतीं)।","js_done":"{s} सेकंड में बैकग्राउंड हटाया गया","js_failed":"बैकग्राउंड हटाना विफल रहा: {e}। कोई नया ब्राउज़र आज़माएँ (Chrome, Edge, Firefox, Safari)।","js_enhanced":"ऑटो सुधार लागू हुआ","js_export_fail":"इस ब्राउज़र में एक्सपोर्ट संभव नहीं है।","js_downloaded":"इमेज डाउनलोड हुई ({w} × {h} px)","js_mask_reset":"ऑटोमैटिक कटआउट वापस लाया गया","js_bg_fail":"यह बैकग्राउंड इमेज पढ़ी नहीं जा सकी।"}</script>
+  <script type="application/json" id="i18n">{"bg_color":"रंग","bg_gradients":"ग्रेडिएंट","bg_image":"इमेज","bg_blur":"ओरिजिनल धुंधला करें","bg_own":"मेरी अपनी इमेज","bg_shadow":"सब्जेक्ट के नीचे परछाईं","bg_transparent":"ट्रांसपेरेंट","bg_custom":"अपना रंग","dl_format":"फ़ॉर्मैट","dl_crop":"सब्जेक्ट के अनुसार क्रॉप करें","dl_free":"मुफ़्त","dl_jpg_note":"JPG ट्रांसपेरेंसी सपोर्ट नहीं करता: बैकग्राउंड सफ़ेद होगा।","dl_png_note":"ट्रांसपेरेंट बैकग्राउंड बना रहेगा।","js_preparing":"AI तैयार हो रहा है…","js_download_once":"एक बार का डाउनलोड: {a} / {b} MB","js_removing":"बैकग्राउंड हटाया जा रहा है…","js_analyzing":"इमेज का विश्लेषण","js_edges":"किनारों को निखारा जा रहा है","js_starting":"इंजन शुरू हो रहा है","js_not_image":"यह फ़ाइल इमेज नहीं है।","js_cant_read":"यह इमेज पढ़ी नहीं जा सकी। JPG या PNG आज़माएँ (iPhone की HEIC फ़ोटो हर ब्राउज़र में नहीं चलतीं)।","js_done":"{s} सेकंड में बैकग्राउंड हटाया गया","js_failed":"बैकग्राउंड हटाना विफल रहा: {e}। कोई नया ब्राउज़र आज़माएँ (Chrome, Edge, Firefox, Safari)।","js_enhanced":"ऑटो सुधार लागू हुआ","js_export_fail":"इस ब्राउज़र में एक्सपोर्ट संभव नहीं है।","js_downloaded":"इमेज डाउनलोड हुई ({w} × {h} px)","js_mask_reset":"ऑटोमैटिक कटआउट वापस लाया गया","js_bg_fail":"यह बैकग्राउंड इमेज पढ़ी नहीं जा सकी।"}</script>
   <script type="module" src="../assets/app.js"></script>
 </body>
 </html>

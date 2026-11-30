@@ -1,0 +1,245 @@
+{
+  "_ui": { "guide": "Step-by-step guide:" },
+  "transparent-background": {
+    "name": "Transparent background",
+    "card": "Turn any photo into a PNG with a transparent background.",
+    "meta_title": "Make a background transparent online, free (PNG)",
+    "meta_desc": "Make the background of any photo transparent in seconds and download a clean PNG. Free, no sign-up, and your image never leaves your device.",
+    "eyebrow": "Transparent PNG maker · free",
+    "h1a": "Make the background",
+    "h1b": "transparent.",
+    "lead": "Drop a photo: the AI cuts out the subject and removes everything behind it. Download a PNG with a transparent background, ready for a logo, a slide or a design.",
+    "intro_h": "What a transparent background is for",
+    "intro": [
+      "A transparent background means the pixels around your subject are empty instead of white or colored. Placed on a website, a slide or another picture, the subject blends in naturally, with no box around it.",
+      "Only some formats can store transparency. PNG is the safest choice and works everywhere. WEBP also keeps transparency and is lighter. JPG cannot: if you save as JPG, the empty area is filled with white."
+    ],
+    "uses_h": "Common uses",
+    "uses": [
+      ["Logos and signatures", "Remove the white box around a scanned logo or signature so it sits cleanly on documents and websites."],
+      ["Stickers and designs", "Cut out a person, a pet or an object to use on stickers, T-shirts, thumbnails or social posts."],
+      ["Presentations", "Place products or portraits on slides of any color without an ugly rectangle behind them."]
+    ],
+    "tips_h": "Tips for a clean transparent PNG",
+    "tips": [
+      "Choose PNG (or WEBP) in the download window. JPG always adds a white background.",
+      "Turn on “Crop to subject” to remove the empty margins around the cutout.",
+      "Check the edges on the checkerboard: use the Erase brush for leftovers and Restore for missing parts.",
+      "For hair or fur, a little edge smoothing gives a more natural result on dark and light backgrounds."
+    ],
+    "guide_t": "Transparent PNG, what it is and how to make one",
+    "faq": [
+      ["Why is my PNG not transparent when I open it?", "Some viewers show transparent areas as white or black. Open the file in a browser or an editor, or place it on a colored background to see the transparency."],
+      ["Can I make a JPG transparent?", "Yes: upload your JPG, the background is removed, then download it as PNG or WEBP. The JPG format itself cannot store transparency."],
+      ["What is the maximum size?", "Downloads go up to 2,500 pixels on the longest side, for free and with no watermark."],
+      ["Does it work with logos and drawings?", "Yes, as long as the subject stands out from the background. For simple logos on a plain background, the result is usually clean right away."]
+    ]
+  },
+  "white-background": {
+    "name": "White background",
+    "card": "Put your product or portrait on a pure white background.",
+    "meta_title": "Add a white background to a photo, free online",
+    "meta_desc": "Replace any background with pure white in one click. Ideal for product photos, marketplace listings and ID-style portraits. Free, private, no sign-up.",
+    "eyebrow": "White background maker · free",
+    "h1a": "A clean white background,",
+    "h1b": "in one click.",
+    "lead": "Upload a photo: the background is removed and replaced with pure white automatically. Perfect for product listings, catalogs and professional profile pictures.",
+    "intro_h": "Why use a pure white background",
+    "intro": [
+      "A white background removes distractions and puts all the attention on the product or the person. It also gives a consistent look across a whole catalog, even when the photos were taken in different places.",
+      "Shooting on white paper is rarely enough: it usually comes out grey or uneven. Replacing the background guarantees a true white (RGB 255, 255, 255), which is what many marketplaces expect for the main image."
+    ],
+    "uses_h": "Who it is for",
+    "uses": [
+      ["Online sellers", "Main images for marketplaces and online stores, where a plain white background is often required."],
+      ["Catalogs and websites", "A uniform look for every product, without renting a studio or a lightbox."],
+      ["Profile pictures", "A neutral, professional background for a CV, LinkedIn or a team page."]
+    ],
+    "tips_h": "Tips for a professional white background",
+    "tips": [
+      "Download as JPG for marketplaces: the white is solid and the file stays light.",
+      "Turn on the drop shadow for a natural look, or leave it off if the platform wants a plain background.",
+      "Use “Crop to subject”, then make sure the product fills most of the image.",
+      "Do not over-edit colors: buyers expect the product to look like the real thing."
+    ],
+    "guide_t": "White background photos for marketplaces",
+    "faq": [
+      ["Is the white really pure white?", "Yes. The background is filled with #FFFFFF (RGB 255, 255, 255), not a light grey."],
+      ["Can I use another color?", "Yes. In the Background tab you can pick any color, a gradient, your own image or a blur of the original."],
+      ["Will it work on a phone photo?", "Yes. Photos taken with a phone work very well, as long as the product is in focus and not cut off by the edge of the frame."],
+      ["Is it free for commercial use?", "Yes. You can use the images you create for your shop or your business, with no watermark and no fee."]
+    ]
+  },
+  "change-background": {
+    "name": "Change background",
+    "card": "Swap the background for a color, a gradient or another photo.",
+    "meta_title": "Change the background of a photo online, free",
+    "meta_desc": "Replace the background of any picture with a color, a gradient or your own image. Automatic cutout, brush touch-ups and instant preview. Free and private.",
+    "eyebrow": "Photo background changer · free",
+    "h1a": "Change the background,",
+    "h1b": "keep the subject.",
+    "lead": "Upload a photo, the subject is cut out automatically, then try a new background: a solid color, a gradient, a blur or a picture of your own.",
+    "intro_h": "A new background without editing skills",
+    "intro": [
+      "Changing a background used to mean careful selections in a photo editor. Here the AI does the selection for you, and you can try as many backgrounds as you like before downloading.",
+      "Everything happens in your browser: the photo is never uploaded, so you can safely edit personal pictures, ID photos or unreleased products."
+    ],
+    "uses_h": "Ideas",
+    "uses": [
+      ["Brand colors", "Put every product photo on your brand color for a consistent shop or social feed."],
+      ["New scenery", "Place a portrait or an object on a photo of your choice: a landscape, an office, a texture."],
+      ["Thumbnails and posts", "Bright gradients make subjects pop on YouTube thumbnails, stories and ads."]
+    ],
+    "tips_h": "Tips for a realistic result",
+    "tips": [
+      "Pick a background with light coming from the same side as on your subject.",
+      "Add the drop shadow so the subject does not look like it is floating.",
+      "If the edges look too sharp, increase the smoothing slightly in the Touch up tab.",
+      "Use the Enhance tab to match the brightness and warmth of the subject to the new background."
+    ],
+    "guide_t": "How to remove the background from a product photo",
+    "faq": [
+      ["Can I use my own picture as a background?", "Yes. In the Background tab, choose “My own image” and pick a file from your device. It is scaled to fill the frame."],
+      ["Which colors are available?", "A palette of common colors, a custom color picker for any shade, and several ready-made gradients."],
+      ["Can I go back to a transparent background?", "Yes, at any time: click the checkerboard swatch, then download as PNG."],
+      ["Does it change the quality of my photo?", "No. Only the background is replaced. The subject keeps its original pixels, up to 2,500 pixels on the longest side."]
+    ]
+  },
+  "blur-background": {
+    "name": "Blur background",
+    "card": "Blur the background of a photo for a portrait-mode look.",
+    "meta_title": "Blur the background of a photo online, free",
+    "meta_desc": "Get a portrait-mode look on any photo: the subject stays sharp and the background is blurred automatically. Free, no sign-up, nothing uploaded.",
+    "eyebrow": "Background blur · free",
+    "h1a": "Blur the background,",
+    "h1b": "keep the subject sharp.",
+    "lead": "Drop a photo: the subject is detected and the original background is blurred automatically, like the portrait mode of a good camera.",
+    "intro_h": "A portrait-mode effect for any photo",
+    "intro": [
+      "A blurred background separates the subject from a busy scene and draws the eye where it matters. Cameras do it with a wide aperture; here the AI finds the subject and blurs only what is behind it.",
+      "Because the blur is made from your own photo, the colors and the light of the scene stay the same. The result looks natural, not like a cut-and-paste."
+    ],
+    "uses_h": "When to use it",
+    "uses": [
+      ["Portraits", "Turn a phone snapshot into a profile picture with a soft, out-of-focus background."],
+      ["Busy backgrounds", "Hide clutter, passers-by or a messy room behind a product or a person."],
+      ["Privacy", "Make the place where a photo was taken less recognizable before sharing it."]
+    ],
+    "tips_h": "Tips for a natural blur",
+    "tips": [
+      "Photos where the subject is well separated from the background give the most convincing result.",
+      "Check hair and fine edges: Restore brings back strands, Erase removes leftovers of background.",
+      "Prefer JPG or WEBP to download a blurred background: the file will be much lighter than a PNG.",
+      "Want more contrast? Combine the blur with a little auto enhance."
+    ],
+    "guide_t": "Fixing hair, fur and difficult edges",
+    "faq": [
+      ["Is the blur applied automatically on this page?", "Yes. Once the subject is cut out, the blurred original is set as the background. You can switch to any other background in the Background tab."],
+      ["Can I blur faces or objects in the background?", "The whole background is blurred evenly, so people and objects behind the subject become hard to recognize."],
+      ["Does it work with group photos?", "It works best with one main subject. With several people, check the result and use the brushes to include or exclude parts."],
+      ["Is my photo uploaded?", "No. The cutout and the blur are computed by your browser, on your device."]
+    ]
+  },
+  "compress-jpeg": {
+    "name": "Compress JPEG",
+    "card": "Reduce the size of JPG photos without visible quality loss.",
+    "meta_title": "Compress JPEG online, free: reduce JPG file size",
+    "meta_desc": "Reduce the size of your JPG and JPEG photos by 50 to 80% with no visible difference. Batch compression, resize option, nothing uploaded. Free, no sign-up.",
+    "eyebrow": "JPEG compressor · 100% in your browser",
+    "h1a": "Compress your JPEG photos.",
+    "h1b": "Keep the quality.",
+    "lead": "Drop one or many JPG files and get much lighter photos in seconds, encoded with MozJPEG. Ideal for email, forms with upload limits and faster websites.",
+    "intro_h": "How JPEG compression works",
+    "intro": [
+      "Photos straight from a phone or a camera are often 3 to 10 MB, much more than needed on a screen. A modern encoder such as MozJPEG keeps what your eye sees and drops the rest, so files often shrink by half or more.",
+      "The quality slider controls the trade-off. Between 75 and 85, the difference is very hard to see while the file is several times smaller. Resizing large photos (for example to 1920 pixels) saves even more."
+    ],
+    "uses_h": "Why compress your JPGs",
+    "uses": [
+      ["Email and messaging", "Send photos that fit within attachment limits without zipping them."],
+      ["Online forms", "Pass the 1 MB or 2 MB limits of administrative forms, job sites and applications."],
+      ["Faster websites", "Lighter images load faster, which helps visitors and search rankings."]
+    ],
+    "tips_h": "Tips",
+    "tips": [
+      "Start at quality 75 and compare before and after with the comparison view.",
+      "For a website, set the longest side to 1920 or 1600 pixels: it is the biggest saving.",
+      "Need to hit a strict limit? Lower the quality step by step until the file is small enough.",
+      "Compress from the original each time: saving a JPG again and again slowly degrades it."
+    ],
+    "guide_t": "",
+    "faq": [
+      ["How much smaller will my JPG be?", "Usually 40 to 80% smaller for phone and camera photos. Images that were already optimized shrink less; if the result would be bigger, the original is kept."],
+      ["What is the difference between JPG and JPEG?", "None. They are two names for the same format; .jpg became common because old systems limited extensions to three letters."],
+      ["Is the photo's location removed?", "Yes. EXIF metadata, including GPS location, is removed from compressed images."]
+    ]
+  },
+  "compress-png": {
+    "name": "Compress PNG",
+    "card": "Shrink PNG files and keep transparency.",
+    "meta_title": "Compress PNG online, free: smaller PNG, transparency kept",
+    "meta_desc": "Reduce PNG file size by up to 70% while keeping transparency. Smart color reduction and lossless optimization, in your browser. Free, no sign-up.",
+    "eyebrow": "PNG compressor · 100% in your browser",
+    "h1a": "Lighter PNG files,",
+    "h1b": "transparency kept.",
+    "lead": "Drop your PNG images and shrink them in seconds. Transparent areas stay transparent, and you choose how far to go, from lossless to strong compression.",
+    "intro_h": "How PNG compression works",
+    "intro": [
+      "PNG is a lossless format: it stores every pixel exactly, which makes screenshots, logos and transparent images heavy. The biggest saving comes from reducing the number of colors to a smart palette of 256 or fewer, which is often invisible on graphics.",
+      "After that, the file is optimized with OxiPNG, which repacks the data without changing a single pixel. At quality 95 or more, only this lossless step is applied."
+    ],
+    "uses_h": "Best for",
+    "uses": [
+      ["Screenshots", "Screenshots and UI captures often shrink by 60% or more with no visible change."],
+      ["Logos and icons", "Flat colors compress extremely well with a reduced palette, and transparency is kept."],
+      ["Cutouts", "Transparent PNGs made with the background remover become much lighter for the web."]
+    ],
+    "tips_h": "Tips",
+    "tips": [
+      "Logos and screenshots: quality 55 to 75 (64 to 256 colors) usually looks identical.",
+      "Photos with gradients: keep 256 colors or more, or convert to WEBP to stay light.",
+      "Need the exact same pixels? Set quality to 95 or more for lossless optimization only.",
+      "For photos without transparency, JPG or WEBP will always be much smaller than PNG."
+    ],
+    "guide_t": "",
+    "faq": [
+      ["Is the transparency kept?", "Yes. Transparent and semi-transparent pixels are preserved when you compress to PNG or WEBP."],
+      ["Is PNG compression lossless?", "It can be. At quality 95 or more, the image is only repacked and every pixel stays identical. Below that, the number of colors is reduced, which saves much more space."],
+      ["Why is my PNG still large?", "PNG is not made for photos. For a photo, choose WEBP or JPG as the output format: the file will often be 5 to 10 times smaller."]
+    ]
+  },
+  "convert-to-webp": {
+    "name": "Convert to WebP",
+    "card": "Convert JPG and PNG images to light WebP files.",
+    "meta_title": "Convert JPG and PNG to WebP online, free",
+    "meta_desc": "Convert your JPG and PNG images to WebP in seconds, in batches, with adjustable quality. Smaller files for a faster website. Free, private, no sign-up.",
+    "eyebrow": "WebP converter · 100% in your browser",
+    "h1a": "Convert your images",
+    "h1b": "to WebP.",
+    "lead": "Drop JPG, PNG or other images and get WebP files that are usually much lighter for the same visual quality. Transparency is kept.",
+    "intro_h": "Why switch to WebP",
+    "intro": [
+      "WebP is an image format designed for the web. For the same visual quality, a WebP file is usually about 25 to 35% smaller than a JPG, and much smaller than a PNG, while still supporting transparency.",
+      "All current browsers display WebP, and most website builders and CMS accept it. Lighter images mean faster pages, which visitors notice and search engines take into account."
+    ],
+    "uses_h": "Good to know",
+    "uses": [
+      ["Websites and blogs", "Replace heavy JPG and PNG images to speed up your pages."],
+      ["Transparent images", "WebP keeps transparency, so it can replace PNG cutouts and logos."],
+      ["Batch conversion", "Convert a whole folder of images at once and download them in a ZIP file."]
+    ],
+    "tips_h": "Tips",
+    "tips": [
+      "Quality 75 to 80 is a good default for photos; go higher for images with text.",
+      "Resize very large photos at the same time to save even more.",
+      "Keep your originals: WebP is ideal for publishing, but some older software cannot open it.",
+      "Want even smaller files? Try AVIF in the format menu, supported by all recent browsers."
+    ],
+    "guide_t": "",
+    "faq": [
+      ["Can every browser open WebP?", "Yes. Chrome, Edge, Firefox, Safari (since 2020) and mobile browsers all support WebP."],
+      ["Does WebP support transparency?", "Yes. Transparent PNGs converted to WebP keep their transparent background."],
+      ["Can I convert WebP back to JPG or PNG?", "Yes. Drop the WebP file and choose JPG or PNG as the output format."]
+    ]
+  }
+}

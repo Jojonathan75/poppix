@@ -206,6 +206,7 @@ async function segment(model) {
     writeAlpha(S.mask, res.alpha);
     S.ready = true;
     updateMaskEff();
+    applyPreset();
     $('[data-action=download]').disabled = false;
     $('#rerun-precise').hidden = model === MODEL_PRO;
     hideProcessing();
@@ -687,6 +688,14 @@ function buildSwatches() {
     gr.append(b);
   }
 }
+// Pages d'atterrissage : fond appliqué automatiquement après le détourage (ex. fond blanc, flou)
+function applyPreset() {
+  const p = document.body.dataset.preset;
+  if (!p || S.presetDone) return;
+  S.presetDone = true;
+  if (p === 'white') setBg({ type: 'color', color: '#ffffff' }, $('#swatches .swatch[title="#ffffff"]'));
+  if (p === 'blur') setBg({ type: 'blur' }, $('[data-action=bg-blur]'));
+}
 function setBg(bg, el) {
   S.bg = { ...S.bg, ...bg };
   $$('.swatch, .bg-image-row .chip').forEach(x => x.classList.remove('is-active'));
@@ -879,7 +888,9 @@ const langSel = $('#lang');
 if (langSel) langSel.addEventListener('change', () => {
   const c = langSel.value;
   try { localStorage.setItem('lang', c); } catch (_) {}
-  location.href = langSel.dataset.base + (c === 'en' ? '' : c + '/');
+  // Même page dans l'autre langue si elle existe, sinon l'accueil de cette langue
+  const slug = langSel.dataset.slug, langs = (langSel.dataset.langs || '').split(',');
+  location.href = langSel.dataset.base + (c === 'en' ? '' : c + '/') + (slug && langs.includes(c) ? slug + '/' : '');
 });
 try { if (!localStorage.getItem('lang') && document.documentElement.lang !== 'en') localStorage.setItem('lang', document.documentElement.lang); } catch (_) {}
 

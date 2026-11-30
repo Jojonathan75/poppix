@@ -92,14 +92,6 @@
 #cmp-range { position: absolute; inset: 0; width: 100%; height: 100%; opacity: 0; cursor: ew-resize; margin: 0; }
 
 /* Autres outils */
-.more-tools { padding: 24px 0 72px; }
-.tool-links { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 16px; }
-.tool-link { display: block; background: var(--card); border-radius: var(--radius); padding: 20px 22px; box-shadow: var(--shadow); text-decoration: none; transition: transform .12s; }
-.tool-link:hover { transform: translateY(-2px); }
-.tool-link strong { display: block; font-size: 17px; margin-bottom: 4px; }
-.tool-link strong::after { content: " →"; color: var(--accent); }
-[dir=rtl] .tool-link strong::after { content: " ←"; }
-.tool-link span { color: var(--ink-2); font-size: 14.5px; }
 
 @media (max-width: 860px) {
   .tool-card { grid-template-columns: 1fr; }

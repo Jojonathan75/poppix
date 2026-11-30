@@ -34,6 +34,8 @@ const settings = {
   format: 'keep', quality: 75, resize: { mode: 'none', value: 0 }, level: 'medium',
 };
 try { const s = JSON.parse(localStorage.getItem('compress-' + TOOL) || 'null'); if (s) Object.assign(settings, s); } catch (_) {}
+// Pages d'atterrissage (compresser un JPEG, un PNG, convertir en WebP) : format imposé au départ
+if (document.body.dataset.fmt) settings.format = document.body.dataset.fmt;
 const saveSettings = () => { try { localStorage.setItem('compress-' + TOOL, JSON.stringify(settings)); } catch (_) {} };
 
 /* ---------- Moteurs (Web Workers) ---------- */
@@ -362,6 +364,8 @@ const langSel = $('#lang');
 if (langSel) langSel.addEventListener('change', () => {
   const c = langSel.value;
   try { localStorage.setItem('lang', c); } catch (_) {}
-  location.href = langSel.dataset.base + (c === 'en' ? '' : c + '/') + langSel.dataset.slug + '/';
+  const langs = (langSel.dataset.langs || '').split(',');
+  const slug = !langSel.dataset.langs || langs.includes(c) ? langSel.dataset.slug : langSel.dataset.fallback;
+  location.href = langSel.dataset.base + (c === 'en' ? '' : c + '/') + slug + '/';
 });
 try { if (!localStorage.getItem('lang') && LANG !== 'en') localStorage.setItem('lang', LANG); } catch (_) {}

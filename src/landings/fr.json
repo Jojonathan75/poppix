@@ -1,0 +1,245 @@
+{
+  "_ui": { "guide": "Guide pas à pas :" },
+  "transparent-background": {
+    "name": "Fond transparent",
+    "card": "Transformez n'importe quelle photo en PNG à fond transparent.",
+    "meta_title": "Rendre le fond d'une image transparent, gratuit (PNG)",
+    "meta_desc": "Rendez le fond de n'importe quelle photo transparent en quelques secondes et téléchargez un PNG propre. Gratuit, sans inscription, votre image ne quitte pas votre appareil.",
+    "eyebrow": "Créer un PNG transparent · gratuit",
+    "h1a": "Rendez le fond",
+    "h1b": "transparent.",
+    "lead": "Déposez une photo : l'IA détoure le sujet et supprime tout ce qu'il y a derrière. Téléchargez un PNG à fond transparent, prêt pour un logo, une présentation ou un montage.",
+    "intro_h": "À quoi sert un fond transparent",
+    "intro": [
+      "Un fond transparent signifie que les pixels autour du sujet sont vides au lieu d'être blancs ou colorés. Posé sur un site, une diapositive ou une autre image, le sujet s'intègre naturellement, sans cadre autour.",
+      "Seuls certains formats savent garder la transparence. Le PNG est le choix le plus sûr et fonctionne partout. Le WEBP la garde aussi et il est plus léger. Le JPG en est incapable : si vous enregistrez en JPG, la zone vide devient blanche."
+    ],
+    "uses_h": "Usages courants",
+    "uses": [
+      ["Logos et signatures", "Retirez le cadre blanc d'un logo ou d'une signature scannée pour la poser proprement sur un document ou un site."],
+      ["Stickers et créations", "Détourez une personne, un animal ou un objet pour des autocollants, des t-shirts, des miniatures ou des publications."],
+      ["Présentations", "Placez produits et portraits sur des diapositives de n'importe quelle couleur, sans rectangle disgracieux."]
+    ],
+    "tips_h": "Conseils pour un PNG transparent réussi",
+    "tips": [
+      "Choisissez PNG (ou WEBP) dans la fenêtre de téléchargement. Le JPG ajoute toujours un fond blanc.",
+      "Activez « Recadrer sur le sujet » pour supprimer les marges vides autour du détourage.",
+      "Vérifiez les bords sur le damier : le pinceau Effacer retire les restes, le pinceau Restaurer rend les parties manquantes.",
+      "Pour les cheveux ou les poils, un léger lissage des bords donne un rendu plus naturel sur fond clair comme sombre."
+    ],
+    "guide_t": "PNG transparent, définition et méthode",
+    "faq": [
+      ["Pourquoi mon PNG n'apparaît pas transparent ?", "Certaines visionneuses affichent les zones transparentes en blanc ou en noir. Ouvrez le fichier dans un navigateur ou un logiciel de retouche, ou posez-le sur un fond coloré pour voir la transparence."],
+      ["Peut-on rendre un JPG transparent ?", "Oui : importez votre JPG, le fond est supprimé, puis téléchargez-le en PNG ou en WEBP. Le format JPG lui-même ne peut pas contenir de transparence."],
+      ["Quelle est la taille maximale ?", "Les téléchargements vont jusqu'à 2 500 pixels sur le plus grand côté, gratuitement et sans filigrane."],
+      ["Ça marche avec des logos et des dessins ?", "Oui, tant que le sujet se distingue bien du fond. Pour un logo simple sur fond uni, le résultat est généralement propre du premier coup."]
+    ]
+  },
+  "white-background": {
+    "name": "Fond blanc",
+    "card": "Mettez votre produit ou votre portrait sur un fond blanc pur.",
+    "meta_title": "Mettre une photo sur fond blanc, gratuit en ligne",
+    "meta_desc": "Remplacez n'importe quel fond par du blanc pur en un clic. Idéal pour les photos produit, les annonces en ligne et les portraits professionnels. Gratuit, privé, sans inscription.",
+    "eyebrow": "Fond blanc automatique · gratuit",
+    "h1a": "Un fond blanc net,",
+    "h1b": "en un clic.",
+    "lead": "Importez une photo : le fond est supprimé et remplacé automatiquement par du blanc pur. Parfait pour les annonces, les catalogues et les photos de profil professionnelles.",
+    "intro_h": "Pourquoi un fond blanc pur",
+    "intro": [
+      "Un fond blanc supprime les distractions et met toute l'attention sur le produit ou la personne. Il donne aussi une unité à tout un catalogue, même quand les photos ont été prises dans des lieux différents.",
+      "Photographier sur une feuille blanche suffit rarement : elle ressort grise ou inégale. Remplacer le fond garantit un vrai blanc (RVB 255, 255, 255), ce que demandent de nombreuses places de marché pour l'image principale."
+    ],
+    "uses_h": "Pour qui",
+    "uses": [
+      ["Vendeurs en ligne", "Images principales pour les places de marché et les boutiques en ligne, où un fond blanc uni est souvent exigé."],
+      ["Catalogues et sites", "Un rendu homogène pour tous vos produits, sans studio ni boîte à lumière."],
+      ["Photos de profil", "Un fond neutre et professionnel pour un CV, LinkedIn ou une page équipe."]
+    ],
+    "tips_h": "Conseils pour un fond blanc professionnel",
+    "tips": [
+      "Téléchargez en JPG pour les places de marché : le blanc est plein et le fichier reste léger.",
+      "Activez l'ombre portée pour un rendu naturel, ou laissez-la désactivée si la plateforme veut un fond uni.",
+      "Utilisez « Recadrer sur le sujet », puis vérifiez que le produit occupe l'essentiel de l'image.",
+      "Ne retouchez pas trop les couleurs : l'acheteur doit recevoir le produit tel qu'il l'a vu."
+    ],
+    "guide_t": "Photos sur fond blanc pour les places de marché",
+    "faq": [
+      ["Le blanc est-il vraiment pur ?", "Oui. Le fond est rempli en #FFFFFF (RVB 255, 255, 255), pas en gris clair."],
+      ["Puis-je choisir une autre couleur ?", "Oui. Dans l'onglet Fond, vous pouvez choisir n'importe quelle couleur, un dégradé, votre propre image ou un flou de l'original."],
+      ["Ça marche avec une photo de téléphone ?", "Oui. Les photos de smartphone donnent de très bons résultats, tant que le produit est net et entièrement dans le cadre."],
+      ["Puis-je l'utiliser pour mon commerce ?", "Oui. Vous pouvez utiliser les images créées pour votre boutique ou votre activité, sans filigrane ni frais."]
+    ]
+  },
+  "change-background": {
+    "name": "Changer le fond",
+    "card": "Remplacez le fond par une couleur, un dégradé ou une autre photo.",
+    "meta_title": "Changer le fond d'une photo en ligne, gratuit",
+    "meta_desc": "Remplacez le fond de n'importe quelle image par une couleur, un dégradé ou votre propre photo. Détourage automatique, retouche au pinceau, aperçu immédiat. Gratuit et privé.",
+    "eyebrow": "Changer l'arrière-plan · gratuit",
+    "h1a": "Changez le fond,",
+    "h1b": "gardez le sujet.",
+    "lead": "Importez une photo, le sujet est détouré automatiquement, puis essayez un nouveau fond : couleur unie, dégradé, flou ou image de votre choix.",
+    "intro_h": "Un nouveau fond sans savoir retoucher",
+    "intro": [
+      "Changer un fond demandait autrefois des sélections minutieuses dans un logiciel de retouche. Ici, l'IA fait la sélection pour vous, et vous essayez autant de fonds que vous voulez avant de télécharger.",
+      "Tout se passe dans votre navigateur : la photo n'est jamais envoyée, vous pouvez donc retoucher sans crainte des photos personnelles, des photos d'identité ou des produits pas encore sortis."
+    ],
+    "uses_h": "Idées",
+    "uses": [
+      ["Couleurs de marque", "Mettez toutes vos photos produit sur la couleur de votre marque pour une boutique ou un fil cohérent."],
+      ["Nouveau décor", "Placez un portrait ou un objet sur la photo de votre choix : paysage, bureau, texture."],
+      ["Miniatures et posts", "Les dégradés vifs font ressortir le sujet sur les miniatures YouTube, les stories et les pubs."]
+    ],
+    "tips_h": "Conseils pour un rendu réaliste",
+    "tips": [
+      "Choisissez un fond éclairé du même côté que votre sujet.",
+      "Ajoutez l'ombre portée pour que le sujet ne semble pas flotter.",
+      "Si les bords paraissent trop nets, augmentez légèrement le lissage dans l'onglet Retoucher.",
+      "Utilisez l'onglet Améliorer pour accorder la luminosité et la chaleur du sujet au nouveau fond."
+    ],
+    "guide_t": "Détourer une photo produit",
+    "faq": [
+      ["Puis-je utiliser ma propre image comme fond ?", "Oui. Dans l'onglet Fond, choisissez « Ma propre image » et sélectionnez un fichier sur votre appareil. Elle est ajustée pour remplir le cadre."],
+      ["Quelles couleurs sont proposées ?", "Une palette de couleurs courantes, un sélecteur pour n'importe quelle teinte et plusieurs dégradés prêts à l'emploi."],
+      ["Puis-je revenir à un fond transparent ?", "Oui, à tout moment : cliquez sur la pastille en damier, puis téléchargez en PNG."],
+      ["Est-ce que ça change la qualité de ma photo ?", "Non. Seul le fond est remplacé. Le sujet garde ses pixels d'origine, jusqu'à 2 500 pixels sur le plus grand côté."]
+    ]
+  },
+  "blur-background": {
+    "name": "Flouter le fond",
+    "card": "Floutez l'arrière-plan d'une photo, comme le mode portrait.",
+    "meta_title": "Flouter l'arrière-plan d'une photo en ligne, gratuit",
+    "meta_desc": "Obtenez l'effet mode portrait sur n'importe quelle photo : le sujet reste net et le fond est flouté automatiquement. Gratuit, sans inscription, rien n'est envoyé.",
+    "eyebrow": "Flou d'arrière-plan · gratuit",
+    "h1a": "Floutez le fond,",
+    "h1b": "le sujet reste net.",
+    "lead": "Déposez une photo : le sujet est détecté et le fond d'origine est flouté automatiquement, comme le mode portrait d'un bon appareil photo.",
+    "intro_h": "L'effet mode portrait sur n'importe quelle photo",
+    "intro": [
+      "Un arrière-plan flou détache le sujet d'une scène chargée et guide le regard vers l'essentiel. Les appareils photo l'obtiennent avec une grande ouverture ; ici, l'IA trouve le sujet et ne floute que ce qui est derrière.",
+      "Comme le flou est créé à partir de votre propre photo, les couleurs et la lumière de la scène restent les mêmes. Le résultat paraît naturel, pas comme un collage."
+    ],
+    "uses_h": "Quand l'utiliser",
+    "uses": [
+      ["Portraits", "Transformez une photo prise au téléphone en photo de profil avec un fond doux et flou."],
+      ["Fonds encombrés", "Masquez le désordre, les passants ou une pièce mal rangée derrière un produit ou une personne."],
+      ["Discrétion", "Rendez le lieu de la prise de vue moins reconnaissable avant de partager une photo."]
+    ],
+    "tips_h": "Conseils pour un flou naturel",
+    "tips": [
+      "Les photos où le sujet se détache bien du fond donnent le résultat le plus convaincant.",
+      "Vérifiez les cheveux et les détails fins : Restaurer rend les mèches, Effacer retire les restes de fond.",
+      "Préférez le JPG ou le WEBP pour télécharger un fond flou : le fichier sera bien plus léger qu'en PNG.",
+      "Envie de plus de peps ? Combinez le flou avec un peu d'amélioration automatique."
+    ],
+    "guide_t": "Cheveux, poils et bords difficiles",
+    "faq": [
+      ["Le flou est-il appliqué automatiquement sur cette page ?", "Oui. Une fois le sujet détouré, l'original flouté devient le fond. Vous pouvez choisir un autre fond à tout moment dans l'onglet Fond."],
+      ["Peut-on flouter des visages ou des objets à l'arrière-plan ?", "Tout l'arrière-plan est flouté de façon uniforme : les personnes et objets derrière le sujet deviennent difficiles à reconnaître."],
+      ["Ça marche avec une photo de groupe ?", "Le résultat est meilleur avec un sujet principal. Avec plusieurs personnes, vérifiez le résultat et utilisez les pinceaux pour inclure ou exclure des parties."],
+      ["Ma photo est-elle envoyée ?", "Non. Le détourage et le flou sont calculés par votre navigateur, sur votre appareil."]
+    ]
+  },
+  "compress-jpeg": {
+    "name": "Compresser un JPEG",
+    "card": "Réduisez le poids de vos photos JPG sans perte visible.",
+    "meta_title": "Compresser un JPEG en ligne, gratuit : réduire le poids d'un JPG",
+    "meta_desc": "Réduisez le poids de vos photos JPG et JPEG de 50 à 80 % sans différence visible. Compression par lots, redimensionnement, rien n'est envoyé. Gratuit, sans inscription.",
+    "eyebrow": "Compresseur JPEG · 100 % dans votre navigateur",
+    "h1a": "Compressez vos JPEG.",
+    "h1b": "Gardez la qualité.",
+    "lead": "Déposez un ou plusieurs fichiers JPG et obtenez des photos bien plus légères en quelques secondes, encodées avec MozJPEG. Idéal pour les e-mails, les formulaires limités en taille et les sites plus rapides.",
+    "intro_h": "Comment fonctionne la compression JPEG",
+    "intro": [
+      "Les photos qui sortent d'un téléphone ou d'un appareil pèsent souvent 3 à 10 Mo, bien plus que nécessaire à l'écran. Un encodeur moderne comme MozJPEG garde ce que l'œil voit et supprime le reste : les fichiers sont souvent divisés par deux, voire plus.",
+      "Le curseur de qualité règle le compromis. Entre 75 et 85, la différence est très difficile à voir alors que le fichier est plusieurs fois plus léger. Redimensionner les grandes photos (par exemple à 1 920 pixels) fait gagner encore plus."
+    ],
+    "uses_h": "Pourquoi compresser vos JPG",
+    "uses": [
+      ["E-mail et messagerie", "Envoyez des photos qui respectent la limite des pièces jointes, sans les zipper."],
+      ["Formulaires en ligne", "Passez sous les limites de 1 ou 2 Mo des démarches administratives, des sites d'emploi et des candidatures."],
+      ["Sites plus rapides", "Des images légères s'affichent plus vite, ce qui aide les visiteurs et le référencement."]
+    ],
+    "tips_h": "Conseils",
+    "tips": [
+      "Commencez à la qualité 75 et comparez avant et après avec la vue de comparaison.",
+      "Pour un site, réglez le plus grand côté sur 1 920 ou 1 600 pixels : c'est le gain le plus important.",
+      "Une limite stricte à respecter ? Baissez la qualité petit à petit jusqu'à ce que le fichier soit assez léger.",
+      "Repartez toujours de l'original : réenregistrer un JPG encore et encore le dégrade peu à peu."
+    ],
+    "guide_t": "",
+    "faq": [
+      ["De combien mon JPG sera-t-il réduit ?", "En général de 40 à 80 % pour les photos de téléphone et d'appareil photo. Les images déjà optimisées diminuent moins ; si le résultat est plus lourd, l'original est conservé."],
+      ["Quelle différence entre JPG et JPEG ?", "Aucune. Ce sont deux noms du même format ; « .jpg » s'est imposé car d'anciens systèmes limitaient les extensions à trois lettres."],
+      ["La localisation de la photo est-elle supprimée ?", "Oui. Les métadonnées EXIF, y compris la position GPS, sont retirées des images compressées."]
+    ]
+  },
+  "compress-png": {
+    "name": "Compresser un PNG",
+    "card": "Allégez vos fichiers PNG en gardant la transparence.",
+    "meta_title": "Compresser un PNG en ligne, gratuit : PNG plus léger, transparence gardée",
+    "meta_desc": "Réduisez le poids de vos PNG jusqu'à 70 % en gardant la transparence. Réduction intelligente des couleurs et optimisation sans perte, dans votre navigateur. Gratuit, sans inscription.",
+    "eyebrow": "Compresseur PNG · 100 % dans votre navigateur",
+    "h1a": "Des PNG plus légers,",
+    "h1b": "transparence gardée.",
+    "lead": "Déposez vos images PNG et allégez-les en quelques secondes. Les zones transparentes restent transparentes, et vous choisissez jusqu'où aller, du sans perte à la compression forte.",
+    "intro_h": "Comment fonctionne la compression PNG",
+    "intro": [
+      "Le PNG est un format sans perte : il enregistre chaque pixel à l'identique, ce qui rend lourds les captures d'écran, les logos et les images transparentes. Le plus gros gain vient de la réduction du nombre de couleurs à une palette intelligente de 256 couleurs ou moins, souvent invisible sur des visuels.",
+      "Ensuite, le fichier est optimisé avec OxiPNG, qui réorganise les données sans modifier un seul pixel. À partir de la qualité 95, seule cette étape sans perte est appliquée."
+    ],
+    "uses_h": "Idéal pour",
+    "uses": [
+      ["Captures d'écran", "Les captures d'écran diminuent souvent de 60 % ou plus, sans changement visible."],
+      ["Logos et icônes", "Les aplats de couleur se compressent très bien avec une palette réduite, et la transparence est gardée."],
+      ["Détourages", "Les PNG transparents créés avec l'outil de détourage deviennent bien plus légers pour le web."]
+    ],
+    "tips_h": "Conseils",
+    "tips": [
+      "Logos et captures d'écran : une qualité de 55 à 75 (64 à 256 couleurs) paraît généralement identique.",
+      "Photos avec dégradés : gardez 256 couleurs ou plus, ou convertissez en WEBP pour rester léger.",
+      "Besoin des mêmes pixels exactement ? Réglez la qualité sur 95 ou plus pour une optimisation sans perte.",
+      "Pour une photo sans transparence, le JPG ou le WEBP sera toujours bien plus léger que le PNG."
+    ],
+    "guide_t": "",
+    "faq": [
+      ["La transparence est-elle conservée ?", "Oui. Les pixels transparents et semi-transparents sont conservés en sortie PNG ou WEBP."],
+      ["La compression PNG est-elle sans perte ?", "Elle peut l'être. À partir de la qualité 95, l'image est seulement réorganisée et chaque pixel reste identique. En dessous, le nombre de couleurs est réduit, ce qui fait gagner beaucoup plus."],
+      ["Pourquoi mon PNG reste-t-il lourd ?", "Le PNG n'est pas fait pour les photos. Pour une photo, choisissez WEBP ou JPG en sortie : le fichier sera souvent 5 à 10 fois plus léger."]
+    ]
+  },
+  "convert-to-webp": {
+    "name": "Convertir en WebP",
+    "card": "Convertissez vos JPG et PNG en fichiers WebP légers.",
+    "meta_title": "Convertir JPG et PNG en WebP en ligne, gratuit",
+    "meta_desc": "Convertissez vos images JPG et PNG en WebP en quelques secondes, par lots, avec une qualité réglable. Des fichiers plus légers pour un site plus rapide. Gratuit, privé, sans inscription.",
+    "eyebrow": "Convertisseur WebP · 100 % dans votre navigateur",
+    "h1a": "Convertissez vos images",
+    "h1b": "en WebP.",
+    "lead": "Déposez des images JPG, PNG ou autres et obtenez des fichiers WebP généralement bien plus légers, pour la même qualité visuelle. La transparence est conservée.",
+    "intro_h": "Pourquoi passer au WebP",
+    "intro": [
+      "Le WebP est un format d'image pensé pour le web. À qualité visuelle égale, un fichier WebP est en général 25 à 35 % plus léger qu'un JPG, et bien plus léger qu'un PNG, tout en gérant la transparence.",
+      "Tous les navigateurs actuels affichent le WebP, et la plupart des créateurs de sites et des CMS l'acceptent. Des images plus légères, ce sont des pages plus rapides, ce que les visiteurs remarquent et que les moteurs de recherche prennent en compte."
+    ],
+    "uses_h": "Bon à savoir",
+    "uses": [
+      ["Sites et blogs", "Remplacez les JPG et PNG lourds pour accélérer vos pages."],
+      ["Images transparentes", "Le WebP garde la transparence : il peut remplacer vos PNG détourés et vos logos."],
+      ["Conversion par lots", "Convertissez tout un dossier d'images d'un coup et téléchargez-les dans un fichier ZIP."]
+    ],
+    "tips_h": "Conseils",
+    "tips": [
+      "Une qualité de 75 à 80 convient bien aux photos ; montez plus haut pour les images avec du texte.",
+      "Redimensionnez les très grandes photos en même temps pour gagner encore plus.",
+      "Gardez vos originaux : le WebP est idéal pour publier, mais certains vieux logiciels ne l'ouvrent pas.",
+      "Envie de fichiers encore plus petits ? Essayez l'AVIF dans le menu des formats, pris en charge par tous les navigateurs récents."
+    ],
+    "guide_t": "",
+    "faq": [
+      ["Tous les navigateurs ouvrent-ils le WebP ?", "Oui. Chrome, Edge, Firefox, Safari (depuis 2020) et les navigateurs mobiles prennent tous en charge le WebP."],
+      ["Le WebP gère-t-il la transparence ?", "Oui. Les PNG transparents convertis en WebP gardent leur fond transparent."],
+      ["Peut-on reconvertir un WebP en JPG ou PNG ?", "Oui. Déposez le fichier WebP et choisissez JPG ou PNG comme format de sortie."]
+    ]
+  }
+}

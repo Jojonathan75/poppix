@@ -41,7 +41,6 @@
     </a>
     <nav class="site-nav" aria-label="Poppix">
       <a href="#how">사용 방법</a>
-      <a href="#pricing">요금</a>
       <a href="#faq">자주 묻는 질문</a>
     </nav>
     <label class="lang-select"><span class="sr-only">언어</span><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M3 12h18M12 3c2.5 2.7 3.8 5.7 3.8 9s-1.3 6.3-3.8 9c-2.5-2.7-3.8-5.7-3.8-9S9.5 5.7 12 3z" fill="none" stroke="currentColor" stroke-width="1.8"/></svg><select id="lang" data-base="../"><option value="en">English</option><option value="es">Español</option><option value="fr">Français</option><option value="de">Deutsch</option><option value="pt">Português</option><option value="it">Italiano</option><option value="nl">Nederlands</option><option value="ar">العربية</option><option value="hi">हिन्दी</option><option value="zh">简体中文</option><option value="ja">日本語</option><option value="ko" selected>한국어</option><option value="ru">Русский</option><option value="tr">Türkçe</option><option value="id">Bahasa Indonesia</option></select></label>
@@ -55,7 +54,7 @@
         <h1>배경은 사라지고,<br><em>피사체는 남습니다.</em></h1>
         <p class="lead">사진을 올리면 배경이 자동으로 제거됩니다. 브러시로 디테일을 다듬고, 새 배경을 넣고, 색감을 보정한 뒤 다운로드하세요.</p>
         <ul class="hero-points">
-          <li>표준 화질 무료</li>
+          <li>100% 무료</li>
           <li>사진은 내 기기에만 저장</li>
           <li>가입 불필요</li>
         </ul>
@@ -107,33 +106,6 @@
       </ol>
     </section>
 
-    <section class="pricing" id="pricing">
-      <h2 class="section-title">요금</h2>
-      <div class="plans">
-        <div class="plan">
-          <h3>무료</h3>
-          <p class="price">₩0</p>
-          <ul>
-            <li>무제한 배경 제거</li>
-            <li>다듬기, 배경, 보정</li>
-            <li>최대 1500px 다운로드</li>
-          </ul>
-          <button class="btn btn-ghost" data-action="pick">시작하기</button>
-        </div>
-        <div class="plan plan-hd">
-          <span class="badge">곧 출시</span>
-          <h3>HD 패키지</h3>
-          <p class="price">크레딧</p>
-          <ul>
-            <li>원본 해상도</li>
-            <li>AI 2배·4배 확대</li>
-            <li>1크레딧 = HD 이미지 1장, 구독 없음</li>
-          </ul>
-          <button class="btn btn-ghost" data-action="hd-info">자세히 보기</button>
-        </div>
-      </div>
-    </section>
-
     <section class="faq" id="faq">
       <h2 class="section-title">자주 묻는 질문</h2>
       <details><summary>사진이 서버에 업로드되나요?</summary><p>아니요. 배경 제거와 편집은 내 기기의 브라우저에서 처리됩니다. 이 사이트는 이미지를 전송하거나 저장하지 않습니다.</p></details>
@@ -151,7 +123,6 @@
       <a href="../guides/">가이드</a>
       <a href="../contact.html">문의</a>
       <a href="../terms.html">이용약관</a>
-      <a href="../sales.html">판매약관</a>
       <a href="../privacy.html">개인정보</a>
       <a href="../cookies.html">쿠키</a>
       <a href="../legal.html">법적 고지</a>
@@ -280,34 +251,18 @@
       <p class="fmt-note" id="fmt-note"></p>
       <div class="dl-options">
         <button class="dl-opt" value="std" id="dl-std">
-          <strong>표준</strong>
+          <strong>다운로드</strong>
           <span id="dl-std-size"></span>
           <em>무료</em>
-        </button>
-        <button class="dl-opt dl-hd" value="hd" id="dl-hd">
-          <strong>HD</strong>
-          <span id="dl-hd-size"></span>
-          <em>곧 출시 · 크레딧</em>
         </button>
       </div>
       <button class="modal-x" value="cancel" aria-label="닫기">×</button>
     </form>
   </dialog>
 
-  <dialog class="modal" id="hd-modal">
-    <form method="dialog" class="modal-card">
-      <h2>HD: 곧 출시</h2>
-      <p>HD 다운로드는 원본 해상도의 이미지를 제공하며, 인쇄와 큰 화면을 위해 AI로 2배 또는 4배 확대합니다.</p>
-      <p>구독 없이 크레딧 패키지로 이용합니다: 1크레딧 = HD 이미지 1장.</p>
-      <p class="muted">그때까지 표준 다운로드는 무료입니다.</p>
-      <button class="btn btn-primary" value="ok">확인</button>
-      <button class="modal-x" value="cancel" aria-label="닫기">×</button>
-    </form>
-  </dialog>
-
   <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
 
-  <script type="application/json" id="i18n">{"bg_color":"색상","bg_gradients":"그라데이션","bg_image":"이미지","bg_blur":"원본 흐리게","bg_own":"내 이미지","bg_shadow":"피사체 아래 그림자","bg_transparent":"투명","bg_custom":"사용자 지정 색상","dl_format":"형식","dl_crop":"피사체에 맞춰 자르기","dl_std":"표준","dl_free":"무료","dl_hd_soon":"곧 출시 · 크레딧","dl_upto":"최대 {w} × {h} px","dl_jpg_note":"JPG는 투명을 지원하지 않아 배경이 흰색이 됩니다.","dl_png_note":"투명 배경이 유지됩니다.","js_preparing":"AI 준비 중…","js_download_once":"최초 1회 다운로드: {a} / {b} MB","js_removing":"배경 제거 중…","js_analyzing":"이미지 분석 중","js_edges":"가장자리 다듬는 중","js_starting":"엔진 시작 중","js_not_image":"이 파일은 이미지가 아닙니다.","js_cant_read":"이미지를 읽을 수 없습니다. JPG나 PNG로 시도해 보세요(iPhone HEIC 사진은 일부 브라우저에서 지원되지 않습니다).","js_done":"{s}초 만에 배경을 제거했습니다","js_failed":"배경 제거 실패: {e}. 최신 브라우저(Chrome, Edge, Firefox, Safari)를 사용해 보세요.","js_enhanced":"자동 보정을 적용했습니다","js_export_fail":"이 브라우저에서는 내보낼 수 없습니다.","js_downloaded":"이미지를 다운로드했습니다 ({w} × {h} px)","js_mask_reset":"자동 누끼로 되돌렸습니다","js_bg_fail":"이 배경 이미지를 읽을 수 없습니다."}</script>
+  <script type="application/json" id="i18n">{"bg_color":"색상","bg_gradients":"그라데이션","bg_image":"이미지","bg_blur":"원본 흐리게","bg_own":"내 이미지","bg_shadow":"피사체 아래 그림자","bg_transparent":"투명","bg_custom":"사용자 지정 색상","dl_format":"형식","dl_crop":"피사체에 맞춰 자르기","dl_free":"무료","dl_jpg_note":"JPG는 투명을 지원하지 않아 배경이 흰색이 됩니다.","dl_png_note":"투명 배경이 유지됩니다.","js_preparing":"AI 준비 중…","js_download_once":"최초 1회 다운로드: {a} / {b} MB","js_removing":"배경 제거 중…","js_analyzing":"이미지 분석 중","js_edges":"가장자리 다듬는 중","js_starting":"엔진 시작 중","js_not_image":"이 파일은 이미지가 아닙니다.","js_cant_read":"이미지를 읽을 수 없습니다. JPG나 PNG로 시도해 보세요(iPhone HEIC 사진은 일부 브라우저에서 지원되지 않습니다).","js_done":"{s}초 만에 배경을 제거했습니다","js_failed":"배경 제거 실패: {e}. 최신 브라우저(Chrome, Edge, Firefox, Safari)를 사용해 보세요.","js_enhanced":"자동 보정을 적용했습니다","js_export_fail":"이 브라우저에서는 내보낼 수 없습니다.","js_downloaded":"이미지를 다운로드했습니다 ({w} × {h} px)","js_mask_reset":"자동 누끼로 되돌렸습니다","js_bg_fail":"이 배경 이미지를 읽을 수 없습니다."}</script>
   <script type="module" src="../assets/app.js"></script>
 </body>
 </html>

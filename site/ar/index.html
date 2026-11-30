@@ -41,7 +41,6 @@
     </a>
     <nav class="site-nav" aria-label="Poppix">
       <a href="#how">طريقة العمل</a>
-      <a href="#pricing">الأسعار</a>
       <a href="#faq">الأسئلة الشائعة</a>
     </nav>
     <label class="lang-select"><span class="sr-only">اللغة</span><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M3 12h18M12 3c2.5 2.7 3.8 5.7 3.8 9s-1.3 6.3-3.8 9c-2.5-2.7-3.8-5.7-3.8-9S9.5 5.7 12 3z" fill="none" stroke="currentColor" stroke-width="1.8"/></svg><select id="lang" data-base="../"><option value="en">English</option><option value="es">Español</option><option value="fr">Français</option><option value="de">Deutsch</option><option value="pt">Português</option><option value="it">Italiano</option><option value="nl">Nederlands</option><option value="ar" selected>العربية</option><option value="hi">हिन्दी</option><option value="zh">简体中文</option><option value="ja">日本語</option><option value="ko">한국어</option><option value="ru">Русский</option><option value="tr">Türkçe</option><option value="id">Bahasa Indonesia</option></select></label>
@@ -55,7 +54,7 @@
         <h1>الخلفية تختفي.<br><em>ويبقى موضوعك.</em></h1>
         <p class="lead">ارفع صورة وستُزال الخلفية تلقائيًا. صحّح التفاصيل بالفرشاة، وضع خلفية جديدة، وحسّن الألوان، ثم نزّل الصورة.</p>
         <ul class="hero-points">
-          <li>مجاني بالجودة العادية</li>
+          <li>مجاني 100%</li>
           <li>صورك تبقى على جهازك</li>
           <li>بدون تسجيل</li>
         </ul>
@@ -107,33 +106,6 @@
       </ol>
     </section>
 
-    <section class="pricing" id="pricing">
-      <h2 class="section-title">الأسعار</h2>
-      <div class="plans">
-        <div class="plan">
-          <h3>مجاني</h3>
-          <p class="price">0 $</p>
-          <ul>
-            <li>إزالة خلفية بلا حدود</li>
-            <li>تعديل وخلفيات وتحسين</li>
-            <li>تنزيل حتى 1500 بكسل</li>
-          </ul>
-          <button class="btn btn-ghost" data-action="pick">ابدأ الآن</button>
-        </div>
-        <div class="plan plan-hd">
-          <span class="badge">قريبًا</span>
-          <h3>باقات HD</h3>
-          <p class="price">رصيد</p>
-          <ul>
-            <li>الدقة الأصلية</li>
-            <li>تكبير بالذكاء الاصطناعي ×2 و×4</li>
-            <li>رصيد واحد = صورة HD واحدة، بدون اشتراك</li>
-          </ul>
-          <button class="btn btn-ghost" data-action="hd-info">اعرف المزيد</button>
-        </div>
-      </div>
-    </section>
-
     <section class="faq" id="faq">
       <h2 class="section-title">الأسئلة الشائعة</h2>
       <details><summary>هل تُرفع صوري إلى خادم؟</summary><p>لا. تتم إزالة الخلفية والتعديل داخل متصفحك وعلى جهازك. هذا الموقع لا يرسل أي صورة ولا يحتفظ بها.</p></details>
@@ -151,7 +123,6 @@
       <a href="../guides/">أدلة</a>
       <a href="../contact.html">اتصل بنا</a>
       <a href="../terms.html">شروط الاستخدام</a>
-      <a href="../sales.html">شروط البيع</a>
       <a href="../privacy.html">الخصوصية</a>
       <a href="../cookies.html">ملفات تعريف الارتباط</a>
       <a href="../legal.html">إشعار قانوني</a>
@@ -280,34 +251,18 @@
       <p class="fmt-note" id="fmt-note"></p>
       <div class="dl-options">
         <button class="dl-opt" value="std" id="dl-std">
-          <strong>عادية</strong>
+          <strong>تنزيل</strong>
           <span id="dl-std-size"></span>
           <em>مجاني</em>
-        </button>
-        <button class="dl-opt dl-hd" value="hd" id="dl-hd">
-          <strong>HD</strong>
-          <span id="dl-hd-size"></span>
-          <em>قريبًا · رصيد</em>
         </button>
       </div>
       <button class="modal-x" value="cancel" aria-label="إغلاق">×</button>
     </form>
   </dialog>
 
-  <dialog class="modal" id="hd-modal">
-    <form method="dialog" class="modal-card">
-      <h2>HD: قريبًا</h2>
-      <p>سيمنحك تنزيل HD صورتك بدقتها الأصلية، مع تكبير بالذكاء الاصطناعي ×2 أو ×4 للطباعة والشاشات الكبيرة.</p>
-      <p>سيعمل بباقات رصيد بدون اشتراك: رصيد واحد = صورة HD واحدة.</p>
-      <p class="muted">حتى ذلك الحين، التنزيل العادي مجاني.</p>
-      <button class="btn btn-primary" value="ok">حسنًا</button>
-      <button class="modal-x" value="cancel" aria-label="إغلاق">×</button>
-    </form>
-  </dialog>
-
   <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
 
-  <script type="application/json" id="i18n">{"bg_color":"لون","bg_gradients":"تدرّجات","bg_image":"صورة","bg_blur":"تمويه الأصل","bg_own":"صورتي الخاصة","bg_shadow":"ظل أسفل الموضوع","bg_transparent":"شفاف","bg_custom":"لون مخصص","dl_format":"الصيغة","dl_crop":"القص حول الموضوع","dl_std":"عادية","dl_free":"مجاني","dl_hd_soon":"قريبًا · رصيد","dl_upto":"حتى {w} × {h} بكسل","dl_jpg_note":"صيغة JPG لا تدعم الشفافية: ستكون الخلفية بيضاء.","dl_png_note":"ستبقى الخلفية شفافة.","js_preparing":"جارٍ تجهيز الذكاء الاصطناعي…","js_download_once":"تنزيل لمرة واحدة: {a} / {b} ميغابايت","js_removing":"جارٍ إزالة الخلفية…","js_analyzing":"تحليل الصورة","js_edges":"تحسين الحواف","js_starting":"تشغيل المحرك","js_not_image":"هذا الملف ليس صورة.","js_cant_read":"تعذّرت قراءة هذه الصورة. جرّب JPG أو PNG (صور HEIC من آيفون لا تعمل في كل المتصفحات).","js_done":"أُزيلت الخلفية في {s} ثانية","js_failed":"فشلت إزالة الخلفية: {e}. جرّب متصفحًا حديثًا (Chrome أو Edge أو Firefox أو Safari).","js_enhanced":"تم تطبيق التحسين التلقائي","js_export_fail":"التصدير غير ممكن في هذا المتصفح.","js_downloaded":"تم تنزيل الصورة ({w} × {h} بكسل)","js_mask_reset":"تمت استعادة القص التلقائي","js_bg_fail":"تعذّرت قراءة صورة الخلفية هذه."}</script>
+  <script type="application/json" id="i18n">{"bg_color":"لون","bg_gradients":"تدرّجات","bg_image":"صورة","bg_blur":"تمويه الأصل","bg_own":"صورتي الخاصة","bg_shadow":"ظل أسفل الموضوع","bg_transparent":"شفاف","bg_custom":"لون مخصص","dl_format":"الصيغة","dl_crop":"القص حول الموضوع","dl_free":"مجاني","dl_jpg_note":"صيغة JPG لا تدعم الشفافية: ستكون الخلفية بيضاء.","dl_png_note":"ستبقى الخلفية شفافة.","js_preparing":"جارٍ تجهيز الذكاء الاصطناعي…","js_download_once":"تنزيل لمرة واحدة: {a} / {b} ميغابايت","js_removing":"جارٍ إزالة الخلفية…","js_analyzing":"تحليل الصورة","js_edges":"تحسين الحواف","js_starting":"تشغيل المحرك","js_not_image":"هذا الملف ليس صورة.","js_cant_read":"تعذّرت قراءة هذه الصورة. جرّب JPG أو PNG (صور HEIC من آيفون لا تعمل في كل المتصفحات).","js_done":"أُزيلت الخلفية في {s} ثانية","js_failed":"فشلت إزالة الخلفية: {e}. جرّب متصفحًا حديثًا (Chrome أو Edge أو Firefox أو Safari).","js_enhanced":"تم تطبيق التحسين التلقائي","js_export_fail":"التصدير غير ممكن في هذا المتصفح.","js_downloaded":"تم تنزيل الصورة ({w} × {h} بكسل)","js_mask_reset":"تمت استعادة القص التلقائي","js_bg_fail":"تعذّرت قراءة صورة الخلفية هذه."}</script>
   <script type="module" src="../assets/app.js"></script>
 </body>
 </html>

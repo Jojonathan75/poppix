@@ -41,7 +41,6 @@
     </a>
     <nav class="site-nav" aria-label="Poppix">
       <a href="#how">So funktioniert's</a>
-      <a href="#pricing">Preise</a>
       <a href="#faq">FAQ</a>
     </nav>
     <label class="lang-select"><span class="sr-only">Sprache</span><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M3 12h18M12 3c2.5 2.7 3.8 5.7 3.8 9s-1.3 6.3-3.8 9c-2.5-2.7-3.8-5.7-3.8-9S9.5 5.7 12 3z" fill="none" stroke="currentColor" stroke-width="1.8"/></svg><select id="lang" data-base="../"><option value="en">English</option><option value="es">Español</option><option value="fr">Français</option><option value="de" selected>Deutsch</option><option value="pt">Português</option><option value="it">Italiano</option><option value="nl">Nederlands</option><option value="ar">العربية</option><option value="hi">हिन्दी</option><option value="zh">简体中文</option><option value="ja">日本語</option><option value="ko">한국어</option><option value="ru">Русский</option><option value="tr">Türkçe</option><option value="id">Bahasa Indonesia</option></select></label>
@@ -55,7 +54,7 @@
         <h1>Der Hintergrund verschwindet.<br><em>Dein Motiv bleibt.</em></h1>
         <p class="lead">Lade ein Foto hoch und der Hintergrund wird automatisch entfernt. Korrigiere Details mit dem Pinsel, wähle einen neuen Hintergrund, verbessere die Farben und lade es herunter.</p>
         <ul class="hero-points">
-          <li>Kostenlos in Standardqualität</li>
+          <li>100 % kostenlos</li>
           <li>Deine Fotos bleiben auf deinem Gerät</li>
           <li>Ohne Anmeldung</li>
         </ul>
@@ -107,33 +106,6 @@
       </ol>
     </section>
 
-    <section class="pricing" id="pricing">
-      <h2 class="section-title">Preise</h2>
-      <div class="plans">
-        <div class="plan">
-          <h3>Kostenlos</h3>
-          <p class="price">0 €</p>
-          <ul>
-            <li>Unbegrenzte Freistellungen</li>
-            <li>Retusche, Hintergründe und Verbesserung</li>
-            <li>Downloads bis 1500 px</li>
-          </ul>
-          <button class="btn btn-ghost" data-action="pick">Loslegen</button>
-        </div>
-        <div class="plan plan-hd">
-          <span class="badge">Bald verfügbar</span>
-          <h3>HD-Pakete</h3>
-          <p class="price">Credits</p>
-          <ul>
-            <li>Originalauflösung</li>
-            <li>KI-Vergrößerung ×2 und ×4</li>
-            <li>1 Credit = 1 HD-Bild, kein Abo</li>
-          </ul>
-          <button class="btn btn-ghost" data-action="hd-info">Mehr erfahren</button>
-        </div>
-      </div>
-    </section>
-
     <section class="faq" id="faq">
       <h2 class="section-title">Häufige Fragen</h2>
       <details><summary>Werden meine Fotos auf einen Server hochgeladen?</summary><p>Nein. Freistellung und Bearbeitung berechnet dein Browser auf deinem Gerät. Diese Website sendet oder speichert keine Bilder.</p></details>
@@ -151,7 +123,6 @@
       <a href="../guides/">Ratgeber</a>
       <a href="../contact.html">Kontakt</a>
       <a href="../terms.html">Nutzungsbedingungen</a>
-      <a href="../sales.html">Verkaufsbedingungen</a>
       <a href="../privacy.html">Datenschutz</a>
       <a href="../cookies.html">Cookies</a>
       <a href="../legal.html">Impressum</a>
@@ -280,34 +251,18 @@
       <p class="fmt-note" id="fmt-note"></p>
       <div class="dl-options">
         <button class="dl-opt" value="std" id="dl-std">
-          <strong>Standard</strong>
+          <strong>Herunterladen</strong>
           <span id="dl-std-size"></span>
           <em>Kostenlos</em>
-        </button>
-        <button class="dl-opt dl-hd" value="hd" id="dl-hd">
-          <strong>HD</strong>
-          <span id="dl-hd-size"></span>
-          <em>Bald · Credits</em>
         </button>
       </div>
       <button class="modal-x" value="cancel" aria-label="Schließen">×</button>
     </form>
   </dialog>
 
-  <dialog class="modal" id="hd-modal">
-    <form method="dialog" class="modal-card">
-      <h2>HD: bald verfügbar</h2>
-      <p>Der HD-Download liefert dein Bild in Originalauflösung, mit KI-Vergrößerung ×2 oder ×4 für Druck und große Bildschirme.</p>
-      <p>Er funktioniert mit Credit-Paketen, ohne Abo: 1 Credit = 1 HD-Bild.</p>
-      <p class="muted">Bis dahin ist der Standard-Download kostenlos.</p>
-      <button class="btn btn-primary" value="ok">Verstanden</button>
-      <button class="modal-x" value="cancel" aria-label="Schließen">×</button>
-    </form>
-  </dialog>
-
   <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
 
-  <script type="application/json" id="i18n">{"bg_color":"Farbe","bg_gradients":"Verläufe","bg_image":"Bild","bg_blur":"Original weichzeichnen","bg_own":"Eigenes Bild","bg_shadow":"Schatten unter dem Motiv","bg_transparent":"Transparent","bg_custom":"Eigene Farbe","dl_format":"Format","dl_crop":"Auf Motiv zuschneiden","dl_std":"Standard","dl_free":"Kostenlos","dl_hd_soon":"Bald · Credits","dl_upto":"bis {w} × {h} px","dl_jpg_note":"JPG unterstützt keine Transparenz: der Hintergrund wird weiß.","dl_png_note":"Transparenter Hintergrund bleibt erhalten.","js_preparing":"KI wird vorbereitet…","js_download_once":"Einmaliger Download: {a} / {b} MB","js_removing":"Hintergrund wird entfernt…","js_analyzing":"Bild wird analysiert","js_edges":"Kanten werden verfeinert","js_starting":"Engine wird gestartet","js_not_image":"Diese Datei ist kein Bild.","js_cant_read":"Dieses Bild kann nicht gelesen werden. Versuche JPG oder PNG (HEIC-Fotos vom iPhone gehen nicht in jedem Browser).","js_done":"Hintergrund in {s} s entfernt","js_failed":"Entfernen fehlgeschlagen: {e}. Versuche einen aktuellen Browser (Chrome, Edge, Firefox, Safari).","js_enhanced":"Automatische Verbesserung angewendet","js_export_fail":"Export in diesem Browser nicht möglich.","js_downloaded":"Bild heruntergeladen ({w} × {h} px)","js_mask_reset":"Automatische Freistellung wiederhergestellt","js_bg_fail":"Dieses Hintergrundbild kann nicht gelesen werden."}</script>
+  <script type="application/json" id="i18n">{"bg_color":"Farbe","bg_gradients":"Verläufe","bg_image":"Bild","bg_blur":"Original weichzeichnen","bg_own":"Eigenes Bild","bg_shadow":"Schatten unter dem Motiv","bg_transparent":"Transparent","bg_custom":"Eigene Farbe","dl_format":"Format","dl_crop":"Auf Motiv zuschneiden","dl_free":"Kostenlos","dl_jpg_note":"JPG unterstützt keine Transparenz: der Hintergrund wird weiß.","dl_png_note":"Transparenter Hintergrund bleibt erhalten.","js_preparing":"KI wird vorbereitet…","js_download_once":"Einmaliger Download: {a} / {b} MB","js_removing":"Hintergrund wird entfernt…","js_analyzing":"Bild wird analysiert","js_edges":"Kanten werden verfeinert","js_starting":"Engine wird gestartet","js_not_image":"Diese Datei ist kein Bild.","js_cant_read":"Dieses Bild kann nicht gelesen werden. Versuche JPG oder PNG (HEIC-Fotos vom iPhone gehen nicht in jedem Browser).","js_done":"Hintergrund in {s} s entfernt","js_failed":"Entfernen fehlgeschlagen: {e}. Versuche einen aktuellen Browser (Chrome, Edge, Firefox, Safari).","js_enhanced":"Automatische Verbesserung angewendet","js_export_fail":"Export in diesem Browser nicht möglich.","js_downloaded":"Bild heruntergeladen ({w} × {h} px)","js_mask_reset":"Automatische Freistellung wiederhergestellt","js_bg_fail":"Dieses Hintergrundbild kann nicht gelesen werden."}</script>
   <script type="module" src="../assets/app.js"></script>
 </body>
 </html>

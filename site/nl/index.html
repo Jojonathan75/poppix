@@ -41,7 +41,6 @@
     </a>
     <nav class="site-nav" aria-label="Poppix">
       <a href="#how">Hoe het werkt</a>
-      <a href="#pricing">Prijzen</a>
       <a href="#faq">FAQ</a>
     </nav>
     <label class="lang-select"><span class="sr-only">Taal</span><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M3 12h18M12 3c2.5 2.7 3.8 5.7 3.8 9s-1.3 6.3-3.8 9c-2.5-2.7-3.8-5.7-3.8-9S9.5 5.7 12 3z" fill="none" stroke="currentColor" stroke-width="1.8"/></svg><select id="lang" data-base="../"><option value="en">English</option><option value="es">Español</option><option value="fr">Français</option><option value="de">Deutsch</option><option value="pt">Português</option><option value="it">Italiano</option><option value="nl" selected>Nederlands</option><option value="ar">العربية</option><option value="hi">हिन्दी</option><option value="zh">简体中文</option><option value="ja">日本語</option><option value="ko">한국어</option><option value="ru">Русский</option><option value="tr">Türkçe</option><option value="id">Bahasa Indonesia</option></select></label>
@@ -55,7 +54,7 @@
         <h1>De achtergrond verdwijnt.<br><em>Je onderwerp blijft.</em></h1>
         <p class="lead">Upload een foto en de achtergrond wordt automatisch verwijderd. Werk details bij met een penseel, kies een nieuwe achtergrond, verbeter de kleuren en download.</p>
         <ul class="hero-points">
-          <li>Gratis in standaardkwaliteit</li>
+          <li>100% gratis</li>
           <li>Je foto's blijven op je apparaat</li>
           <li>Geen account nodig</li>
         </ul>
@@ -107,33 +106,6 @@
       </ol>
     </section>
 
-    <section class="pricing" id="pricing">
-      <h2 class="section-title">Prijzen</h2>
-      <div class="plans">
-        <div class="plan">
-          <h3>Gratis</h3>
-          <p class="price">€ 0</p>
-          <ul>
-            <li>Onbeperkt achtergronden verwijderen</li>
-            <li>Retoucheren, achtergronden en verbeteren</li>
-            <li>Downloads tot 1500 px</li>
-          </ul>
-          <button class="btn btn-ghost" data-action="pick">Beginnen</button>
-        </div>
-        <div class="plan plan-hd">
-          <span class="badge">Binnenkort</span>
-          <h3>HD-pakketten</h3>
-          <p class="price">Credits</p>
-          <ul>
-            <li>Originele resolutie</li>
-            <li>AI-vergroting ×2 en ×4</li>
-            <li>1 credit = 1 HD-afbeelding, geen abonnement</li>
-          </ul>
-          <button class="btn btn-ghost" data-action="hd-info">Meer info</button>
-        </div>
-      </div>
-    </section>
-
     <section class="faq" id="faq">
       <h2 class="section-title">Veelgestelde vragen</h2>
       <details><summary>Worden mijn foto's naar een server geüpload?</summary><p>Nee. Uitsnijden en bewerken gebeurt in je browser, op je eigen apparaat. Deze site verstuurt of bewaart geen afbeeldingen.</p></details>
@@ -151,7 +123,6 @@
       <a href="../guides/">Handleidingen</a>
       <a href="../contact.html">Contact</a>
       <a href="../terms.html">Gebruiksvoorwaarden</a>
-      <a href="../sales.html">Verkoopvoorwaarden</a>
       <a href="../privacy.html">Privacy</a>
       <a href="../cookies.html">Cookies</a>
       <a href="../legal.html">Juridische informatie</a>
@@ -280,34 +251,18 @@
       <p class="fmt-note" id="fmt-note"></p>
       <div class="dl-options">
         <button class="dl-opt" value="std" id="dl-std">
-          <strong>Standaard</strong>
+          <strong>Downloaden</strong>
           <span id="dl-std-size"></span>
           <em>Gratis</em>
-        </button>
-        <button class="dl-opt dl-hd" value="hd" id="dl-hd">
-          <strong>HD</strong>
-          <span id="dl-hd-size"></span>
-          <em>Binnenkort · credits</em>
         </button>
       </div>
       <button class="modal-x" value="cancel" aria-label="Sluiten">×</button>
     </form>
   </dialog>
 
-  <dialog class="modal" id="hd-modal">
-    <form method="dialog" class="modal-card">
-      <h2>HD: binnenkort</h2>
-      <p>Met HD-download krijg je je afbeelding in de originele resolutie, met AI-vergroting ×2 of ×4 voor print en grote schermen.</p>
-      <p>Het werkt met creditpakketten, zonder abonnement: 1 credit = 1 HD-afbeelding.</p>
-      <p class="muted">Tot die tijd is de standaarddownload gratis.</p>
-      <button class="btn btn-primary" value="ok">Begrepen</button>
-      <button class="modal-x" value="cancel" aria-label="Sluiten">×</button>
-    </form>
-  </dialog>
-
   <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
 
-  <script type="application/json" id="i18n">{"bg_color":"Kleur","bg_gradients":"Verlopen","bg_image":"Afbeelding","bg_blur":"Origineel vervagen","bg_own":"Eigen afbeelding","bg_shadow":"Schaduw onder het onderwerp","bg_transparent":"Transparant","bg_custom":"Eigen kleur","dl_format":"Formaat","dl_crop":"Bijsnijden tot onderwerp","dl_std":"Standaard","dl_free":"Gratis","dl_hd_soon":"Binnenkort · credits","dl_upto":"tot {w} × {h} px","dl_jpg_note":"JPG ondersteunt geen transparantie: de achtergrond wordt wit.","dl_png_note":"Transparante achtergrond blijft behouden.","js_preparing":"AI wordt voorbereid…","js_download_once":"Eenmalige download: {a} / {b} MB","js_removing":"Achtergrond verwijderen…","js_analyzing":"Afbeelding analyseren","js_edges":"Randen verfijnen","js_starting":"Engine starten","js_not_image":"Dit bestand is geen afbeelding.","js_cant_read":"Deze afbeelding kan niet worden gelezen. Probeer JPG of PNG (HEIC-foto's van iPhone werken niet in elke browser).","js_done":"Achtergrond verwijderd in {s} s","js_failed":"Verwijderen mislukt: {e}. Probeer een recente browser (Chrome, Edge, Firefox, Safari).","js_enhanced":"Automatische verbetering toegepast","js_export_fail":"Exporteren is niet mogelijk in deze browser.","js_downloaded":"Afbeelding gedownload ({w} × {h} px)","js_mask_reset":"Automatische uitsnede hersteld","js_bg_fail":"Deze achtergrondafbeelding kan niet worden gelezen."}</script>
+  <script type="application/json" id="i18n">{"bg_color":"Kleur","bg_gradients":"Verlopen","bg_image":"Afbeelding","bg_blur":"Origineel vervagen","bg_own":"Eigen afbeelding","bg_shadow":"Schaduw onder het onderwerp","bg_transparent":"Transparant","bg_custom":"Eigen kleur","dl_format":"Formaat","dl_crop":"Bijsnijden tot onderwerp","dl_free":"Gratis","dl_jpg_note":"JPG ondersteunt geen transparantie: de achtergrond wordt wit.","dl_png_note":"Transparante achtergrond blijft behouden.","js_preparing":"AI wordt voorbereid…","js_download_once":"Eenmalige download: {a} / {b} MB","js_removing":"Achtergrond verwijderen…","js_analyzing":"Afbeelding analyseren","js_edges":"Randen verfijnen","js_starting":"Engine starten","js_not_image":"Dit bestand is geen afbeelding.","js_cant_read":"Deze afbeelding kan niet worden gelezen. Probeer JPG of PNG (HEIC-foto's van iPhone werken niet in elke browser).","js_done":"Achtergrond verwijderd in {s} s","js_failed":"Verwijderen mislukt: {e}. Probeer een recente browser (Chrome, Edge, Firefox, Safari).","js_enhanced":"Automatische verbetering toegepast","js_export_fail":"Exporteren is niet mogelijk in deze browser.","js_downloaded":"Afbeelding gedownload ({w} × {h} px)","js_mask_reset":"Automatische uitsnede hersteld","js_bg_fail":"Deze achtergrondafbeelding kan niet worden gelezen."}</script>
   <script type="module" src="../assets/app.js"></script>
 </body>
 </html>

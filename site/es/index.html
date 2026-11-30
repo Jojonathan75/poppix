@@ -41,7 +41,6 @@
     </a>
     <nav class="site-nav" aria-label="Poppix">
       <a href="#how">Cómo funciona</a>
-      <a href="#pricing">Precios</a>
       <a href="#faq">Preguntas</a>
     </nav>
     <label class="lang-select"><span class="sr-only">Idioma</span><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M3 12h18M12 3c2.5 2.7 3.8 5.7 3.8 9s-1.3 6.3-3.8 9c-2.5-2.7-3.8-5.7-3.8-9S9.5 5.7 12 3z" fill="none" stroke="currentColor" stroke-width="1.8"/></svg><select id="lang" data-base="../"><option value="en">English</option><option value="es" selected>Español</option><option value="fr">Français</option><option value="de">Deutsch</option><option value="pt">Português</option><option value="it">Italiano</option><option value="nl">Nederlands</option><option value="ar">العربية</option><option value="hi">हिन्दी</option><option value="zh">简体中文</option><option value="ja">日本語</option><option value="ko">한국어</option><option value="ru">Русский</option><option value="tr">Türkçe</option><option value="id">Bahasa Indonesia</option></select></label>
@@ -55,7 +54,7 @@
         <h1>El fondo desaparece.<br><em>Tu sujeto se queda.</em></h1>
         <p class="lead">Sube una foto y el fondo se elimina automáticamente. Corrige los detalles con un pincel, añade un fondo nuevo, mejora los colores y descarga.</p>
         <ul class="hero-points">
-          <li>Gratis en calidad estándar</li>
+          <li>100 % gratis</li>
           <li>Tus fotos se quedan en tu dispositivo</li>
           <li>Sin registro</li>
         </ul>
@@ -107,33 +106,6 @@
       </ol>
     </section>
 
-    <section class="pricing" id="pricing">
-      <h2 class="section-title">Precios</h2>
-      <div class="plans">
-        <div class="plan">
-          <h3>Gratis</h3>
-          <p class="price">0 €</p>
-          <ul>
-            <li>Recortes ilimitados</li>
-            <li>Retoque, fondos y mejora</li>
-            <li>Descargas de hasta 1500 px</li>
-          </ul>
-          <button class="btn btn-ghost" data-action="pick">Empezar</button>
-        </div>
-        <div class="plan plan-hd">
-          <span class="badge">Próximamente</span>
-          <h3>Packs HD</h3>
-          <p class="price">Créditos</p>
-          <ul>
-            <li>Resolución original</li>
-            <li>Ampliación con IA ×2 y ×4</li>
-            <li>1 crédito = 1 imagen HD, sin suscripción</li>
-          </ul>
-          <button class="btn btn-ghost" data-action="hd-info">Saber más</button>
-        </div>
-      </div>
-    </section>
-
     <section class="faq" id="faq">
       <h2 class="section-title">Preguntas frecuentes</h2>
       <details><summary>¿Mis fotos se suben a un servidor?</summary><p>No. El recorte y la edición los calcula tu navegador, en tu dispositivo. Este sitio no envía ni guarda ninguna imagen.</p></details>
@@ -151,7 +123,6 @@
       <a href="../guides/">Guías</a>
       <a href="../contact.html">Contacto</a>
       <a href="../terms.html">Condiciones de uso</a>
-      <a href="../sales.html">Condiciones de venta</a>
       <a href="../privacy.html">Privacidad</a>
       <a href="../cookies.html">Cookies</a>
       <a href="../legal.html">Aviso legal</a>
@@ -280,34 +251,18 @@
       <p class="fmt-note" id="fmt-note"></p>
       <div class="dl-options">
         <button class="dl-opt" value="std" id="dl-std">
-          <strong>Estándar</strong>
+          <strong>Descargar</strong>
           <span id="dl-std-size"></span>
           <em>Gratis</em>
-        </button>
-        <button class="dl-opt dl-hd" value="hd" id="dl-hd">
-          <strong>HD</strong>
-          <span id="dl-hd-size"></span>
-          <em>Próximamente · créditos</em>
         </button>
       </div>
       <button class="modal-x" value="cancel" aria-label="Cerrar">×</button>
     </form>
   </dialog>
 
-  <dialog class="modal" id="hd-modal">
-    <form method="dialog" class="modal-card">
-      <h2>HD: próximamente</h2>
-      <p>La descarga HD te dará la imagen en su resolución original, con ampliación por IA ×2 o ×4 para impresiones y pantallas grandes.</p>
-      <p>Funcionará con packs de créditos, sin suscripción: 1 crédito = 1 imagen HD.</p>
-      <p class="muted">Mientras tanto, la descarga estándar es gratis.</p>
-      <button class="btn btn-primary" value="ok">Entendido</button>
-      <button class="modal-x" value="cancel" aria-label="Cerrar">×</button>
-    </form>
-  </dialog>
-
   <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
 
-  <script type="application/json" id="i18n">{"bg_color":"Color","bg_gradients":"Degradados","bg_image":"Imagen","bg_blur":"Desenfocar el original","bg_own":"Mi propia imagen","bg_shadow":"Sombra bajo el sujeto","bg_transparent":"Transparente","bg_custom":"Color personalizado","dl_format":"Formato","dl_crop":"Recortar al sujeto","dl_std":"Estándar","dl_free":"Gratis","dl_hd_soon":"Próximamente · créditos","dl_upto":"hasta {w} × {h} px","dl_jpg_note":"JPG no admite transparencia: el fondo será blanco.","dl_png_note":"Se conserva el fondo transparente.","js_preparing":"Preparando la IA…","js_download_once":"Descarga única: {a} / {b} MB","js_removing":"Quitando el fondo…","js_analyzing":"Analizando la imagen","js_edges":"Afinando los bordes","js_starting":"Iniciando el motor","js_not_image":"Este archivo no es una imagen.","js_cant_read":"No se puede leer esta imagen. Prueba con JPG o PNG (las fotos HEIC de iPhone no funcionan en todos los navegadores).","js_done":"Fondo eliminado en {s} s","js_failed":"No se pudo quitar el fondo: {e}. Prueba un navegador reciente (Chrome, Edge, Firefox, Safari).","js_enhanced":"Mejora automática aplicada","js_export_fail":"No se puede exportar en este navegador.","js_downloaded":"Imagen descargada ({w} × {h} px)","js_mask_reset":"Recorte automático restaurado","js_bg_fail":"No se puede leer esta imagen de fondo."}</script>
+  <script type="application/json" id="i18n">{"bg_color":"Color","bg_gradients":"Degradados","bg_image":"Imagen","bg_blur":"Desenfocar el original","bg_own":"Mi propia imagen","bg_shadow":"Sombra bajo el sujeto","bg_transparent":"Transparente","bg_custom":"Color personalizado","dl_format":"Formato","dl_crop":"Recortar al sujeto","dl_free":"Gratis","dl_jpg_note":"JPG no admite transparencia: el fondo será blanco.","dl_png_note":"Se conserva el fondo transparente.","js_preparing":"Preparando la IA…","js_download_once":"Descarga única: {a} / {b} MB","js_removing":"Quitando el fondo…","js_analyzing":"Analizando la imagen","js_edges":"Afinando los bordes","js_starting":"Iniciando el motor","js_not_image":"Este archivo no es una imagen.","js_cant_read":"No se puede leer esta imagen. Prueba con JPG o PNG (las fotos HEIC de iPhone no funcionan en todos los navegadores).","js_done":"Fondo eliminado en {s} s","js_failed":"No se pudo quitar el fondo: {e}. Prueba un navegador reciente (Chrome, Edge, Firefox, Safari).","js_enhanced":"Mejora automática aplicada","js_export_fail":"No se puede exportar en este navegador.","js_downloaded":"Imagen descargada ({w} × {h} px)","js_mask_reset":"Recorte automático restaurado","js_bg_fail":"No se puede leer esta imagen de fondo."}</script>
   <script type="module" src="../assets/app.js"></script>
 </body>
 </html>

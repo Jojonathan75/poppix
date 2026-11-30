@@ -41,7 +41,6 @@
     </a>
     <nav class="site-nav" aria-label="Poppix">
       <a href="#how">Nasıl çalışır</a>
-      <a href="#pricing">Fiyatlar</a>
       <a href="#faq">SSS</a>
     </nav>
     <label class="lang-select"><span class="sr-only">Dil</span><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M3 12h18M12 3c2.5 2.7 3.8 5.7 3.8 9s-1.3 6.3-3.8 9c-2.5-2.7-3.8-5.7-3.8-9S9.5 5.7 12 3z" fill="none" stroke="currentColor" stroke-width="1.8"/></svg><select id="lang" data-base="../"><option value="en">English</option><option value="es">Español</option><option value="fr">Français</option><option value="de">Deutsch</option><option value="pt">Português</option><option value="it">Italiano</option><option value="nl">Nederlands</option><option value="ar">العربية</option><option value="hi">हिन्दी</option><option value="zh">简体中文</option><option value="ja">日本語</option><option value="ko">한국어</option><option value="ru">Русский</option><option value="tr" selected>Türkçe</option><option value="id">Bahasa Indonesia</option></select></label>
@@ -55,7 +54,7 @@
         <h1>Arka plan gider.<br><em>Ana nesne kalır.</em></h1>
         <p class="lead">Bir fotoğraf yükleyin, arka plan otomatik olarak kaldırılsın. Ayrıntıları fırçayla düzeltin, yeni arka plan ekleyin, renkleri iyileştirin ve indirin.</p>
         <ul class="hero-points">
-          <li>Standart kalitede ücretsiz</li>
+          <li>%100 ücretsiz</li>
           <li>Fotoğraflarınız cihazınızda kalır</li>
           <li>Kayıt gerekmez</li>
         </ul>
@@ -107,33 +106,6 @@
       </ol>
     </section>
 
-    <section class="pricing" id="pricing">
-      <h2 class="section-title">Fiyatlar</h2>
-      <div class="plans">
-        <div class="plan">
-          <h3>Ücretsiz</h3>
-          <p class="price">0 ₺</p>
-          <ul>
-            <li>Sınırsız arka plan kaldırma</li>
-            <li>Rötuş, arka planlar ve iyileştirme</li>
-            <li>1500 px'e kadar indirme</li>
-          </ul>
-          <button class="btn btn-ghost" data-action="pick">Başlayın</button>
-        </div>
-        <div class="plan plan-hd">
-          <span class="badge">Yakında</span>
-          <h3>HD paketleri</h3>
-          <p class="price">Kredi</p>
-          <ul>
-            <li>Orijinal çözünürlük</li>
-            <li>Yapay zekâ ile ×2 ve ×4 büyütme</li>
-            <li>1 kredi = 1 HD görsel, abonelik yok</li>
-          </ul>
-          <button class="btn btn-ghost" data-action="hd-info">Daha fazla bilgi</button>
-        </div>
-      </div>
-    </section>
-
     <section class="faq" id="faq">
       <h2 class="section-title">Sık sorulan sorular</h2>
       <details><summary>Fotoğraflarım bir sunucuya yükleniyor mu?</summary><p>Hayır. Arka plan kaldırma ve düzenleme tarayıcınızda, cihazınızda yapılır. Bu site hiçbir görseli göndermez veya saklamaz.</p></details>
@@ -151,7 +123,6 @@
       <a href="../guides/">Rehberler</a>
       <a href="../contact.html">İletişim</a>
       <a href="../terms.html">Kullanım koşulları</a>
-      <a href="../sales.html">Satış koşulları</a>
       <a href="../privacy.html">Gizlilik</a>
       <a href="../cookies.html">Çerezler</a>
       <a href="../legal.html">Yasal bilgiler</a>
@@ -280,34 +251,18 @@
       <p class="fmt-note" id="fmt-note"></p>
       <div class="dl-options">
         <button class="dl-opt" value="std" id="dl-std">
-          <strong>Standart</strong>
+          <strong>İndir</strong>
           <span id="dl-std-size"></span>
           <em>Ücretsiz</em>
-        </button>
-        <button class="dl-opt dl-hd" value="hd" id="dl-hd">
-          <strong>HD</strong>
-          <span id="dl-hd-size"></span>
-          <em>Yakında · kredi</em>
         </button>
       </div>
       <button class="modal-x" value="cancel" aria-label="Kapat">×</button>
     </form>
   </dialog>
 
-  <dialog class="modal" id="hd-modal">
-    <form method="dialog" class="modal-card">
-      <h2>HD: yakında</h2>
-      <p>HD indirme, görselinizi orijinal çözünürlükte, baskı ve büyük ekranlar için yapay zekâ ile ×2 veya ×4 büyütülmüş olarak verir.</p>
-      <p>Abonelik olmadan kredi paketleriyle çalışır: 1 kredi = 1 HD görsel.</p>
-      <p class="muted">O zamana kadar standart indirme ücretsiz.</p>
-      <button class="btn btn-primary" value="ok">Anladım</button>
-      <button class="modal-x" value="cancel" aria-label="Kapat">×</button>
-    </form>
-  </dialog>
-
   <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
 
-  <script type="application/json" id="i18n">{"bg_color":"Renk","bg_gradients":"Degradeler","bg_image":"Görsel","bg_blur":"Orijinali bulanıklaştır","bg_own":"Kendi görselim","bg_shadow":"Nesnenin altına gölge","bg_transparent":"Şeffaf","bg_custom":"Özel renk","dl_format":"Biçim","dl_crop":"Nesneye göre kırp","dl_std":"Standart","dl_free":"Ücretsiz","dl_hd_soon":"Yakında · kredi","dl_upto":"{w} × {h} px'e kadar","dl_jpg_note":"JPG şeffaflığı desteklemez: arka plan beyaz olur.","dl_png_note":"Şeffaf arka plan korunur.","js_preparing":"Yapay zekâ hazırlanıyor…","js_download_once":"Tek seferlik indirme: {a} / {b} MB","js_removing":"Arka plan kaldırılıyor…","js_analyzing":"Görsel analiz ediliyor","js_edges":"Kenarlar iyileştiriliyor","js_starting":"Motor başlatılıyor","js_not_image":"Bu dosya bir görsel değil.","js_cant_read":"Bu görsel okunamadı. JPG veya PNG deneyin (iPhone HEIC fotoğrafları her tarayıcıda açılmaz).","js_done":"Arka plan {s} sn'de kaldırıldı","js_failed":"Arka plan kaldırılamadı: {e}. Güncel bir tarayıcı deneyin (Chrome, Edge, Firefox, Safari).","js_enhanced":"Otomatik iyileştirme uygulandı","js_export_fail":"Bu tarayıcıda dışa aktarma yapılamıyor.","js_downloaded":"Görsel indirildi ({w} × {h} px)","js_mask_reset":"Otomatik kesim geri yüklendi","js_bg_fail":"Bu arka plan görseli okunamadı."}</script>
+  <script type="application/json" id="i18n">{"bg_color":"Renk","bg_gradients":"Degradeler","bg_image":"Görsel","bg_blur":"Orijinali bulanıklaştır","bg_own":"Kendi görselim","bg_shadow":"Nesnenin altına gölge","bg_transparent":"Şeffaf","bg_custom":"Özel renk","dl_format":"Biçim","dl_crop":"Nesneye göre kırp","dl_free":"Ücretsiz","dl_jpg_note":"JPG şeffaflığı desteklemez: arka plan beyaz olur.","dl_png_note":"Şeffaf arka plan korunur.","js_preparing":"Yapay zekâ hazırlanıyor…","js_download_once":"Tek seferlik indirme: {a} / {b} MB","js_removing":"Arka plan kaldırılıyor…","js_analyzing":"Görsel analiz ediliyor","js_edges":"Kenarlar iyileştiriliyor","js_starting":"Motor başlatılıyor","js_not_image":"Bu dosya bir görsel değil.","js_cant_read":"Bu görsel okunamadı. JPG veya PNG deneyin (iPhone HEIC fotoğrafları her tarayıcıda açılmaz).","js_done":"Arka plan {s} sn'de kaldırıldı","js_failed":"Arka plan kaldırılamadı: {e}. Güncel bir tarayıcı deneyin (Chrome, Edge, Firefox, Safari).","js_enhanced":"Otomatik iyileştirme uygulandı","js_export_fail":"Bu tarayıcıda dışa aktarma yapılamıyor.","js_downloaded":"Görsel indirildi ({w} × {h} px)","js_mask_reset":"Otomatik kesim geri yüklendi","js_bg_fail":"Bu arka plan görseli okunamadı."}</script>
   <script type="module" src="../assets/app.js"></script>
 </body>
 </html>

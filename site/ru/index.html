@@ -41,7 +41,6 @@
     </a>
     <nav class="site-nav" aria-label="Poppix">
       <a href="#how">Как это работает</a>
-      <a href="#pricing">Цены</a>
       <a href="#faq">Вопросы</a>
     </nav>
     <label class="lang-select"><span class="sr-only">Язык</span><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M3 12h18M12 3c2.5 2.7 3.8 5.7 3.8 9s-1.3 6.3-3.8 9c-2.5-2.7-3.8-5.7-3.8-9S9.5 5.7 12 3z" fill="none" stroke="currentColor" stroke-width="1.8"/></svg><select id="lang" data-base="../"><option value="en">English</option><option value="es">Español</option><option value="fr">Français</option><option value="de">Deutsch</option><option value="pt">Português</option><option value="it">Italiano</option><option value="nl">Nederlands</option><option value="ar">العربية</option><option value="hi">हिन्दी</option><option value="zh">简体中文</option><option value="ja">日本語</option><option value="ko">한국어</option><option value="ru" selected>Русский</option><option value="tr">Türkçe</option><option value="id">Bahasa Indonesia</option></select></label>
@@ -55,7 +54,7 @@
         <h1>Фон исчезает.<br><em>Объект остаётся.</em></h1>
         <p class="lead">Загрузите фото, и фон удалится автоматически. Поправьте детали кистью, поставьте новый фон, улучшите цвета и скачайте.</p>
         <ul class="hero-points">
-          <li>Бесплатно в стандартном качестве</li>
+          <li>100% бесплатно</li>
           <li>Фото остаются на вашем устройстве</li>
           <li>Без регистрации</li>
         </ul>
@@ -107,33 +106,6 @@
       </ol>
     </section>
 
-    <section class="pricing" id="pricing">
-      <h2 class="section-title">Цены</h2>
-      <div class="plans">
-        <div class="plan">
-          <h3>Бесплатно</h3>
-          <p class="price">0 $</p>
-          <ul>
-            <li>Безлимитное удаление фона</li>
-            <li>Ретушь, фоны и улучшение</li>
-            <li>Скачивание до 1500 px</li>
-          </ul>
-          <button class="btn btn-ghost" data-action="pick">Начать</button>
-        </div>
-        <div class="plan plan-hd">
-          <span class="badge">Скоро</span>
-          <h3>HD-пакеты</h3>
-          <p class="price">Кредиты</p>
-          <ul>
-            <li>Исходное разрешение</li>
-            <li>Увеличение ИИ ×2 и ×4</li>
-            <li>1 кредит = 1 HD-изображение, без подписки</li>
-          </ul>
-          <button class="btn btn-ghost" data-action="hd-info">Подробнее</button>
-        </div>
-      </div>
-    </section>
-
     <section class="faq" id="faq">
       <h2 class="section-title">Частые вопросы</h2>
       <details><summary>Мои фото загружаются на сервер?</summary><p>Нет. Удаление фона и редактирование выполняет ваш браузер на вашем устройстве. Сайт не отправляет и не хранит изображения.</p></details>
@@ -151,7 +123,6 @@
       <a href="../guides/">Руководства</a>
       <a href="../contact.html">Контакты</a>
       <a href="../terms.html">Условия использования</a>
-      <a href="../sales.html">Условия продажи</a>
       <a href="../privacy.html">Конфиденциальность</a>
       <a href="../cookies.html">Cookie</a>
       <a href="../legal.html">Правовая информация</a>
@@ -280,34 +251,18 @@
       <p class="fmt-note" id="fmt-note"></p>
       <div class="dl-options">
         <button class="dl-opt" value="std" id="dl-std">
-          <strong>Стандарт</strong>
+          <strong>Скачать</strong>
           <span id="dl-std-size"></span>
           <em>Бесплатно</em>
-        </button>
-        <button class="dl-opt dl-hd" value="hd" id="dl-hd">
-          <strong>HD</strong>
-          <span id="dl-hd-size"></span>
-          <em>Скоро · кредиты</em>
         </button>
       </div>
       <button class="modal-x" value="cancel" aria-label="Закрыть">×</button>
     </form>
   </dialog>
 
-  <dialog class="modal" id="hd-modal">
-    <form method="dialog" class="modal-card">
-      <h2>HD: скоро</h2>
-      <p>HD-скачивание даст изображение в исходном разрешении с увеличением ИИ ×2 или ×4 для печати и больших экранов.</p>
-      <p>Оно будет работать по пакетам кредитов, без подписки: 1 кредит = 1 HD-изображение.</p>
-      <p class="muted">А пока стандартное скачивание бесплатно.</p>
-      <button class="btn btn-primary" value="ok">Понятно</button>
-      <button class="modal-x" value="cancel" aria-label="Закрыть">×</button>
-    </form>
-  </dialog>
-
   <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
 
-  <script type="application/json" id="i18n">{"bg_color":"Цвет","bg_gradients":"Градиенты","bg_image":"Изображение","bg_blur":"Размыть оригинал","bg_own":"Своё изображение","bg_shadow":"Тень под объектом","bg_transparent":"Прозрачный","bg_custom":"Свой цвет","dl_format":"Формат","dl_crop":"Обрезать по объекту","dl_std":"Стандарт","dl_free":"Бесплатно","dl_hd_soon":"Скоро · кредиты","dl_upto":"до {w} × {h} px","dl_jpg_note":"JPG не поддерживает прозрачность: фон будет белым.","dl_png_note":"Прозрачный фон сохранится.","js_preparing":"Подготовка ИИ…","js_download_once":"Однократная загрузка: {a} / {b} МБ","js_removing":"Удаляем фон…","js_analyzing":"Анализ изображения","js_edges":"Уточнение краёв","js_starting":"Запуск движка","js_not_image":"Этот файл не является изображением.","js_cant_read":"Не удалось прочитать изображение. Попробуйте JPG или PNG (фото HEIC с iPhone поддерживаются не во всех браузерах).","js_done":"Фон удалён за {s} с","js_failed":"Не удалось удалить фон: {e}. Попробуйте современный браузер (Chrome, Edge, Firefox, Safari).","js_enhanced":"Автоулучшение применено","js_export_fail":"Экспорт в этом браузере невозможен.","js_downloaded":"Изображение скачано ({w} × {h} px)","js_mask_reset":"Автоматическая вырезка восстановлена","js_bg_fail":"Не удалось прочитать фоновое изображение."}</script>
+  <script type="application/json" id="i18n">{"bg_color":"Цвет","bg_gradients":"Градиенты","bg_image":"Изображение","bg_blur":"Размыть оригинал","bg_own":"Своё изображение","bg_shadow":"Тень под объектом","bg_transparent":"Прозрачный","bg_custom":"Свой цвет","dl_format":"Формат","dl_crop":"Обрезать по объекту","dl_free":"Бесплатно","dl_jpg_note":"JPG не поддерживает прозрачность: фон будет белым.","dl_png_note":"Прозрачный фон сохранится.","js_preparing":"Подготовка ИИ…","js_download_once":"Однократная загрузка: {a} / {b} МБ","js_removing":"Удаляем фон…","js_analyzing":"Анализ изображения","js_edges":"Уточнение краёв","js_starting":"Запуск движка","js_not_image":"Этот файл не является изображением.","js_cant_read":"Не удалось прочитать изображение. Попробуйте JPG или PNG (фото HEIC с iPhone поддерживаются не во всех браузерах).","js_done":"Фон удалён за {s} с","js_failed":"Не удалось удалить фон: {e}. Попробуйте современный браузер (Chrome, Edge, Firefox, Safari).","js_enhanced":"Автоулучшение применено","js_export_fail":"Экспорт в этом браузере невозможен.","js_downloaded":"Изображение скачано ({w} × {h} px)","js_mask_reset":"Автоматическая вырезка восстановлена","js_bg_fail":"Не удалось прочитать фоновое изображение."}</script>
   <script type="module" src="../assets/app.js"></script>
 </body>
 </html>

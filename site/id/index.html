@@ -41,7 +41,6 @@
     </a>
     <nav class="site-nav" aria-label="Poppix">
       <a href="#how">Cara kerja</a>
-      <a href="#pricing">Harga</a>
       <a href="#faq">FAQ</a>
     </nav>
     <label class="lang-select"><span class="sr-only">Bahasa</span><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M3 12h18M12 3c2.5 2.7 3.8 5.7 3.8 9s-1.3 6.3-3.8 9c-2.5-2.7-3.8-5.7-3.8-9S9.5 5.7 12 3z" fill="none" stroke="currentColor" stroke-width="1.8"/></svg><select id="lang" data-base="../"><option value="en">English</option><option value="es">Español</option><option value="fr">Français</option><option value="de">Deutsch</option><option value="pt">Português</option><option value="it">Italiano</option><option value="nl">Nederlands</option><option value="ar">العربية</option><option value="hi">हिन्दी</option><option value="zh">简体中文</option><option value="ja">日本語</option><option value="ko">한국어</option><option value="ru">Русский</option><option value="tr">Türkçe</option><option value="id" selected>Bahasa Indonesia</option></select></label>
@@ -55,7 +54,7 @@
         <h1>Latarnya hilang.<br><em>Objeknya tetap.</em></h1>
         <p class="lead">Unggah foto dan latar belakang terhapus otomatis. Rapikan detail dengan kuas, pasang latar baru, percantik warna, lalu unduh.</p>
         <ul class="hero-points">
-          <li>Gratis dalam kualitas standar</li>
+          <li>100% gratis</li>
           <li>Foto tetap di perangkat Anda</li>
           <li>Tanpa daftar</li>
         </ul>
@@ -107,33 +106,6 @@
       </ol>
     </section>
 
-    <section class="pricing" id="pricing">
-      <h2 class="section-title">Harga</h2>
-      <div class="plans">
-        <div class="plan">
-          <h3>Gratis</h3>
-          <p class="price">Rp0</p>
-          <ul>
-            <li>Hapus latar tanpa batas</li>
-            <li>Retus, latar, dan perbaikan</li>
-            <li>Unduhan hingga 1500 px</li>
-          </ul>
-          <button class="btn btn-ghost" data-action="pick">Mulai</button>
-        </div>
-        <div class="plan plan-hd">
-          <span class="badge">Segera hadir</span>
-          <h3>Paket HD</h3>
-          <p class="price">Kredit</p>
-          <ul>
-            <li>Resolusi asli</li>
-            <li>Perbesar dengan AI ×2 dan ×4</li>
-            <li>1 kredit = 1 gambar HD, tanpa langganan</li>
-          </ul>
-          <button class="btn btn-ghost" data-action="hd-info">Pelajari lebih lanjut</button>
-        </div>
-      </div>
-    </section>
-
     <section class="faq" id="faq">
       <h2 class="section-title">Pertanyaan umum</h2>
       <details><summary>Apakah foto saya diunggah ke server?</summary><p>Tidak. Penghapusan latar dan pengeditan dihitung oleh browser Anda, di perangkat Anda. Situs ini tidak mengirim atau menyimpan gambar apa pun.</p></details>
@@ -151,7 +123,6 @@
       <a href="../guides/">Panduan</a>
       <a href="../contact.html">Kontak</a>
       <a href="../terms.html">Ketentuan penggunaan</a>
-      <a href="../sales.html">Ketentuan penjualan</a>
       <a href="../privacy.html">Privasi</a>
       <a href="../cookies.html">Cookie</a>
       <a href="../legal.html">Informasi hukum</a>
@@ -280,34 +251,18 @@
       <p class="fmt-note" id="fmt-note"></p>
       <div class="dl-options">
         <button class="dl-opt" value="std" id="dl-std">
-          <strong>Standar</strong>
+          <strong>Unduh</strong>
           <span id="dl-std-size"></span>
           <em>Gratis</em>
-        </button>
-        <button class="dl-opt dl-hd" value="hd" id="dl-hd">
-          <strong>HD</strong>
-          <span id="dl-hd-size"></span>
-          <em>Segera · kredit</em>
         </button>
       </div>
       <button class="modal-x" value="cancel" aria-label="Tutup">×</button>
     </form>
   </dialog>
 
-  <dialog class="modal" id="hd-modal">
-    <form method="dialog" class="modal-card">
-      <h2>HD: segera hadir</h2>
-      <p>Unduhan HD memberi Anda gambar dalam resolusi asli, dengan perbesaran AI ×2 atau ×4 untuk cetak dan layar besar.</p>
-      <p>Menggunakan paket kredit, tanpa langganan: 1 kredit = 1 gambar HD.</p>
-      <p class="muted">Sementara itu, unduhan standar gratis.</p>
-      <button class="btn btn-primary" value="ok">Mengerti</button>
-      <button class="modal-x" value="cancel" aria-label="Tutup">×</button>
-    </form>
-  </dialog>
-
   <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
 
-  <script type="application/json" id="i18n">{"bg_color":"Warna","bg_gradients":"Gradasi","bg_image":"Gambar","bg_blur":"Buramkan foto asli","bg_own":"Gambar saya","bg_shadow":"Bayangan di bawah objek","bg_transparent":"Transparan","bg_custom":"Warna kustom","dl_format":"Format","dl_crop":"Potong sesuai objek","dl_std":"Standar","dl_free":"Gratis","dl_hd_soon":"Segera · kredit","dl_upto":"hingga {w} × {h} px","dl_jpg_note":"JPG tidak mendukung transparansi: latar akan putih.","dl_png_note":"Latar transparan dipertahankan.","js_preparing":"Menyiapkan AI…","js_download_once":"Unduhan sekali saja: {a} / {b} MB","js_removing":"Menghapus latar…","js_analyzing":"Menganalisis gambar","js_edges":"Merapikan tepi","js_starting":"Menjalankan mesin","js_not_image":"File ini bukan gambar.","js_cant_read":"Gambar ini tidak bisa dibaca. Coba JPG atau PNG (foto HEIC iPhone tidak didukung semua browser).","js_done":"Latar terhapus dalam {s} dtk","js_failed":"Gagal menghapus latar: {e}. Coba browser terbaru (Chrome, Edge, Firefox, Safari).","js_enhanced":"Perbaikan otomatis diterapkan","js_export_fail":"Ekspor tidak bisa dilakukan di browser ini.","js_downloaded":"Gambar diunduh ({w} × {h} px)","js_mask_reset":"Potongan otomatis dipulihkan","js_bg_fail":"Gambar latar ini tidak bisa dibaca."}</script>
+  <script type="application/json" id="i18n">{"bg_color":"Warna","bg_gradients":"Gradasi","bg_image":"Gambar","bg_blur":"Buramkan foto asli","bg_own":"Gambar saya","bg_shadow":"Bayangan di bawah objek","bg_transparent":"Transparan","bg_custom":"Warna kustom","dl_format":"Format","dl_crop":"Potong sesuai objek","dl_free":"Gratis","dl_jpg_note":"JPG tidak mendukung transparansi: latar akan putih.","dl_png_note":"Latar transparan dipertahankan.","js_preparing":"Menyiapkan AI…","js_download_once":"Unduhan sekali saja: {a} / {b} MB","js_removing":"Menghapus latar…","js_analyzing":"Menganalisis gambar","js_edges":"Merapikan tepi","js_starting":"Menjalankan mesin","js_not_image":"File ini bukan gambar.","js_cant_read":"Gambar ini tidak bisa dibaca. Coba JPG atau PNG (foto HEIC iPhone tidak didukung semua browser).","js_done":"Latar terhapus dalam {s} dtk","js_failed":"Gagal menghapus latar: {e}. Coba browser terbaru (Chrome, Edge, Firefox, Safari).","js_enhanced":"Perbaikan otomatis diterapkan","js_export_fail":"Ekspor tidak bisa dilakukan di browser ini.","js_downloaded":"Gambar diunduh ({w} × {h} px)","js_mask_reset":"Potongan otomatis dipulihkan","js_bg_fail":"Gambar latar ini tidak bisa dibaca."}</script>
   <script type="module" src="../assets/app.js"></script>
 </body>
 </html>

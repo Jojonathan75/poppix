@@ -64,6 +64,7 @@ ${navItems.map(([s, label]) => `      <a href="${link(s)}">${esc(label)}</a>`).j
       <a href="${base}privacy.html">${esc(d.foot_privacy)}</a>
       <a href="${base}licenses.html">${esc(d.foot_licenses)}</a>
     </nav>
+    <a class="alt-badge" href="https://alternativeto.net/software/poppix/about/?utm_source=badge&amp;utm_medium=referral" target="_blank" rel="noopener"><img src="https://alternativeto.net/static/badges/badge-compact-color.svg" alt="Poppix | AlternativeTo" width="124" height="40" loading="lazy"></a>
   </footer>`;
       const k = tool.key;
       const faqItems = L ? [...L.faq, [d[`${k}q3`], d[`${k}a3`]]] : [1, 2, 3, 4].map(i => [d[`${k}q${i}`], d[`${k}a${i}`]]);

@@ -1,57 +1,114 @@
-# Poppix : site de détourage d'images
+# Poppix
 
-Site **100 % statique** : le détourage IA tourne dans le navigateur du visiteur. Aucun serveur, aucune base de données, aucun coût de calcul.
+**Free background remover and image compressor that runs entirely in your browser.**
+Your photos are never uploaded: the AI model downloads once, gets cached, and runs on your device.
 
-## Contenu
-- `site/` : **le dossier à mettre en ligne** (c'est tout le site).
-  - `index.html` : page d'accueil + éditeur
-  - `assets/app.js` : l'éditeur (pinceaux, fonds, amélioration, export)
-  - `assets/worker.js` : moteur de détourage (généré, ne pas modifier à la main)
-  - `models/` : modèles IA (BiRefNet lite 512 px pour ordinateurs, ISNet 8 bits pour mobiles) compressés et découpés en morceaux de 4 Mo
-  - `ort/` : moteur ONNX Runtime (WebAssembly)
-  - `_headers` : réglages Cloudflare Pages (accélération multi-cœur, cache)
-  - `.htaccess` : mêmes réglages pour un hébergement Apache (Hostinger)
-  - pages légales à compléter
-- `src/worker.js` : source du moteur
-- `tools/` : scripts de construction et serveur de test local
+👉 **[poppix.app](https://poppix.app)**
 
-## Outils de compression (images et PDF)
-- Pages : `site/compress-image/` et `site/compress-pdf/` (et `site/<langue>/compress-…/`), générées par `node tools/build-i18n.mjs` à partir de `src/tools/*.html` et des textes `src/i18n/tools/<langue>.json`.
-- Interface : `site/assets/compress/ui.js` et `tools.css` (écrits à la main).
-- Moteurs : `site/assets/compress/image-worker.js` et `pdf-worker.js` sont **générés** depuis `src/compress/` par `npm install` puis `node tools/build-compress.mjs`, qui copie aussi les fichiers WebAssembly dans `site/vendor/`.
-- Images : MozJPEG, WebP, AVIF (jSquash, Apache 2.0), OxiPNG, UPNG.js. PDF : Ghostscript en WebAssembly (AGPL, ~15 Mo, téléchargé seulement sur la page PDF).
-- Tout tourne dans le navigateur, aucun fichier n'est envoyé.
+- 100% free, no account, no watermark
+- Works in 15 languages
+- Static site with no backend: there is no server that could see your images
 
-## Tester sur son ordinateur
-Il faut Node.js. Dans ce dossier :
+## Features
+
+**Background removal**
+- Automatic cutout of people, products, pets and objects
+- Brush refinement: eraser, restore brush and edge smoothing
+- New backgrounds: transparent, solid color, gradient, your own image or a blur of the original, with an optional drop shadow
+- Enhance: auto enhance, brightness, contrast, saturation, warmth, sharpness
+- Export as transparent PNG, JPG or WebP, optionally cropped to the subject
+
+**Compression**
+- Images: JPEG (MozJPEG), PNG (OxiPNG, UPNG.js), WebP and AVIF
+- PDF: Ghostscript compiled to WebAssembly (about 15 MB, downloaded only on the PDF page)
+
+## How it works
+
+| Part | What it uses |
+|---|---|
+| Inference engine | [ONNX Runtime Web](https://github.com/microsoft/onnxruntime) (WebAssembly), in a Web Worker |
+| Model on desktop | BiRefNet lite, exported at 512 px (about 80 MB) |
+| Model on phones and low-memory devices | ISNet, 8-bit quantized (about 30 MB) |
+| Image codecs | [jSquash](https://github.com/jamsinclair/jSquash) (Squoosh codecs), UPNG.js |
+| PDF | Ghostscript (WASM) |
+| Hosting | Cloudflare Pages, static files only |
+
+Models are split into 4 MB chunks and cached by the browser, so the first cutout is slow and the next ones are much faster.
+
+Inference runs on a single CPU thread. Multi-threaded WASM needs cross-origin isolation (COOP/COEP headers), which breaks the ads that keep the site free. The worker switches to several threads automatically if the page is ever cross-origin isolated.
+
+**Known limits:** very fine hair, glass and busy backgrounds can still fail. The best server-side tools do better on those cases.
+
+## Privacy
+
+Images are processed in memory, in your browser, and are never sent anywhere. You can check it in your browser's Network tab. The site shows Google AdSense ads with a consent banner (see [privacy policy](https://poppix.app/privacy.html)); the ads do not have access to your images.
+
+## Run it locally
+
+You need Node.js.
+
 ```
 node tools/serve.mjs
 ```
-puis ouvrir http://localhost:8080. (Ouvrir `index.html` en double-clic ne marche pas : le moteur IA a besoin d'un vrai serveur.)
 
-## Mise en ligne (Cloudflare Pages, gratuit)
-Le projet Cloudflare Pages est relié au dépôt GitHub : chaque envoi sur la branche `main` met le site à jour.
-Réglages : « Framework preset » None, « Build command » vide, « Build output directory » `site`.
+Then open http://localhost:8080. Opening `index.html` directly does not work, because the AI engine needs a real HTTP server.
 
-## Reconstruire le moteur (seulement si on change de version)
+## Project layout
+
+- `site/`: the whole deployed website (Cloudflare Pages output directory, no build step on deploy)
+  - `assets/app.js`: the editor (brushes, backgrounds, enhance, export)
+  - `assets/worker.js`: the cutout engine (**generated** from `src/worker.js`, do not edit by hand)
+  - `assets/compress/`: compression UI (`ui.js`, `tools.css`) and workers (generated)
+  - `models/`: AI models, compressed and split into 4 MB chunks
+  - `ort/`: ONNX Runtime WebAssembly files
+  - `vendor/`: codec and Ghostscript WebAssembly files
+  - `_headers`, `_redirects`: Cloudflare Pages settings; `.htaccess` for Apache hosting
+- `src/`: sources
+  - `worker.js`: cutout engine
+  - `template.html`: page template
+  - `i18n/<lang>.json`: UI translations; `i18n/tools/`: compression page texts
+  - `landings/<lang>.json`: SEO landing page texts
+  - `pages/`: about, legal, privacy and guide pages
+  - `tools/`, `compress/`: compression pages and workers
+- `tools/`: build scripts and local server
+
+## Build
+
 ```
 npm install
-npm run build                                   # moteur + pages de toutes les langues
-pip install onnx onnxruntime numpy
-python tools/export-birefnet.py 512 <dossier>/birefnet_lite_512.onnx  # BiRefNet (PyTorch, ~4 Go de RAM)
-python tools/build-models.py <dossier des .onnx>  # modèles (voir l'en-tête du script)
+npm run build              # cutout engine + all language pages, sitemap and robots.txt
+npm run build-compress     # compression workers + WASM files into site/vendor/
 ```
 
-## Langues
-- Anglais à la racine (`site/index.html`), les autres langues dans `site/<code>/` : es, fr, de, pt, it, nl, ar (de droite à gauche), hi, zh, ja, ko, ru, tr, id.
-- Les textes sont dans `src/i18n/<code>.json`, la page modèle dans `src/template.html`.
-- Après toute modification de texte : `node tools/build-i18n.mjs` (régénère toutes les pages, le sitemap et robots.txt).
-- Ajouter une langue : copier `src/i18n/en.json` en `src/i18n/<code>.json`, traduire, ajouter le code dans `ORDER` en haut de `tools/build-i18n.mjs`, relancer.
-- Première visite sur la racine : le visiteur est envoyé automatiquement vers sa langue (selon son navigateur). Son choix dans le menu est mémorisé.
+Rebuilding the models (only when changing model versions):
 
-## Changer le nom et l'adresse du site
-En haut de `tools/build-i18n.mjs` : `BRAND` (nom) et `SITE_URL` (adresse finale, nécessaire pour Google). Puis `node tools/build-i18n.mjs`.
+```
+pip install onnx onnxruntime numpy
+python tools/export-birefnet.py 512 <dir>/birefnet_lite_512.onnx   # needs PyTorch and about 4 GB of RAM
+python tools/build-models.py <dir with the .onnx files>           # see the script header
+```
 
-## Licences
-Le moteur (ONNX Runtime, MIT) et les modèles (BiRefNet lite, MIT ; ISNet, Apache-2.0) sont sous licences permissives : aucune obligation de publier le code.
-Le fichier `LICENSE` (AGPL v3) concerne seulement le code du site lui-même ; son auteur peut le garder ou en changer.
+## Languages
+
+English is at the root (`site/index.html`). The other languages live in `site/<code>/`: es, fr, de, pt, it, nl, ar (right-to-left), hi, zh, ja, ko, ru, tr, id. On a first visit to the root, visitors are redirected to their browser language, and their choice in the menu is remembered.
+
+To add a language: copy `src/i18n/en.json` to `src/i18n/<code>.json`, translate it, add the code to `ORDER` at the top of `tools/build-i18n.mjs`, then run `node tools/build-i18n.mjs`.
+
+Translations are machine-assisted. If you are a native speaker and something reads wrong, please [open an issue](https://github.com/Jojonathan75/poppix/issues).
+
+## Deployment
+
+Cloudflare Pages is connected to this repository: every push to `main` updates the site. Settings: framework preset "None", empty build command, output directory `site`.
+
+## License
+
+The site's code is licensed under the **GNU AGPL v3** (see [LICENSE](LICENSE)). It bundles Ghostscript, which is AGPL, so the code must stay public.
+
+Third-party components:
+- ONNX Runtime Web: MIT
+- BiRefNet: MIT
+- ISNet: Apache-2.0
+- jSquash: Apache-2.0
+- Ghostscript: AGPL-3.0
+
+Full list on the [licenses page](https://poppix.app/licenses.html).

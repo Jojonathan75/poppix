@@ -1,0 +1,41 @@
+<!--{"title":"Cómo poner el fondo de un logo transparente","lang":"es","desc":"Convierte un logo con fondo blanco o de papel en un PNG transparente. Lo que hace bien un quitafondos con IA, dónde falla con el texto y mejores alternativas."}-->
+<h1>Cómo poner el fondo de un logo transparente</h1>
+<p class="lead">Necesitas tu logo sobre la cabecera de color de una web, una diapositiva oscura o una camiseta de prueba, pero solo tienes un JPG con fondo blanco, o incluso una foto del logo impreso. Esto es lo que funciona, con una mirada honesta a lo que un quitafondos con IA hace con los logos.</p>
+
+<h2>Primero, busca el archivo original</h2>
+<p>El mejor logo transparente es el que tu diseñador ya hizo. Pide, o busca en tus correos y en tu nube, un archivo <strong>SVG, AI, EPS o PDF</strong>, o un PNG con transparencia. Un archivo vectorial se ve nítido a cualquier tamaño y nunca tiene halo. Todo lo que sigue es un plan B para cuando ese archivo no existe.</p>
+
+<h2>Lo que hace un quitafondos con IA con un logo</h2>
+<p>Los modelos de recorte con IA están entrenados para encontrar el sujeto principal de una foto: una persona, un animal, un objeto. El emblema de un logo es un objeto claro, así que suele recortarse bien. <strong>En cambio, el texto fino debajo o al lado puede tomarse por fondo y desaparecer.</strong> Lo probamos con el logo fotografiado de una panadería:</p>
+
+{{fig logo-before-after | Un logo fotografiado sobre papel y su recorte automático, en el que el texto bajo el emblema ha desaparecido | El emblema redondo se conserva perfectamente, pero el texto «Maple &amp; Crumb» se ha tratado como fondo.}}
+
+<h2>Corregirlo con el pincel Restaurar</h2>
+<p>En {{brand}}, abre la pestaña <em>Retocar</em>, elige <em>Restaurar</em> y marca <em>Mostrar el original en transparencia</em> para ver dónde estaba el texto. Pinta sobre el texto para recuperarlo.</p>
+
+{{fig logo-restore | La pestaña Retocar de Poppix con el pincel Restaurar recuperando el texto del logo | El pincel Restaurar recupera el texto, pero también el papel alrededor de las letras.}}
+
+<p>El límite se ve enseguida: el pincel restaura todo lo que hay debajo, incluido el papel entre las letras. Sobre una página blanca no se nota; sobre un fondo oscuro aparece como una mancha clara.</p>
+
+{{fig logo-dark-test | Los logos automático y restaurado sobre un fondo oscuro, con una mancha de papel clara detrás del texto restaurado | Prueba siempre tu logo transparente sobre un fondo oscuro antes de usarlo.}}
+
+<h2>Mejores opciones para logos con mucho texto</h2>
+<ul>
+<li><strong>Color a alfa:</strong> en el editor gratuito GIMP, el comando <em>Colores → Color a alfa</em> convierte un color elegido (el blanco) en transparencia y conserva cada línea fina y cada letra. Funciona mejor con un escaneado o una imagen plana con un fondo blanco uniforme.</li>
+<li><strong>Vectorizar:</strong> para un logo que vayas a usar a menudo, haz que lo redibujen en vectorial, o vectorízalo con <em>Vectorizar mapa de bits</em> en Inkscape. Tendrás un SVG limpio para siempre.</li>
+<li><strong>Usa el recorte con IA para emblemas, mascotas e ilustraciones</strong> que parecen objetos, o para logos sobre objetos fotografiados, como una taza o un rótulo.</li>
+</ul>
+
+<h2>Si fotografías un logo impreso</h2>
+<ul>
+<li>Fotografía de frente, con luz natural uniforme y sin la sombra de tu móvil.</li>
+<li>Llena el encuadre con el logo y que salga nítido.</li>
+<li>Sube un poco el contraste en la pestaña <em>Mejorar</em> antes de exportar, para que el papel quede claramente más claro que la tinta.</li>
+</ul>
+
+<h2>Exportar</h2>
+<p>Descarga en <strong>PNG</strong> para conservar la transparencia; el JPG siempre rellena el fondo de blanco. Marca <em>Recortar al sujeto</em> para quitar los márgenes vacíos alrededor del logo.</p>
+
+<p class="landing-guide"><a href="{{base}}es/transparent-background/">Crea un PNG transparente ahora →</a></p>
+<p class="related">Guías relacionadas: <a href="png-transparente.html">PNG transparente: qué es</a> · <a href="firma-fondo-transparente.html">Crear una firma con fondo transparente</a></p>
+<p class="credits">El logo «Maple &amp; Crumb» es ficticio y se creó para esta guía. Recortes y capturas hechos con {{brand}}.</p>

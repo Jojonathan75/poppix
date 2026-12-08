@@ -1,7 +1,7 @@
 // Éditeur de détourage côté navigateur.
 // Tout est calculé sur l'appareil de l'utilisateur, aucune image n'est envoyée.
 
-const MODEL_PRO = 'isnet', MODEL_FAST = 'isnet-q8';
+const MODEL_PRO = 'birefnet', MODEL_FAST = 'isnet-q8';
 const WORK_MAX = 2500;   // taille max (px, côté le plus long) de travail dans l'éditeur
 const STD_MAX = WORK_MAX; // taille max du téléchargement (gratuit, sans autre limite)
 const UNDO_LIMIT = 20;
@@ -41,7 +41,7 @@ const S = {
   zoom: 1, tx: 0, ty: 0,
   comparing: false,
   ready: false,
-  // « pro » = BiRefNet (meilleurs bords et ombres, plus lourd) ; « fast » = ISNet (léger, pour mobiles et petites machines)
+  // « pro » = BiRefNet lite 512 px (bien meilleur, surtout cheveux et sujets complexes ; 82 Mo) ; « fast » = ISNet 8 bits (31 Mo, mobiles, petites machines et repli)
   model: (isMobile || (navigator.deviceMemory && navigator.deviceMemory < 4)) ? MODEL_FAST : MODEL_PRO,
 };
 

@@ -1,15 +1,15 @@
 """Prépare les modèles de détourage pour le site (à lancer une seule fois, ou pour changer de modèle).
 
-Modèles (licence permissive Apache-2.0, aucune obligation AGPL) :
-  - ISNet general-use (xuebinqin/DIS), export ONNX de rembg (MIT)
-      « isnet »    : poids en float16, calcul en float32 (ordinateurs)
-      « isnet-q8 » : poids quantifiés 8 bits (mobiles, 3x plus léger)
-  BiRefNet lite (MIT) a été testé : nettement meilleur, mais il demande 6,7 Go de mémoire
-  à 1024 px, au-delà de la limite de 4 Go de WebAssembly. Il faudrait un export en 512 px.
-Sources : https://github.com/danielgatis/rembg/releases/tag/v0.0.0
+Modèles (licences permissives, aucune obligation AGPL) :
+  - « birefnet » : BiRefNet lite (MIT, ZhengPeng7/BiRefNet), exporté à 512 px par tools/export-birefnet.py,
+      poids en float16, calcul en float32 (ordinateurs). ~1 Go de mémoire en WebAssembly, comme ISNet.
+  - ISNet general-use (xuebinqin/DIS, Apache-2.0), export ONNX de rembg (MIT)
+      « isnet-q8 » : poids quantifiés 8 bits (mobiles et repli, 3x plus léger)
+Sources : https://huggingface.co/ZhengPeng7/BiRefNet_lite
+          https://github.com/danielgatis/rembg/releases/tag/v0.0.0
 
 Usage : pip install onnx onnxruntime numpy
-        python tools/build-models.py <dossier contenant les .onnx téléchargés>
+        python tools/build-models.py <dossier contenant les .onnx> [nom ...]   (tous les modèles par défaut)
 Résultat : site/models/<nom>/part-NN.bin (morceaux gzip de 4 Mo) + site/models/<nom>/manifest.json
 """
 import sys, os, gzip, json, hashlib, numpy as np, onnx
@@ -39,15 +39,16 @@ def quant_uint8(path):
     data = open(tmp, 'rb').read(); os.remove(tmp); return data
 
 MODELS = {
-    'isnet': dict(file='isnet-general-use.onnx', make=weights_fp16,
-                  size=1024, mean=[0.5, 0.5, 0.5], std=[1, 1, 1], output='minmax', curve=[0.2, 0.8],
-                  license='Apache-2.0', source='https://github.com/xuebinqin/DIS'),
+    'birefnet': dict(file='birefnet_lite_512.onnx', make=weights_fp16,
+                     size=512, mean=[0.485, 0.456, 0.406], std=[0.229, 0.224, 0.225], output='sigmoid',
+                     license='MIT', source='https://github.com/ZhengPeng7/BiRefNet'),
     'isnet-q8': dict(file='isnet-general-use.onnx', make=quant_uint8,
                      size=1024, mean=[0.5, 0.5, 0.5], std=[1, 1, 1], output='minmax', curve=[0.2, 0.8],
                      license='Apache-2.0', source='https://github.com/xuebinqin/DIS'),
 }
 
 for name, cfg in MODELS.items():
+    if sys.argv[2:] and name not in sys.argv[2:]: continue
     raw = cfg['make'](os.path.join(SRC, cfg['file']))
     gz = gzip.compress(raw, 9, mtime=0)
     d = os.path.join(OUT, name); os.makedirs(d, exist_ok=True)

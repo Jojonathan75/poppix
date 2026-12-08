@@ -335,3 +335,10 @@ body:has(.editor:not([hidden])) .toast { top: 70px; bottom: auto; }
 .landing-guide { margin-top: 24px !important; }
 .landing-guide a { color: var(--accent); font-weight: 650; text-decoration: none; }
 .landing-guide a:hover { text-decoration: underline; }
+
+/* Illustrations des guides */
+.legal figure { margin: 24px 0; }
+.legal figure img { display: block; width: 100%; height: auto; border-radius: 12px; border: 1px solid var(--line, #e6e2da); background: #fff; }
+.legal figcaption { font-size: 14px; color: var(--ink-3, #7a746b); margin-top: 8px; text-align: center; }
+.legal .credits { font-size: 13px; color: var(--ink-3, #7a746b); margin-top: 32px; }
+.legal .related { margin-top: 28px; }

@@ -97,7 +97,7 @@
       "Si les bords paraissent trop nets, augmentez légèrement le lissage dans l'onglet Retoucher.",
       "Utilisez l'onglet Améliorer pour accorder la luminosité et la chaleur du sujet au nouveau fond."
     ],
-    "guide_t": "Détourer une photo produit",
+    "guide_t": "Changer la couleur du fond d'une photo",
     "faq": [
       ["Puis-je utiliser ma propre image comme fond ?", "Oui. Dans l'onglet Fond, choisissez « Ma propre image » et sélectionnez un fichier sur votre appareil. Elle est ajustée pour remplir le cadre."],
       ["Quelles couleurs sont proposées ?", "Une palette de couleurs courantes, un sélecteur pour n'importe quelle teinte et plusieurs dégradés prêts à l'emploi."],
@@ -132,7 +132,7 @@
       "Préférez le JPG ou le WEBP pour télécharger un fond flou : le fichier sera bien plus léger qu'en PNG.",
       "Envie de plus de peps ? Combinez le flou avec un peu d'amélioration automatique."
     ],
-    "guide_t": "Cheveux, poils et bords difficiles",
+    "guide_t": "Flouter l'arrière-plan d'une photo",
     "faq": [
       ["Le flou est-il appliqué automatiquement sur cette page ?", "Oui. Une fois le sujet détouré, l'original flouté devient le fond. Vous pouvez choisir un autre fond à tout moment dans l'onglet Fond."],
       ["Peut-on flouter des visages ou des objets à l'arrière-plan ?", "Tout l'arrière-plan est flouté de façon uniforme : les personnes et objets derrière le sujet deviennent difficiles à reconnaître."],

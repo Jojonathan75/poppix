@@ -12,8 +12,8 @@ import fs from 'node:fs';
 export const LANDINGS = [
   { slug: 'transparent-background', kind: 'bg', preset: '', guide: { en: 'guides/transparent-png.html', fr: 'fr/guides/png-transparent.html' } },
   { slug: 'white-background', kind: 'bg', preset: 'white', guide: { en: 'guides/white-background.html', fr: 'fr/guides/fond-blanc.html' } },
-  { slug: 'change-background', kind: 'bg', preset: '', guide: { en: 'guides/product-photos.html', fr: 'fr/guides/photo-produit.html' } },
-  { slug: 'blur-background', kind: 'bg', preset: 'blur', guide: { en: 'guides/hair-and-edges.html', fr: 'fr/guides/cheveux-et-bords.html' } },
+  { slug: 'change-background', kind: 'bg', preset: '', guide: { en: 'guides/change-background-color.html', fr: 'fr/guides/changer-couleur-fond.html' } },
+  { slug: 'blur-background', kind: 'bg', preset: 'blur', guide: { en: 'guides/blur-background.html', fr: 'fr/guides/flouter-arriere-plan.html' } },
   { slug: 'compress-jpeg', kind: 'ci', preset: 'jpg' },
   { slug: 'compress-png', kind: 'ci', preset: 'png' },
   { slug: 'convert-to-webp', kind: 'ci', preset: 'webp' },

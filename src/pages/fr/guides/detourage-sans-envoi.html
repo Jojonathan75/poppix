@@ -1,0 +1,45 @@
+<!--{"title":"Détourer une photo sans l'envoyer sur un serveur","lang":"fr","desc":"La plupart des outils de détourage en ligne envoient votre photo sur leurs serveurs. Comment fonctionne l'IA dans le navigateur, pourquoi c'est important pour la vie privée, et comment le vérifier vous-même.","alt":{"en":"guides/private-background-removal.html"}}-->
+<h1>Détourer une photo sans l'envoyer sur un serveur</h1>
+<p class="lead">La plupart des outils gratuits de suppression de fond envoient votre photo sur un serveur, la traitent là-bas et vous renvoient le résultat. Pour une photo produit, c'est rarement gênant. Pour une photo de vos enfants, un document d'identité ou un prototype confidentiel, vous préférerez peut-être que l'image ne quitte jamais votre appareil.</p>
+
+<h2>Deux façons de détourer en ligne</h2>
+
+{{fig privacy-diagram-fr | Schéma comparant un outil en ligne classique, où la photo est envoyée sur un serveur, et Poppix, où l'IA tourne sur l'appareil | Avec un traitement dans le navigateur, c'est le modèle d'IA qui vient à votre photo, et non votre photo qui part sur un serveur.}}
+
+<ul>
+<li><strong>Les outils côté serveur</strong> envoient l'image. C'est alors la politique de confidentialité de l'entreprise qui décide combien de temps elle est gardée, si elle est journalisée et si elle peut servir à améliorer ses modèles.</li>
+<li><strong>Les outils dans le navigateur</strong>, comme {{brand}}, téléchargent le modèle d'IA dans votre navigateur et le font tourner sur votre propre processeur. La photo reste dans la mémoire du navigateur.</li>
+</ul>
+
+<h2>Ce qui se passe la première fois</h2>
+<p>La première fois que vous utilisez {{brand}}, le navigateur télécharge le modèle d'IA : environ 30 Mo, ou environ 80 Mo pour la version haute précision. C'est le seul gros téléchargement. Il est ensuite mis en cache, et les détourages suivants démarrent presque tout de suite.</p>
+
+{{fig privacy-first-run-fr | L'écran de Poppix pendant le téléchargement unique du modèle d'IA | Le téléchargement unique, c'est le modèle d'IA qui arrive sur votre appareil, pas votre photo qui part ailleurs.}}
+
+<h2>Le vérifier vous-même</h2>
+<p>Pas besoin de nous croire sur parole :</p>
+<ol>
+<li>Sur un ordinateur, ouvrez {{brand}}, appuyez sur F12 pour ouvrir les outils de développement et allez dans l'onglet <em>Réseau</em> (Network).</li>
+<li>Détourez une photo.</li>
+<li>Regardez les requêtes : vous verrez les fichiers de la page et les morceaux du modèle se télécharger, mais aucune requête qui envoie votre image.</li>
+</ol>
+<p>Autre test simple : une fois le modèle chargé, coupez le Wi-Fi et détourez une autre photo. Ça marche toujours, puisque rien n'a besoin d'être envoyé.</p>
+<p>Comme la plupart des sites gratuits, {{brand}} affiche des publicités et utilise des cookies, comme expliqué dans notre <a href="{{base}}privacy.html">politique de confidentialité</a>. Cela ne change rien au détourage : l'image elle-même n'est envoyée dans aucune requête, et c'est justement ce que le test de l'onglet Réseau permet de vérifier.</p>
+
+<h2>Les contreparties</h2>
+<ul>
+<li><strong>La vitesse dépend de votre appareil.</strong> Un ordinateur récent traite une photo en quelques secondes ; un vieux téléphone peut prendre plus de temps.</li>
+<li><strong>Le modèle est plus petit</strong> que les très gros modèles que certains services payants font tourner sur des serveurs puissants. Sur des photos très difficiles, les résultats peuvent différer.</li>
+<li><strong>Il ne coûte rien à faire tourner :</strong> comme c'est votre appareil qui travaille, il n'y a pas de coût serveur par image, et c'est pour cela que l'outil peut rester gratuit et sans limite.</li>
+</ul>
+
+<h2>Bonnes habitudes pour les photos sensibles</h2>
+<ul>
+<li>Supprimez les résultats téléchargés dont vous n'avez plus besoin, surtout sur un ordinateur partagé.</li>
+<li>Retirez les données de localisation des photos avant de les publier sur les réseaux sociaux.</li>
+<li>Pour un document officiel, vérifiez d'abord si une photo retouchée est seulement autorisée (voir <a href="photo-identite.html">photos d'identité</a>).</li>
+</ul>
+
+<p class="landing-guide"><a href="{{base}}fr/">Détourer une photo en toute confidentialité →</a></p>
+<p class="related">Guides liés : <a href="detourer-sur-telephone.html">Détourer une photo sur téléphone</a> · <a href="signature-transparente.html">Créer une signature transparente</a></p>
+<p class="credits">Captures réalisées avec {{brand}}.</p>

@@ -1,0 +1,41 @@
+<!--{"title":"Rendre le fond d'un logo transparent","lang":"fr","desc":"Transformer un logo sur fond blanc ou sur papier en PNG transparent. Ce que fait bien un détourage par IA, où il échoue avec le texte, et les meilleures solutions.","alt":{"en":"guides/transparent-logo.html"}}-->
+<h1>Rendre le fond d'un logo transparent</h1>
+<p class="lead">Il vous faut votre logo sur l'en-tête coloré d'un site, une diapositive sombre ou une maquette de t-shirt, mais vous n'avez qu'un JPG sur fond blanc, voire une photo d'un logo imprimé. Voici ce qui marche, avec un regard honnête sur ce qu'un détourage par IA fait d'un logo.</p>
+
+<h2>D'abord, cherchez le fichier d'origine</h2>
+<p>Le meilleur logo transparent est celui que votre graphiste a déjà fait. Demandez ou cherchez dans vos e-mails et vos dossiers un fichier <strong>SVG, AI, EPS ou PDF</strong>, ou un PNG transparent. Un fichier vectoriel reste net à toutes les tailles et n'a jamais de liseré. Tout ce qui suit est une solution de secours.</p>
+
+<h2>Ce que fait un détourage par IA avec un logo</h2>
+<p>Les modèles de détourage sont entraînés à trouver le sujet principal d'une photo : une personne, un animal, un objet. Un emblème est un objet net, il est donc généralement bien détouré. <strong>En revanche, un texte fin en dessous ou à côté peut être pris pour du fond et supprimé.</strong> Nous l'avons testé sur la photo d'un logo de boulangerie :</p>
+
+{{fig logo-before-after-fr | Un logo photographié sur papier et son détourage automatique, où le texte sous l'emblème a disparu | L'emblème rond est parfaitement gardé, mais le texte « Maple &amp; Crumb » a été pris pour du fond.}}
+
+<h2>Corriger avec le pinceau Restaurer</h2>
+<p>Dans {{brand}}, ouvrez l'onglet <em>Retoucher</em>, choisissez <em>Restaurer</em> et cochez <em>Montrer l'original en transparence</em> pour voir où se trouvait le texte. Peignez sur le texte pour le faire revenir.</p>
+
+{{fig logo-restore-fr | L'onglet Retoucher de Poppix avec le pinceau Restaurer qui fait revenir le texte du logo | Le pinceau Restaurer fait revenir le texte, mais aussi le papier autour des lettres.}}
+
+<p>La limite se voit : le pinceau restaure tout ce qu'il touche, y compris le papier entre les lettres. Sur une page blanche, c'est invisible ; sur un fond sombre, on voit un rectangle clair.</p>
+
+{{fig logo-dark-test-fr | Les logos automatique et restauré posés sur un fond sombre, avec une zone de papier claire derrière le texte restauré | Testez toujours votre logo transparent sur un fond sombre avant de l'utiliser.}}
+
+<h2>De meilleures solutions pour les logos avec du texte</h2>
+<ul>
+<li><strong>Couleur vers alpha :</strong> dans le logiciel gratuit GIMP, la commande <em>Couleurs → Couleur vers alpha</em> rend transparente une couleur choisie (le blanc) en gardant chaque trait et chaque lettre. Idéal pour un scan ou une image plate sur fond blanc uniforme.</li>
+<li><strong>Vectoriser :</strong> pour un logo que vous utiliserez souvent, faites-le redessiner en vectoriel, ou utilisez <em>Vectoriser un objet matriciel</em> dans Inkscape. Vous obtenez un SVG propre une fois pour toutes.</li>
+<li><strong>Gardez le détourage par IA pour les emblèmes, mascottes et illustrations</strong> qui ressemblent à des objets, ou pour un logo sur un objet photographié (mug, enseigne).</li>
+</ul>
+
+<h2>Si vous photographiez un logo imprimé</h2>
+<ul>
+<li>Photographiez bien de face, à la lumière du jour, sans l'ombre de votre téléphone.</li>
+<li>Remplissez le cadre avec le logo et faites une photo nette.</li>
+<li>Augmentez un peu le contraste dans l'onglet <em>Améliorer</em> avant d'exporter, pour bien séparer le papier de l'encre.</li>
+</ul>
+
+<h2>Export</h2>
+<p>Téléchargez en <strong>PNG</strong> pour garder la transparence ; le JPG remplit toujours le fond en blanc. Cochez <em>Recadrer sur le sujet</em> pour retirer les marges vides autour du logo.</p>
+
+<p class="landing-guide"><a href="{{base}}fr/transparent-background/">Créer un PNG transparent maintenant →</a></p>
+<p class="related">Guides liés : <a href="png-transparent.html">PNG transparent : définition</a> · <a href="signature-transparente.html">Rendre une signature transparente</a></p>
+<p class="credits">Le logo « Maple &amp; Crumb » est fictif et a été créé pour ce guide. Détourages et captures réalisés avec {{brand}}.</p>

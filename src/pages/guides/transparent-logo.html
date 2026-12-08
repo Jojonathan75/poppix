@@ -1,0 +1,41 @@
+<!--{"title":"How to make a logo background transparent","lang":"en","desc":"Turn a logo with a white or paper background into a transparent PNG. What an AI background remover does well, where it fails with text, and better options.","alt":{"fr":"fr/guides/logo-transparent.html"}}-->
+<h1>How to make a logo background transparent</h1>
+<p class="lead">You need your logo on a coloured website header, a dark slide or a T-shirt mockup, but you only have a JPG with a white background, or even a photo of a printed logo. Here is what works, and an honest look at what an AI background remover does with logos.</p>
+
+<h2>First, look for the original file</h2>
+<p>The best transparent logo is the one your designer already made. Ask for, or search your emails and drives for, an <strong>SVG, AI, EPS or PDF</strong> file, or a PNG with transparency. A vector file stays sharp at any size and never has a halo. Everything below is a fallback when no such file exists.</p>
+
+<h2>What an AI background remover does with a logo</h2>
+<p>AI cutout models are trained to find the main subject of a photo: a person, an animal, an object. A logo emblem is a clear object, so it is usually cut out cleanly. <strong>Thin text below or beside it, however, can be treated as background and removed.</strong> We tested it on a photographed bakery logo:</p>
+
+{{fig logo-before-after | A logo photographed on paper and its automatic cutout where the text under the emblem has disappeared | The round emblem is kept perfectly, but the "Maple &amp; Crumb" text was treated as background.}}
+
+<h2>Fixing it with the Restore brush</h2>
+<p>In {{brand}}, open the <em>Touch up</em> tab, choose <em>Restore</em> and tick <em>Show the original faintly</em> so you can see where the text was. Paint over the text to bring it back.</p>
+
+{{fig logo-restore | The Poppix Touch up tab with the Restore brush bringing back the logo text | The Restore brush brings the text back, but it also restores the paper around the letters.}}
+
+<p>The limit is visible: the brush restores everything under it, including the paper between the letters. On a white page this is invisible; on a dark background it shows as a light patch.</p>
+
+{{fig logo-dark-test | The automatic and restored logos placed on a dark background, showing a light paper patch behind the restored text | Always test your transparent logo on a dark background before using it.}}
+
+<h2>Better options for text-heavy logos</h2>
+<ul>
+<li><strong>Colour to alpha:</strong> in the free editor GIMP, the <em>Colors → Color to Alpha</em> command turns a chosen colour (white) into transparency, keeping every thin line and letter. It works best on a scan or a flat image with a uniform white background.</li>
+<li><strong>Vectorise:</strong> for a logo you will use often, have it redrawn as a vector, or trace it with Inkscape's <em>Trace Bitmap</em>. You get a clean SVG for good.</li>
+<li><strong>Use the AI cutout for emblems, mascots and illustrations</strong> that look like objects, or for logos on photographed items such as a mug or a sign.</li>
+</ul>
+
+<h2>If you photograph a printed logo</h2>
+<ul>
+<li>Shoot straight on, in even daylight, without shadows from your phone.</li>
+<li>Fill the frame with the logo and keep it sharp.</li>
+<li>Raise the contrast slightly in the <em>Enhance</em> tab before exporting, so the paper reads as clearly lighter than the ink.</li>
+</ul>
+
+<h2>Export</h2>
+<p>Download as <strong>PNG</strong> to keep the transparency; JPG always fills the background with white. Tick <em>Crop to subject</em> to remove empty margins around the logo.</p>
+
+<p class="landing-guide"><a href="{{base}}transparent-background/">Make a transparent PNG now →</a></p>
+<p class="related">Related guides: <a href="transparent-png.html">Transparent PNG: what it is</a> · <a href="transparent-signature.html">Make a signature transparent</a></p>
+<p class="credits">The "Maple &amp; Crumb" logo is fictional and was created for this guide. Cutouts and screenshots made with {{brand}}.</p>

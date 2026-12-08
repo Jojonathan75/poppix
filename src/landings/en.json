@@ -97,7 +97,7 @@
       "If the edges look too sharp, increase the smoothing slightly in the Touch up tab.",
       "Use the Enhance tab to match the brightness and warmth of the subject to the new background."
     ],
-    "guide_t": "How to remove the background from a product photo",
+    "guide_t": "How to change the background colour of a photo",
     "faq": [
       ["Can I use my own picture as a background?", "Yes. In the Background tab, choose “My own image” and pick a file from your device. It is scaled to fill the frame."],
       ["Which colors are available?", "A palette of common colors, a custom color picker for any shade, and several ready-made gradients."],
@@ -132,7 +132,7 @@
       "Prefer JPG or WEBP to download a blurred background: the file will be much lighter than a PNG.",
       "Want more contrast? Combine the blur with a little auto enhance."
     ],
-    "guide_t": "Fixing hair, fur and difficult edges",
+    "guide_t": "How to blur the background of a photo",
     "faq": [
       ["Is the blur applied automatically on this page?", "Yes. Once the subject is cut out, the blurred original is set as the background. You can switch to any other background in the Background tab."],
       ["Can I blur faces or objects in the background?", "The whole background is blurred evenly, so people and objects behind the subject become hard to recognize."],

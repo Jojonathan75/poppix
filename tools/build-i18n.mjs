@@ -118,6 +118,21 @@ const FOOT = {
   fr: [['about.html', 'À propos'], ['fr/guides/', 'Guides'], ['contact.html', 'Contact'], ['terms.html', 'CGU'], ['privacy.html', 'Confidentialité'], ['cookies.html', 'Cookies'], ['legal.html', 'Mentions légales'], ['licenses.html', 'Licences']],
 };
 const CTA = { en: 'Remove a background', fr: 'Détourer une image' };
+// Illustrations des guides : {{fig nom | texte alternatif | légende}} → <figure> avec l'image site/assets/guides/nom.webp
+// (largeur et hauteur lues dans le fichier WebP, pour éviter les décalages de mise en page)
+function webpSize(file) {
+  const b = fs.readFileSync(file);
+  const type = b.toString('ascii', 12, 16);
+  if (type === 'VP8X') return [1 + b.readUIntLE(24, 3), 1 + b.readUIntLE(27, 3)];
+  if (type === 'VP8L') { const n = b.readUInt32LE(21); return [1 + (n & 0x3fff), 1 + ((n >> 14) & 0x3fff)]; }
+  return [b.readUInt16LE(26) & 0x3fff, b.readUInt16LE(28) & 0x3fff];
+}
+const figure = (base) => (_, name, alt, cap) => {
+  const file = `site/assets/guides/${name.trim()}.webp`;
+  if (!fs.existsSync(file)) throw new Error(`Image de guide introuvable : ${file}`);
+  const [w, h] = webpSize(file);
+  return `<figure><img src="${base}assets/guides/${name.trim()}.webp" width="${w}" height="${h}" alt="${esc(alt.trim())}" loading="lazy" decoding="async">${cap && cap.trim() ? `<figcaption>${cap.trim()}</figcaption>` : ''}</figure>`;
+};
 const walk = (d) => fs.readdirSync(d, { withFileTypes: true }).flatMap(e => e.isDirectory() ? walk(path.join(d, e.name)) : [path.join(d, e.name)]);
 const pages = [];
 for (const src of walk('src/pages').filter(f => f.endsWith('.html'))) {
@@ -141,7 +156,7 @@ for (const src of walk('src/pages').filter(f => f.endsWith('.html'))) {
 <link rel="stylesheet" href="${base}assets/styles.css"></head>
 <body><header class="site-header"><a class="brand" href="${home}"><img class="brand-logo" src="${base}assets/logo-40.png" srcset="${base}assets/logo-80.png 2x" width="43" height="40" alt=""><span class="brand-name">${esc(BRAND)}</span></a><a class="btn btn-primary btn-sm page-cta" href="${home}">${esc(CTA[lang] || CTA.en)}</a></header>
 <main class="legal">
-${body.replace(/\{\{brand\}\}/g, esc(BRAND)).replace(/\{\{base\}\}/g, base).replace(/\{\{source\}\}/g, `<a href="${esc(SOURCE_URL)}">${esc(SOURCE_URL)}</a>`)}
+${body.replace(/\{\{fig ([^|}]+)\|([^|}]+)(?:\|([^}]*))?\}\}/g, figure(base)).replace(/\{\{brand\}\}/g, esc(BRAND)).replace(/\{\{base\}\}/g, base).replace(/\{\{source\}\}/g, `<a href="${esc(SOURCE_URL)}">${esc(SOURCE_URL)}</a>`)}
 </main>
 <footer class="site-footer"><p>© ${new Date().getFullYear()} ${esc(BRAND)}</p><nav>${foot}</nav><a class="alt-badge" href="https://alternativeto.net/software/poppix/about/?utm_source=badge&amp;utm_medium=referral" target="_blank" rel="noopener"><img src="https://alternativeto.net/static/badges/badge-compact-color.svg" alt="Poppix | AlternativeTo" width="124" height="40" loading="lazy"></a></footer>
 </body></html>

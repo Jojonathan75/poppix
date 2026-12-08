@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Remove a background without uploading your photo · Poppix</title><meta name="description" content="Most online background removers upload your photo to their servers. Learn how in-browser AI works, why it matters for privacy, and how to check it yourself.">
+<link rel="canonical" href="https://poppix.app/guides/private-background-removal.html"><link rel="alternate" hreflang="en" href="https://poppix.app/guides/private-background-removal.html"><link rel="alternate" hreflang="fr" href="https://poppix.app/fr/guides/detourage-sans-envoi.html">
+<link rel="icon" href="../favicon.ico" sizes="any"><link rel="icon" href="../assets/favicon-32.png" type="image/png" sizes="32x32"><link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
+<link rel="stylesheet" href="../assets/styles.css"><meta name="google-adsense-account" content="ca-pub-8431223760130789">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8431223760130789" crossorigin="anonymous"></script>
+</head>
+<body><header class="site-header"><a class="brand" href="../"><img class="brand-logo" src="../assets/logo-40.png" srcset="../assets/logo-80.png 2x" width="43" height="40" alt=""><span class="brand-name">Poppix</span></a><a class="btn btn-primary btn-sm page-cta" href="../">Remove a background</a></header>
+<main class="legal">
+<h1>Remove a background without uploading your photo</h1>
+<p class="lead">Most free background removers send your photo to a server, process it there and send the result back. For a product photo this rarely matters. For a picture of your children, an ID document or a confidential prototype, you may prefer that the image never leaves your device.</p>
+
+<h2>Two ways to remove a background online</h2>
+
+<figure><img src="../assets/guides/privacy-diagram.webp" width="960" height="420" alt="Diagram comparing a typical online tool, where the photo is uploaded to a server, with Poppix, where the AI runs on the device" loading="lazy" decoding="async"><figcaption>With in-browser processing, the AI model comes to your photo instead of your photo going to a server.</figcaption></figure>
+
+<ul>
+<li><strong>Server-side tools</strong> upload the image. The company's privacy policy then decides how long it is kept, whether it is logged and whether it may be used to improve their models.</li>
+<li><strong>In-browser tools</strong> such as Poppix download the AI model to your browser and run it on your own processor. The photo stays in your browser's memory.</li>
+</ul>
+
+<h2>What happens the first time</h2>
+<p>The first time you use Poppix, the browser downloads the AI model: about 30 MB, or about 80 MB for the high-precision version. This is the only large download. It is then cached, so later cutouts start almost immediately.</p>
+
+<figure><img src="../assets/guides/privacy-first-run.webp" width="960" height="600" alt="The Poppix screen showing the one-time download of the AI model" loading="lazy" decoding="async"><figcaption>The one-time download is the AI model coming to your device, not your photo going anywhere.</figcaption></figure>
+
+<h2>How to check it yourself</h2>
+<p>You do not have to take our word for it:</p>
+<ol>
+<li>On a computer, open Poppix, press F12 to open the developer tools and go to the <em>Network</em> tab.</li>
+<li>Remove the background of a photo.</li>
+<li>Look at the requests: you will see the page files and the model parts being downloaded, but no request sending your image.</li>
+</ol>
+<p>Another simple test: once the model is cached, turn off Wi-Fi and process another photo. The cutout still works, because nothing needs to be sent.</p>
+<p>Note that, like most free websites, Poppix shows ads and uses cookies as explained in our <a href="../privacy.html">privacy policy</a>. These do not change how the cutout works: the image itself is never sent in any request, which is exactly what the Network tab test above lets you verify.</p>
+
+<h2>Trade-offs</h2>
+<ul>
+<li><strong>Speed depends on your device.</strong> A recent computer handles a photo in a few seconds; an old phone can take longer.</li>
+<li><strong>The model is smaller</strong> than the huge models some paid services run on powerful servers. For very difficult photos, results can differ.</li>
+<li><strong>It is free to run:</strong> because your device does the work, there is no server cost per image, which is why the tool can stay free without limits.</li>
+</ul>
+
+<h2>Good habits for sensitive photos</h2>
+<ul>
+<li>Delete downloaded results you no longer need, especially on shared computers.</li>
+<li>Remove location data from photos before sharing them on social media.</li>
+<li>For official documents, check whether an edited photo is even allowed (see <a href="id-photo.html">ID and passport photos</a>).</li>
+</ul>
+
+<p class="landing-guide"><a href="../">Remove a background privately →</a></p>
+<p class="related">Related guides: <a href="remove-background-on-phone.html">Remove a background on your phone</a> · <a href="transparent-signature.html">Make a signature transparent</a></p>
+<p class="credits">Screenshots made with Poppix.</p>
+
+</main>
+<footer class="site-footer"><p>© 2026 Poppix</p><nav><a href="../about.html">About</a><a href="../guides/">Guides</a><a href="../contact.html">Contact</a><a href="../terms.html">Terms of use</a><a href="../privacy.html">Privacy</a><a href="../cookies.html">Cookies</a><a href="../legal.html">Legal notice</a><a href="../licenses.html">Licenses</a></nav><a class="alt-badge" href="https://alternativeto.net/software/poppix/about/?utm_source=badge&amp;utm_medium=referral" target="_blank" rel="noopener"><img src="https://alternativeto.net/static/badges/badge-compact-color.svg" alt="Poppix | AlternativeTo" width="124" height="40" loading="lazy"></a></footer>
+</body></html>

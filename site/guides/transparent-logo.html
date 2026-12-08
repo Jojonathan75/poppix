@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>How to make a logo background transparent · Poppix</title><meta name="description" content="Turn a logo with a white or paper background into a transparent PNG. What an AI background remover does well, where it fails with text, and better options.">
+<link rel="canonical" href="https://poppix.app/guides/transparent-logo.html"><link rel="alternate" hreflang="en" href="https://poppix.app/guides/transparent-logo.html"><link rel="alternate" hreflang="fr" href="https://poppix.app/fr/guides/logo-transparent.html">
+<link rel="icon" href="../favicon.ico" sizes="any"><link rel="icon" href="../assets/favicon-32.png" type="image/png" sizes="32x32"><link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
+<link rel="stylesheet" href="../assets/styles.css"><meta name="google-adsense-account" content="ca-pub-8431223760130789">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8431223760130789" crossorigin="anonymous"></script>
+</head>
+<body><header class="site-header"><a class="brand" href="../"><img class="brand-logo" src="../assets/logo-40.png" srcset="../assets/logo-80.png 2x" width="43" height="40" alt=""><span class="brand-name">Poppix</span></a><a class="btn btn-primary btn-sm page-cta" href="../">Remove a background</a></header>
+<main class="legal">
+<h1>How to make a logo background transparent</h1>
+<p class="lead">You need your logo on a coloured website header, a dark slide or a T-shirt mockup, but you only have a JPG with a white background, or even a photo of a printed logo. Here is what works, and an honest look at what an AI background remover does with logos.</p>
+
+<h2>First, look for the original file</h2>
+<p>The best transparent logo is the one your designer already made. Ask for, or search your emails and drives for, an <strong>SVG, AI, EPS or PDF</strong> file, or a PNG with transparency. A vector file stays sharp at any size and never has a halo. Everything below is a fallback when no such file exists.</p>
+
+<h2>What an AI background remover does with a logo</h2>
+<p>AI cutout models are trained to find the main subject of a photo: a person, an animal, an object. A logo emblem is a clear object, so it is usually cut out cleanly. <strong>Thin text below or beside it, however, can be treated as background and removed.</strong> We tested it on a photographed bakery logo:</p>
+
+<figure><img src="../assets/guides/logo-before-after.webp" width="960" height="351" alt="A logo photographed on paper and its automatic cutout where the text under the emblem has disappeared" loading="lazy" decoding="async"><figcaption>The round emblem is kept perfectly, but the "Maple &amp; Crumb" text was treated as background.</figcaption></figure>
+
+<h2>Fixing it with the Restore brush</h2>
+<p>In Poppix, open the <em>Touch up</em> tab, choose <em>Restore</em> and tick <em>Show the original faintly</em> so you can see where the text was. Paint over the text to bring it back.</p>
+
+<figure><img src="../assets/guides/logo-restore.webp" width="960" height="600" alt="The Poppix Touch up tab with the Restore brush bringing back the logo text" loading="lazy" decoding="async"><figcaption>The Restore brush brings the text back, but it also restores the paper around the letters.</figcaption></figure>
+
+<p>The limit is visible: the brush restores everything under it, including the paper between the letters. On a white page this is invisible; on a dark background it shows as a light patch.</p>
+
+<figure><img src="../assets/guides/logo-dark-test.webp" width="960" height="330" alt="The automatic and restored logos placed on a dark background, showing a light paper patch behind the restored text" loading="lazy" decoding="async"><figcaption>Always test your transparent logo on a dark background before using it.</figcaption></figure>
+
+<h2>Better options for text-heavy logos</h2>
+<ul>
+<li><strong>Colour to alpha:</strong> in the free editor GIMP, the <em>Colors → Color to Alpha</em> command turns a chosen colour (white) into transparency, keeping every thin line and letter. It works best on a scan or a flat image with a uniform white background.</li>
+<li><strong>Vectorise:</strong> for a logo you will use often, have it redrawn as a vector, or trace it with Inkscape's <em>Trace Bitmap</em>. You get a clean SVG for good.</li>
+<li><strong>Use the AI cutout for emblems, mascots and illustrations</strong> that look like objects, or for logos on photographed items such as a mug or a sign.</li>
+</ul>
+
+<h2>If you photograph a printed logo</h2>
+<ul>
+<li>Shoot straight on, in even daylight, without shadows from your phone.</li>
+<li>Fill the frame with the logo and keep it sharp.</li>
+<li>Raise the contrast slightly in the <em>Enhance</em> tab before exporting, so the paper reads as clearly lighter than the ink.</li>
+</ul>
+
+<h2>Export</h2>
+<p>Download as <strong>PNG</strong> to keep the transparency; JPG always fills the background with white. Tick <em>Crop to subject</em> to remove empty margins around the logo.</p>
+
+<p class="landing-guide"><a href="../transparent-background/">Make a transparent PNG now →</a></p>
+<p class="related">Related guides: <a href="transparent-png.html">Transparent PNG: what it is</a> · <a href="transparent-signature.html">Make a signature transparent</a></p>
+<p class="credits">The "Maple &amp; Crumb" logo is fictional and was created for this guide. Cutouts and screenshots made with Poppix.</p>
+
+</main>
+<footer class="site-footer"><p>© 2026 Poppix</p><nav><a href="../about.html">About</a><a href="../guides/">Guides</a><a href="../contact.html">Contact</a><a href="../terms.html">Terms of use</a><a href="../privacy.html">Privacy</a><a href="../cookies.html">Cookies</a><a href="../legal.html">Legal notice</a><a href="../licenses.html">Licenses</a></nav><a class="alt-badge" href="https://alternativeto.net/software/poppix/about/?utm_source=badge&amp;utm_medium=referral" target="_blank" rel="noopener"><img src="https://alternativeto.net/static/badges/badge-compact-color.svg" alt="Poppix | AlternativeTo" width="124" height="40" loading="lazy"></a></footer>
+</body></html>

@@ -7,7 +7,7 @@ Site **100 % statique** : le détourage IA tourne dans le navigateur du visiteur
   - `index.html` : page d'accueil + éditeur
   - `assets/app.js` : l'éditeur (pinceaux, fonds, amélioration, export)
   - `assets/worker.js` : moteur de détourage (généré, ne pas modifier à la main)
-  - `models/` : modèles IA (ISNet) compressés et découpés en morceaux de 4 Mo
+  - `models/` : modèles IA (BiRefNet lite 512 px pour ordinateurs, ISNet 8 bits pour mobiles) compressés et découpés en morceaux de 4 Mo
   - `ort/` : moteur ONNX Runtime (WebAssembly)
   - `_headers` : réglages Cloudflare Pages (accélération multi-cœur, cache)
   - `.htaccess` : mêmes réglages pour un hébergement Apache (Hostinger)
@@ -38,6 +38,7 @@ Réglages : « Framework preset » None, « Build command » vide, « Build outp
 npm install
 npm run build                                   # moteur + pages de toutes les langues
 pip install onnx onnxruntime numpy
+python tools/export-birefnet.py 512 <dossier>/birefnet_lite_512.onnx  # BiRefNet (PyTorch, ~4 Go de RAM)
 python tools/build-models.py <dossier des .onnx>  # modèles (voir l'en-tête du script)
 ```
 
@@ -52,5 +53,5 @@ python tools/build-models.py <dossier des .onnx>  # modèles (voir l'en-tête du
 En haut de `tools/build-i18n.mjs` : `BRAND` (nom) et `SITE_URL` (adresse finale, nécessaire pour Google). Puis `node tools/build-i18n.mjs`.
 
 ## Licences
-Le moteur (ONNX Runtime, MIT) et le modèle (ISNet, Apache-2.0) sont sous licences permissives : aucune obligation de publier le code.
+Le moteur (ONNX Runtime, MIT) et les modèles (BiRefNet lite, MIT ; ISNet, Apache-2.0) sont sous licences permissives : aucune obligation de publier le code.
 Le fichier `LICENSE` (AGPL v3) concerne seulement le code du site lui-même ; son auteur peut le garder ou en changer.

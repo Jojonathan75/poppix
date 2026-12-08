@@ -1,0 +1,40 @@
+{
+ "size": 512,
+ "mean": [
+  0.485,
+  0.456,
+  0.406
+ ],
+ "std": [
+  0.229,
+  0.224,
+  0.225
+ ],
+ "output": "sigmoid",
+ "license": "MIT",
+ "source": "https://github.com/ZhengPeng7/BiRefNet",
+ "parts": [
+  "part-00-be471ee6df.bin",
+  "part-01-f04a629ce5.bin",
+  "part-02-d4ecd5cabe.bin",
+  "part-03-96e90f8d5a.bin",
+  "part-04-8e542f302d.bin",
+  "part-05-ab0c6b0365.bin",
+  "part-06-4a016750f6.bin",
+  "part-07-5110740240.bin",
+  "part-08-13b99fc2a2.bin",
+  "part-09-811c3d9a30.bin",
+  "part-10-82d0326b64.bin",
+  "part-11-738e89f9ad.bin",
+  "part-12-7334a8a884.bin",
+  "part-13-d140fb28a9.bin",
+  "part-14-3481fd8886.bin",
+  "part-15-d6e8ea950b.bin",
+  "part-16-5679b3e9c6.bin",
+  "part-17-e3a577e715.bin",
+  "part-18-76235b9bf5.bin",
+  "part-19-1a6554c4ad.bin"
+ ],
+ "bytes": 82233291,
+ "rawBytes": 94730242
+}

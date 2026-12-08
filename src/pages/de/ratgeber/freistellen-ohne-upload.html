@@ -1,0 +1,45 @@
+<!--{"title":"Hintergrund entfernen, ohne das Foto hochzuladen","lang":"de","desc":"Die meisten Online-Tools laden dein Foto auf ihre Server. So funktioniert KI direkt im Browser, warum das für den Datenschutz wichtig ist und wie du es selbst überprüfst.","alt":{"en":"guides/private-background-removal.html","fr":"fr/guides/detourage-sans-envoi.html","es":"es/guias/quitar-fondo-sin-subir-foto.html","pt":"pt/guias/remover-fundo-sem-enviar-foto.html"}}-->
+<h1>Hintergrund entfernen, ohne das Foto hochzuladen</h1>
+<p class="lead">Die meisten kostenlosen Hintergrund-Entferner schicken dein Foto an einen Server, bearbeiten es dort und senden das Ergebnis zurück. Bei einem Produktfoto ist das meist egal. Bei einem Bild deiner Kinder, einem Ausweisdokument oder einem vertraulichen Prototyp möchtest du vielleicht lieber, dass das Bild dein Gerät nie verlässt.</p>
+
+<h2>Zwei Arten, einen Hintergrund online zu entfernen</h2>
+
+{{fig privacy-diagram | Schema, das ein typisches Online-Tool, bei dem das Foto auf einen Server geladen wird, mit Poppix vergleicht, bei dem die KI auf dem Gerät läuft | Bei der Verarbeitung im Browser kommt das KI-Modell zu deinem Foto, statt dass dein Foto zu einem Server geht.}}
+
+<ul>
+<li><strong>Serverbasierte Tools</strong> laden das Bild hoch. Dann entscheidet ihre Datenschutzerklärung, wie lange es gespeichert wird, ob es protokolliert wird und ob es zum Training ihrer Modelle genutzt werden darf.</li>
+<li><strong>Browserbasierte Tools</strong> wie {{brand}} laden das KI-Modell in deinen Browser und führen es auf deinem eigenen Prozessor aus. Das Foto bleibt im Arbeitsspeicher deines Browsers.</li>
+</ul>
+
+<h2>Was beim ersten Mal passiert</h2>
+<p>Beim ersten Besuch lädt der Browser das KI-Modell herunter: etwa 30 MB, oder etwa 80 MB für die hochpräzise Version. Das ist der einzige große Download. Danach liegt es im Cache, und weitere Freistellungen starten fast sofort.</p>
+
+{{fig privacy-first-run | Der Poppix-Bildschirm mit dem einmaligen Download des KI-Modells | Der einmalige Download ist das KI-Modell, das auf dein Gerät kommt, nicht dein Foto, das irgendwohin geht.}}
+
+<h2>So prüfst du es selbst</h2>
+<p>Du musst uns nicht einfach glauben:</p>
+<ol>
+<li>Öffne {{brand}} am Computer, drücke F12 für die Entwicklertools und wechsle zum Tab <em>Netzwerk</em> (<em>Network</em>).</li>
+<li>Entferne den Hintergrund eines Fotos.</li>
+<li>Sieh dir die Anfragen an: Du siehst die Dateien der Seite und die Teile des Modells, die heruntergeladen werden, aber keine Anfrage, die dein Bild sendet.</li>
+</ol>
+<p>Noch ein einfacher Test: Sobald das Modell im Cache liegt, schalte das WLAN aus und bearbeite ein weiteres Foto. Die Freistellung funktioniert trotzdem, weil nichts gesendet werden muss.</p>
+<p>Wie die meisten kostenlosen Websites zeigt {{brand}} Werbung und verwendet Cookies, wie in unserer <a href="{{base}}privacy.html">Datenschutzerklärung</a> beschrieben. An der Funktionsweise der Freistellung ändert das nichts: Das Bild selbst wird in keiner Anfrage gesendet, und genau das kannst du mit dem Netzwerk-Test oben überprüfen.</p>
+
+<h2>Vor- und Nachteile</h2>
+<ul>
+<li><strong>Die Geschwindigkeit hängt von deinem Gerät ab.</strong> Ein aktueller Computer schafft ein Foto in wenigen Sekunden; ein altes Handy braucht länger.</li>
+<li><strong>Das Modell ist kleiner</strong> als die riesigen Modelle, die manche Bezahldienste auf leistungsstarken Servern betreiben. Bei sehr schwierigen Fotos können die Ergebnisse abweichen.</li>
+<li><strong>Der Betrieb kostet nichts:</strong> Da dein Gerät die Arbeit macht, entstehen keine Serverkosten pro Bild. Deshalb kann das Tool kostenlos und ohne Limit bleiben.</li>
+</ul>
+
+<h2>Gute Gewohnheiten bei sensiblen Fotos</h2>
+<ul>
+<li>Lösche heruntergeladene Ergebnisse, die du nicht mehr brauchst, besonders auf gemeinsam genutzten Computern.</li>
+<li>Entferne Standortdaten aus Fotos, bevor du sie in sozialen Netzwerken teilst.</li>
+<li>Prüfe bei amtlichen Dokumenten, ob ein bearbeitetes Foto überhaupt erlaubt ist (siehe <a href="passbild-hintergrund.html">Passbild: Darf man den Hintergrund ändern?</a>).</li>
+</ul>
+
+<p class="landing-guide"><a href="{{base}}de/">Hintergrund privat entfernen →</a></p>
+<p class="related">Weitere Ratgeber: <a href="freistellen-am-handy.html">Hintergrund am Handy entfernen</a> · <a href="unterschrift-transparent.html">Unterschrift transparent machen</a></p>
+<p class="credits">Screenshots mit {{brand}} erstellt.</p>

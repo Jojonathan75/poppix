@@ -1092,34 +1092,604 @@
   </url>
   <url><loc>https://poppix.app/about.html</loc></url>
   <url><loc>https://poppix.app/contact.html</loc></url>
-  <url><loc>https://poppix.app/fr/guides/changer-couleur-fond.html</loc></url>
-  <url><loc>https://poppix.app/fr/guides/cheveux-et-bords.html</loc></url>
-  <url><loc>https://poppix.app/fr/guides/detourage-sans-envoi.html</loc></url>
-  <url><loc>https://poppix.app/fr/guides/detourer-sur-telephone.html</loc></url>
-  <url><loc>https://poppix.app/fr/guides/flouter-arriere-plan.html</loc></url>
-  <url><loc>https://poppix.app/fr/guides/fond-blanc.html</loc></url>
-  <url><loc>https://poppix.app/fr/guides/</loc></url>
-  <url><loc>https://poppix.app/fr/guides/logo-transparent.html</loc></url>
-  <url><loc>https://poppix.app/fr/guides/miniature-youtube.html</loc></url>
-  <url><loc>https://poppix.app/fr/guides/photo-de-profil.html</loc></url>
-  <url><loc>https://poppix.app/fr/guides/photo-identite.html</loc></url>
-  <url><loc>https://poppix.app/fr/guides/photo-produit.html</loc></url>
-  <url><loc>https://poppix.app/fr/guides/photos-vente-en-ligne.html</loc></url>
-  <url><loc>https://poppix.app/fr/guides/png-transparent.html</loc></url>
-  <url><loc>https://poppix.app/fr/guides/signature-transparente.html</loc></url>
-  <url><loc>https://poppix.app/guides/blur-background.html</loc></url>
-  <url><loc>https://poppix.app/guides/change-background-color.html</loc></url>
-  <url><loc>https://poppix.app/guides/hair-and-edges.html</loc></url>
-  <url><loc>https://poppix.app/guides/id-photo.html</loc></url>
-  <url><loc>https://poppix.app/guides/</loc></url>
-  <url><loc>https://poppix.app/guides/private-background-removal.html</loc></url>
-  <url><loc>https://poppix.app/guides/product-photos.html</loc></url>
-  <url><loc>https://poppix.app/guides/profile-picture.html</loc></url>
-  <url><loc>https://poppix.app/guides/remove-background-on-phone.html</loc></url>
-  <url><loc>https://poppix.app/guides/selling-photos.html</loc></url>
-  <url><loc>https://poppix.app/guides/transparent-logo.html</loc></url>
-  <url><loc>https://poppix.app/guides/transparent-png.html</loc></url>
-  <url><loc>https://poppix.app/guides/transparent-signature.html</loc></url>
-  <url><loc>https://poppix.app/guides/white-background.html</loc></url>
-  <url><loc>https://poppix.app/guides/youtube-thumbnail.html</loc></url>
+  <url><loc>https://poppix.app/de/ratgeber/fotos-fuer-kleinanzeigen.html</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://poppix.app/de/ratgeber/fotos-fuer-kleinanzeigen.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://poppix.app/guides/selling-photos.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://poppix.app/fr/guides/photos-vente-en-ligne.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://poppix.app/es/guias/fotos-para-vender.html"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://poppix.app/pt/guias/fotos-para-vender.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://poppix.app/guides/selling-photos.html"/>
+  </url>
+  <url><loc>https://poppix.app/de/ratgeber/freistellen-am-handy.html</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://poppix.app/de/ratgeber/freistellen-am-handy.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://poppix.app/guides/remove-background-on-phone.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://poppix.app/fr/guides/detourer-sur-telephone.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://poppix.app/es/guias/quitar-fondo-en-el-movil.html"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://poppix.app/pt/guias/remover-fundo-no-celular.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://poppix.app/guides/remove-background-on-phone.html"/>
+  </url>
+  <url><loc>https://poppix.app/de/ratgeber/freistellen-ohne-upload.html</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://poppix.app/de/ratgeber/freistellen-ohne-upload.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://poppix.app/guides/private-background-removal.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://poppix.app/fr/guides/detourage-sans-envoi.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://poppix.app/es/guias/quitar-fondo-sin-subir-foto.html"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://poppix.app/pt/guias/remover-fundo-sem-enviar-foto.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://poppix.app/guides/private-background-removal.html"/>
+  </url>
+  <url><loc>https://poppix.app/de/ratgeber/haare-freistellen.html</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://poppix.app/de/ratgeber/haare-freistellen.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://poppix.app/guides/hair-and-edges.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://poppix.app/fr/guides/cheveux-et-bords.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://poppix.app/es/guias/cabello-y-bordes.html"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://poppix.app/pt/guias/cabelo-e-bordas.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://poppix.app/guides/hair-and-edges.html"/>
+  </url>
+  <url><loc>https://poppix.app/de/ratgeber/hintergrund-unscharf-machen.html</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://poppix.app/de/ratgeber/hintergrund-unscharf-machen.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://poppix.app/guides/blur-background.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://poppix.app/fr/guides/flouter-arriere-plan.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://poppix.app/es/guias/desenfocar-fondo.html"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://poppix.app/pt/guias/desfocar-fundo.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://poppix.app/guides/blur-background.html"/>
+  </url>
+  <url><loc>https://poppix.app/de/ratgeber/hintergrundfarbe-aendern.html</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://poppix.app/de/ratgeber/hintergrundfarbe-aendern.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://poppix.app/guides/change-background-color.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://poppix.app/fr/guides/changer-couleur-fond.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://poppix.app/es/guias/cambiar-color-fondo.html"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://poppix.app/pt/guias/mudar-cor-do-fundo.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://poppix.app/guides/change-background-color.html"/>
+  </url>
+  <url><loc>https://poppix.app/de/ratgeber/</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://poppix.app/de/ratgeber/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://poppix.app/guides/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://poppix.app/fr/guides/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://poppix.app/es/guias/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://poppix.app/pt/guias/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://poppix.app/guides/"/>
+  </url>
+  <url><loc>https://poppix.app/de/ratgeber/logo-transparent.html</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://poppix.app/de/ratgeber/logo-transparent.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://poppix.app/guides/transparent-logo.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://poppix.app/fr/guides/logo-transparent.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://poppix.app/es/guias/logo-fondo-transparente.html"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://poppix.app/pt/guias/logo-fundo-transparente.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://poppix.app/guides/transparent-logo.html"/>
+  </url>
+  <url><loc>https://poppix.app/de/ratgeber/passbild-hintergrund.html</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://poppix.app/de/ratgeber/passbild-hintergrund.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://poppix.app/guides/id-photo.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://poppix.app/fr/guides/photo-identite.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://poppix.app/es/guias/foto-carnet-dni.html"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://poppix.app/pt/guias/foto-3x4-documento.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://poppix.app/guides/id-photo.html"/>
+  </url>
+  <url><loc>https://poppix.app/de/ratgeber/png-transparent.html</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://poppix.app/de/ratgeber/png-transparent.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://poppix.app/guides/transparent-png.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://poppix.app/fr/guides/png-transparent.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://poppix.app/es/guias/png-transparente.html"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://poppix.app/pt/guias/png-transparente.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://poppix.app/guides/transparent-png.html"/>
+  </url>
+  <url><loc>https://poppix.app/de/ratgeber/produktfoto-freistellen.html</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://poppix.app/de/ratgeber/produktfoto-freistellen.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://poppix.app/guides/product-photos.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://poppix.app/fr/guides/photo-produit.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://poppix.app/es/guias/quitar-fondo-foto-producto.html"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://poppix.app/pt/guias/remover-fundo-foto-produto.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://poppix.app/guides/product-photos.html"/>
+  </url>
+  <url><loc>https://poppix.app/de/ratgeber/profilbild-bewerbungsfoto.html</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://poppix.app/de/ratgeber/profilbild-bewerbungsfoto.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://poppix.app/guides/profile-picture.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://poppix.app/fr/guides/photo-de-profil.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://poppix.app/es/guias/foto-de-perfil.html"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://poppix.app/pt/guias/foto-de-perfil.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://poppix.app/guides/profile-picture.html"/>
+  </url>
+  <url><loc>https://poppix.app/de/ratgeber/unterschrift-transparent.html</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://poppix.app/de/ratgeber/unterschrift-transparent.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://poppix.app/guides/transparent-signature.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://poppix.app/fr/guides/signature-transparente.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://poppix.app/es/guias/firma-fondo-transparente.html"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://poppix.app/pt/guias/assinatura-transparente.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://poppix.app/guides/transparent-signature.html"/>
+  </url>
+  <url><loc>https://poppix.app/de/ratgeber/weisser-hintergrund.html</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://poppix.app/de/ratgeber/weisser-hintergrund.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://poppix.app/guides/white-background.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://poppix.app/fr/guides/fond-blanc.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://poppix.app/es/guias/fondo-blanco.html"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://poppix.app/pt/guias/fundo-branco.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://poppix.app/guides/white-background.html"/>
+  </url>
+  <url><loc>https://poppix.app/de/ratgeber/youtube-thumbnail.html</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://poppix.app/de/ratgeber/youtube-thumbnail.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://poppix.app/guides/youtube-thumbnail.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://poppix.app/fr/guides/miniature-youtube.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://poppix.app/es/guias/miniatura-youtube.html"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://poppix.app/pt/guias/thumbnail-youtube.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://poppix.app/guides/youtube-thumbnail.html"/>
+  </url>
+  <url><loc>https://poppix.app/es/guias/cabello-y-bordes.html</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://poppix.app/es/guias/cabello-y-bordes.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://poppix.app/guides/hair-and-edges.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://poppix.app/fr/guides/cheveux-et-bords.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://poppix.app/de/ratgeber/haare-freistellen.html"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://poppix.app/pt/guias/cabelo-e-bordas.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://poppix.app/guides/hair-and-edges.html"/>
+  </url>
+  <url><loc>https://poppix.app/es/guias/cambiar-color-fondo.html</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://poppix.app/es/guias/cambiar-color-fondo.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://poppix.app/guides/change-background-color.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://poppix.app/fr/guides/changer-couleur-fond.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://poppix.app/de/ratgeber/hintergrundfarbe-aendern.html"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://poppix.app/pt/guias/mudar-cor-do-fundo.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://poppix.app/guides/change-background-color.html"/>
+  </url>
+  <url><loc>https://poppix.app/es/guias/desenfocar-fondo.html</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://poppix.app/es/guias/desenfocar-fondo.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://poppix.app/guides/blur-background.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://poppix.app/fr/guides/flouter-arriere-plan.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://poppix.app/de/ratgeber/hintergrund-unscharf-machen.html"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://poppix.app/pt/guias/desfocar-fundo.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://poppix.app/guides/blur-background.html"/>
+  </url>
+  <url><loc>https://poppix.app/es/guias/firma-fondo-transparente.html</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://poppix.app/es/guias/firma-fondo-transparente.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://poppix.app/guides/transparent-signature.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://poppix.app/fr/guides/signature-transparente.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://poppix.app/de/ratgeber/unterschrift-transparent.html"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://poppix.app/pt/guias/assinatura-transparente.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://poppix.app/guides/transparent-signature.html"/>
+  </url>
+  <url><loc>https://poppix.app/es/guias/fondo-blanco.html</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://poppix.app/es/guias/fondo-blanco.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://poppix.app/guides/white-background.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://poppix.app/fr/guides/fond-blanc.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://poppix.app/de/ratgeber/weisser-hintergrund.html"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://poppix.app/pt/guias/fundo-branco.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://poppix.app/guides/white-background.html"/>
+  </url>
+  <url><loc>https://poppix.app/es/guias/foto-carnet-dni.html</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://poppix.app/es/guias/foto-carnet-dni.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://poppix.app/guides/id-photo.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://poppix.app/fr/guides/photo-identite.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://poppix.app/de/ratgeber/passbild-hintergrund.html"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://poppix.app/pt/guias/foto-3x4-documento.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://poppix.app/guides/id-photo.html"/>
+  </url>
+  <url><loc>https://poppix.app/es/guias/foto-de-perfil.html</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://poppix.app/es/guias/foto-de-perfil.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://poppix.app/guides/profile-picture.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://poppix.app/fr/guides/photo-de-profil.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://poppix.app/de/ratgeber/profilbild-bewerbungsfoto.html"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://poppix.app/pt/guias/foto-de-perfil.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://poppix.app/guides/profile-picture.html"/>
+  </url>
+  <url><loc>https://poppix.app/es/guias/fotos-para-vender.html</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://poppix.app/es/guias/fotos-para-vender.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://poppix.app/guides/selling-photos.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://poppix.app/fr/guides/photos-vente-en-ligne.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://poppix.app/de/ratgeber/fotos-fuer-kleinanzeigen.html"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://poppix.app/pt/guias/fotos-para-vender.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://poppix.app/guides/selling-photos.html"/>
+  </url>
+  <url><loc>https://poppix.app/es/guias/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://poppix.app/es/guias/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://poppix.app/guides/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://poppix.app/fr/guides/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://poppix.app/de/ratgeber/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://poppix.app/pt/guias/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://poppix.app/guides/"/>
+  </url>
+  <url><loc>https://poppix.app/es/guias/logo-fondo-transparente.html</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://poppix.app/es/guias/logo-fondo-transparente.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://poppix.app/guides/transparent-logo.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://poppix.app/fr/guides/logo-transparent.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://poppix.app/de/ratgeber/logo-transparent.html"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://poppix.app/pt/guias/logo-fundo-transparente.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://poppix.app/guides/transparent-logo.html"/>
+  </url>
+  <url><loc>https://poppix.app/es/guias/miniatura-youtube.html</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://poppix.app/es/guias/miniatura-youtube.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://poppix.app/guides/youtube-thumbnail.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://poppix.app/fr/guides/miniature-youtube.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://poppix.app/de/ratgeber/youtube-thumbnail.html"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://poppix.app/pt/guias/thumbnail-youtube.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://poppix.app/guides/youtube-thumbnail.html"/>
+  </url>
+  <url><loc>https://poppix.app/es/guias/png-transparente.html</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://poppix.app/es/guias/png-transparente.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://poppix.app/guides/transparent-png.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://poppix.app/fr/guides/png-transparent.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://poppix.app/de/ratgeber/png-transparent.html"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://poppix.app/pt/guias/png-transparente.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://poppix.app/guides/transparent-png.html"/>
+  </url>
+  <url><loc>https://poppix.app/es/guias/quitar-fondo-en-el-movil.html</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://poppix.app/es/guias/quitar-fondo-en-el-movil.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://poppix.app/guides/remove-background-on-phone.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://poppix.app/fr/guides/detourer-sur-telephone.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://poppix.app/de/ratgeber/freistellen-am-handy.html"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://poppix.app/pt/guias/remover-fundo-no-celular.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://poppix.app/guides/remove-background-on-phone.html"/>
+  </url>
+  <url><loc>https://poppix.app/es/guias/quitar-fondo-foto-producto.html</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://poppix.app/es/guias/quitar-fondo-foto-producto.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://poppix.app/guides/product-photos.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://poppix.app/fr/guides/photo-produit.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://poppix.app/de/ratgeber/produktfoto-freistellen.html"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://poppix.app/pt/guias/remover-fundo-foto-produto.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://poppix.app/guides/product-photos.html"/>
+  </url>
+  <url><loc>https://poppix.app/es/guias/quitar-fondo-sin-subir-foto.html</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://poppix.app/es/guias/quitar-fondo-sin-subir-foto.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://poppix.app/guides/private-background-removal.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://poppix.app/fr/guides/detourage-sans-envoi.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://poppix.app/de/ratgeber/freistellen-ohne-upload.html"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://poppix.app/pt/guias/remover-fundo-sem-enviar-foto.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://poppix.app/guides/private-background-removal.html"/>
+  </url>
+  <url><loc>https://poppix.app/fr/guides/changer-couleur-fond.html</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://poppix.app/fr/guides/changer-couleur-fond.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://poppix.app/guides/change-background-color.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://poppix.app/es/guias/cambiar-color-fondo.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://poppix.app/de/ratgeber/hintergrundfarbe-aendern.html"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://poppix.app/pt/guias/mudar-cor-do-fundo.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://poppix.app/guides/change-background-color.html"/>
+  </url>
+  <url><loc>https://poppix.app/fr/guides/cheveux-et-bords.html</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://poppix.app/fr/guides/cheveux-et-bords.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://poppix.app/guides/hair-and-edges.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://poppix.app/es/guias/cabello-y-bordes.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://poppix.app/de/ratgeber/haare-freistellen.html"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://poppix.app/pt/guias/cabelo-e-bordas.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://poppix.app/guides/hair-and-edges.html"/>
+  </url>
+  <url><loc>https://poppix.app/fr/guides/detourage-sans-envoi.html</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://poppix.app/fr/guides/detourage-sans-envoi.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://poppix.app/guides/private-background-removal.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://poppix.app/es/guias/quitar-fondo-sin-subir-foto.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://poppix.app/de/ratgeber/freistellen-ohne-upload.html"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://poppix.app/pt/guias/remover-fundo-sem-enviar-foto.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://poppix.app/guides/private-background-removal.html"/>
+  </url>
+  <url><loc>https://poppix.app/fr/guides/detourer-sur-telephone.html</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://poppix.app/fr/guides/detourer-sur-telephone.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://poppix.app/guides/remove-background-on-phone.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://poppix.app/es/guias/quitar-fondo-en-el-movil.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://poppix.app/de/ratgeber/freistellen-am-handy.html"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://poppix.app/pt/guias/remover-fundo-no-celular.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://poppix.app/guides/remove-background-on-phone.html"/>
+  </url>
+  <url><loc>https://poppix.app/fr/guides/flouter-arriere-plan.html</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://poppix.app/fr/guides/flouter-arriere-plan.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://poppix.app/guides/blur-background.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://poppix.app/es/guias/desenfocar-fondo.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://poppix.app/de/ratgeber/hintergrund-unscharf-machen.html"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://poppix.app/pt/guias/desfocar-fundo.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://poppix.app/guides/blur-background.html"/>
+  </url>
+  <url><loc>https://poppix.app/fr/guides/fond-blanc.html</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://poppix.app/fr/guides/fond-blanc.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://poppix.app/guides/white-background.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://poppix.app/es/guias/fondo-blanco.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://poppix.app/de/ratgeber/weisser-hintergrund.html"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://poppix.app/pt/guias/fundo-branco.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://poppix.app/guides/white-background.html"/>
+  </url>
+  <url><loc>https://poppix.app/fr/guides/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://poppix.app/fr/guides/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://poppix.app/guides/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://poppix.app/es/guias/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://poppix.app/de/ratgeber/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://poppix.app/pt/guias/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://poppix.app/guides/"/>
+  </url>
+  <url><loc>https://poppix.app/fr/guides/logo-transparent.html</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://poppix.app/fr/guides/logo-transparent.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://poppix.app/guides/transparent-logo.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://poppix.app/es/guias/logo-fondo-transparente.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://poppix.app/de/ratgeber/logo-transparent.html"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://poppix.app/pt/guias/logo-fundo-transparente.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://poppix.app/guides/transparent-logo.html"/>
+  </url>
+  <url><loc>https://poppix.app/fr/guides/miniature-youtube.html</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://poppix.app/fr/guides/miniature-youtube.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://poppix.app/guides/youtube-thumbnail.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://poppix.app/es/guias/miniatura-youtube.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://poppix.app/de/ratgeber/youtube-thumbnail.html"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://poppix.app/pt/guias/thumbnail-youtube.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://poppix.app/guides/youtube-thumbnail.html"/>
+  </url>
+  <url><loc>https://poppix.app/fr/guides/photo-de-profil.html</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://poppix.app/fr/guides/photo-de-profil.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://poppix.app/guides/profile-picture.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://poppix.app/es/guias/foto-de-perfil.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://poppix.app/de/ratgeber/profilbild-bewerbungsfoto.html"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://poppix.app/pt/guias/foto-de-perfil.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://poppix.app/guides/profile-picture.html"/>
+  </url>
+  <url><loc>https://poppix.app/fr/guides/photo-identite.html</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://poppix.app/fr/guides/photo-identite.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://poppix.app/guides/id-photo.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://poppix.app/es/guias/foto-carnet-dni.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://poppix.app/de/ratgeber/passbild-hintergrund.html"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://poppix.app/pt/guias/foto-3x4-documento.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://poppix.app/guides/id-photo.html"/>
+  </url>
+  <url><loc>https://poppix.app/fr/guides/photo-produit.html</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://poppix.app/fr/guides/photo-produit.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://poppix.app/guides/product-photos.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://poppix.app/es/guias/quitar-fondo-foto-producto.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://poppix.app/de/ratgeber/produktfoto-freistellen.html"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://poppix.app/pt/guias/remover-fundo-foto-produto.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://poppix.app/guides/product-photos.html"/>
+  </url>
+  <url><loc>https://poppix.app/fr/guides/photos-vente-en-ligne.html</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://poppix.app/fr/guides/photos-vente-en-ligne.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://poppix.app/guides/selling-photos.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://poppix.app/es/guias/fotos-para-vender.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://poppix.app/de/ratgeber/fotos-fuer-kleinanzeigen.html"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://poppix.app/pt/guias/fotos-para-vender.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://poppix.app/guides/selling-photos.html"/>
+  </url>
+  <url><loc>https://poppix.app/fr/guides/png-transparent.html</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://poppix.app/fr/guides/png-transparent.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://poppix.app/guides/transparent-png.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://poppix.app/es/guias/png-transparente.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://poppix.app/de/ratgeber/png-transparent.html"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://poppix.app/pt/guias/png-transparente.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://poppix.app/guides/transparent-png.html"/>
+  </url>
+  <url><loc>https://poppix.app/fr/guides/signature-transparente.html</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://poppix.app/fr/guides/signature-transparente.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://poppix.app/guides/transparent-signature.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://poppix.app/es/guias/firma-fondo-transparente.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://poppix.app/de/ratgeber/unterschrift-transparent.html"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://poppix.app/pt/guias/assinatura-transparente.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://poppix.app/guides/transparent-signature.html"/>
+  </url>
+  <url><loc>https://poppix.app/guides/blur-background.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://poppix.app/guides/blur-background.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://poppix.app/fr/guides/flouter-arriere-plan.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://poppix.app/es/guias/desenfocar-fondo.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://poppix.app/de/ratgeber/hintergrund-unscharf-machen.html"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://poppix.app/pt/guias/desfocar-fundo.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://poppix.app/guides/blur-background.html"/>
+  </url>
+  <url><loc>https://poppix.app/guides/change-background-color.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://poppix.app/guides/change-background-color.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://poppix.app/fr/guides/changer-couleur-fond.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://poppix.app/es/guias/cambiar-color-fondo.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://poppix.app/de/ratgeber/hintergrundfarbe-aendern.html"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://poppix.app/pt/guias/mudar-cor-do-fundo.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://poppix.app/guides/change-background-color.html"/>
+  </url>
+  <url><loc>https://poppix.app/guides/hair-and-edges.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://poppix.app/guides/hair-and-edges.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://poppix.app/fr/guides/cheveux-et-bords.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://poppix.app/es/guias/cabello-y-bordes.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://poppix.app/de/ratgeber/haare-freistellen.html"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://poppix.app/pt/guias/cabelo-e-bordas.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://poppix.app/guides/hair-and-edges.html"/>
+  </url>
+  <url><loc>https://poppix.app/guides/id-photo.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://poppix.app/guides/id-photo.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://poppix.app/fr/guides/photo-identite.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://poppix.app/es/guias/foto-carnet-dni.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://poppix.app/de/ratgeber/passbild-hintergrund.html"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://poppix.app/pt/guias/foto-3x4-documento.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://poppix.app/guides/id-photo.html"/>
+  </url>
+  <url><loc>https://poppix.app/guides/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://poppix.app/guides/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://poppix.app/fr/guides/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://poppix.app/es/guias/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://poppix.app/de/ratgeber/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://poppix.app/pt/guias/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://poppix.app/guides/"/>
+  </url>
+  <url><loc>https://poppix.app/guides/private-background-removal.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://poppix.app/guides/private-background-removal.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://poppix.app/fr/guides/detourage-sans-envoi.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://poppix.app/es/guias/quitar-fondo-sin-subir-foto.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://poppix.app/de/ratgeber/freistellen-ohne-upload.html"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://poppix.app/pt/guias/remover-fundo-sem-enviar-foto.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://poppix.app/guides/private-background-removal.html"/>
+  </url>
+  <url><loc>https://poppix.app/guides/product-photos.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://poppix.app/guides/product-photos.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://poppix.app/fr/guides/photo-produit.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://poppix.app/es/guias/quitar-fondo-foto-producto.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://poppix.app/de/ratgeber/produktfoto-freistellen.html"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://poppix.app/pt/guias/remover-fundo-foto-produto.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://poppix.app/guides/product-photos.html"/>
+  </url>
+  <url><loc>https://poppix.app/guides/profile-picture.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://poppix.app/guides/profile-picture.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://poppix.app/fr/guides/photo-de-profil.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://poppix.app/es/guias/foto-de-perfil.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://poppix.app/de/ratgeber/profilbild-bewerbungsfoto.html"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://poppix.app/pt/guias/foto-de-perfil.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://poppix.app/guides/profile-picture.html"/>
+  </url>
+  <url><loc>https://poppix.app/guides/remove-background-on-phone.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://poppix.app/guides/remove-background-on-phone.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://poppix.app/fr/guides/detourer-sur-telephone.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://poppix.app/es/guias/quitar-fondo-en-el-movil.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://poppix.app/de/ratgeber/freistellen-am-handy.html"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://poppix.app/pt/guias/remover-fundo-no-celular.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://poppix.app/guides/remove-background-on-phone.html"/>
+  </url>
+  <url><loc>https://poppix.app/guides/selling-photos.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://poppix.app/guides/selling-photos.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://poppix.app/fr/guides/photos-vente-en-ligne.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://poppix.app/es/guias/fotos-para-vender.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://poppix.app/de/ratgeber/fotos-fuer-kleinanzeigen.html"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://poppix.app/pt/guias/fotos-para-vender.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://poppix.app/guides/selling-photos.html"/>
+  </url>
+  <url><loc>https://poppix.app/guides/transparent-logo.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://poppix.app/guides/transparent-logo.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://poppix.app/fr/guides/logo-transparent.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://poppix.app/es/guias/logo-fondo-transparente.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://poppix.app/de/ratgeber/logo-transparent.html"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://poppix.app/pt/guias/logo-fundo-transparente.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://poppix.app/guides/transparent-logo.html"/>
+  </url>
+  <url><loc>https://poppix.app/guides/transparent-png.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://poppix.app/guides/transparent-png.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://poppix.app/fr/guides/png-transparent.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://poppix.app/es/guias/png-transparente.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://poppix.app/de/ratgeber/png-transparent.html"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://poppix.app/pt/guias/png-transparente.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://poppix.app/guides/transparent-png.html"/>
+  </url>
+  <url><loc>https://poppix.app/guides/transparent-signature.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://poppix.app/guides/transparent-signature.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://poppix.app/fr/guides/signature-transparente.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://poppix.app/es/guias/firma-fondo-transparente.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://poppix.app/de/ratgeber/unterschrift-transparent.html"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://poppix.app/pt/guias/assinatura-transparente.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://poppix.app/guides/transparent-signature.html"/>
+  </url>
+  <url><loc>https://poppix.app/guides/white-background.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://poppix.app/guides/white-background.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://poppix.app/fr/guides/fond-blanc.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://poppix.app/es/guias/fondo-blanco.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://poppix.app/de/ratgeber/weisser-hintergrund.html"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://poppix.app/pt/guias/fundo-branco.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://poppix.app/guides/white-background.html"/>
+  </url>
+  <url><loc>https://poppix.app/guides/youtube-thumbnail.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://poppix.app/guides/youtube-thumbnail.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://poppix.app/fr/guides/miniature-youtube.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://poppix.app/es/guias/miniatura-youtube.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://poppix.app/de/ratgeber/youtube-thumbnail.html"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://poppix.app/pt/guias/thumbnail-youtube.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://poppix.app/guides/youtube-thumbnail.html"/>
+  </url>
+  <url><loc>https://poppix.app/pt/guias/assinatura-transparente.html</loc>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://poppix.app/pt/guias/assinatura-transparente.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://poppix.app/guides/transparent-signature.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://poppix.app/fr/guides/signature-transparente.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://poppix.app/es/guias/firma-fondo-transparente.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://poppix.app/de/ratgeber/unterschrift-transparent.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://poppix.app/guides/transparent-signature.html"/>
+  </url>
+  <url><loc>https://poppix.app/pt/guias/cabelo-e-bordas.html</loc>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://poppix.app/pt/guias/cabelo-e-bordas.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://poppix.app/guides/hair-and-edges.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://poppix.app/fr/guides/cheveux-et-bords.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://poppix.app/es/guias/cabello-y-bordes.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://poppix.app/de/ratgeber/haare-freistellen.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://poppix.app/guides/hair-and-edges.html"/>
+  </url>
+  <url><loc>https://poppix.app/pt/guias/desfocar-fundo.html</loc>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://poppix.app/pt/guias/desfocar-fundo.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://poppix.app/guides/blur-background.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://poppix.app/fr/guides/flouter-arriere-plan.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://poppix.app/es/guias/desenfocar-fondo.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://poppix.app/de/ratgeber/hintergrund-unscharf-machen.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://poppix.app/guides/blur-background.html"/>
+  </url>
+  <url><loc>https://poppix.app/pt/guias/foto-3x4-documento.html</loc>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://poppix.app/pt/guias/foto-3x4-documento.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://poppix.app/guides/id-photo.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://poppix.app/fr/guides/photo-identite.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://poppix.app/es/guias/foto-carnet-dni.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://poppix.app/de/ratgeber/passbild-hintergrund.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://poppix.app/guides/id-photo.html"/>
+  </url>
+  <url><loc>https://poppix.app/pt/guias/foto-de-perfil.html</loc>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://poppix.app/pt/guias/foto-de-perfil.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://poppix.app/guides/profile-picture.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://poppix.app/fr/guides/photo-de-profil.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://poppix.app/es/guias/foto-de-perfil.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://poppix.app/de/ratgeber/profilbild-bewerbungsfoto.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://poppix.app/guides/profile-picture.html"/>
+  </url>
+  <url><loc>https://poppix.app/pt/guias/fotos-para-vender.html</loc>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://poppix.app/pt/guias/fotos-para-vender.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://poppix.app/guides/selling-photos.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://poppix.app/fr/guides/photos-vente-en-ligne.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://poppix.app/es/guias/fotos-para-vender.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://poppix.app/de/ratgeber/fotos-fuer-kleinanzeigen.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://poppix.app/guides/selling-photos.html"/>
+  </url>
+  <url><loc>https://poppix.app/pt/guias/fundo-branco.html</loc>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://poppix.app/pt/guias/fundo-branco.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://poppix.app/guides/white-background.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://poppix.app/fr/guides/fond-blanc.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://poppix.app/es/guias/fondo-blanco.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://poppix.app/de/ratgeber/weisser-hintergrund.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://poppix.app/guides/white-background.html"/>
+  </url>
+  <url><loc>https://poppix.app/pt/guias/</loc>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://poppix.app/pt/guias/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://poppix.app/guides/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://poppix.app/fr/guides/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://poppix.app/es/guias/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://poppix.app/de/ratgeber/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://poppix.app/guides/"/>
+  </url>
+  <url><loc>https://poppix.app/pt/guias/logo-fundo-transparente.html</loc>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://poppix.app/pt/guias/logo-fundo-transparente.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://poppix.app/guides/transparent-logo.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://poppix.app/fr/guides/logo-transparent.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://poppix.app/es/guias/logo-fondo-transparente.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://poppix.app/de/ratgeber/logo-transparent.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://poppix.app/guides/transparent-logo.html"/>
+  </url>
+  <url><loc>https://poppix.app/pt/guias/mudar-cor-do-fundo.html</loc>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://poppix.app/pt/guias/mudar-cor-do-fundo.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://poppix.app/guides/change-background-color.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://poppix.app/fr/guides/changer-couleur-fond.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://poppix.app/es/guias/cambiar-color-fondo.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://poppix.app/de/ratgeber/hintergrundfarbe-aendern.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://poppix.app/guides/change-background-color.html"/>
+  </url>
+  <url><loc>https://poppix.app/pt/guias/png-transparente.html</loc>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://poppix.app/pt/guias/png-transparente.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://poppix.app/guides/transparent-png.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://poppix.app/fr/guides/png-transparent.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://poppix.app/es/guias/png-transparente.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://poppix.app/de/ratgeber/png-transparent.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://poppix.app/guides/transparent-png.html"/>
+  </url>
+  <url><loc>https://poppix.app/pt/guias/remover-fundo-foto-produto.html</loc>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://poppix.app/pt/guias/remover-fundo-foto-produto.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://poppix.app/guides/product-photos.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://poppix.app/fr/guides/photo-produit.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://poppix.app/es/guias/quitar-fondo-foto-producto.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://poppix.app/de/ratgeber/produktfoto-freistellen.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://poppix.app/guides/product-photos.html"/>
+  </url>
+  <url><loc>https://poppix.app/pt/guias/remover-fundo-no-celular.html</loc>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://poppix.app/pt/guias/remover-fundo-no-celular.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://poppix.app/guides/remove-background-on-phone.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://poppix.app/fr/guides/detourer-sur-telephone.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://poppix.app/es/guias/quitar-fondo-en-el-movil.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://poppix.app/de/ratgeber/freistellen-am-handy.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://poppix.app/guides/remove-background-on-phone.html"/>
+  </url>
+  <url><loc>https://poppix.app/pt/guias/remover-fundo-sem-enviar-foto.html</loc>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://poppix.app/pt/guias/remover-fundo-sem-enviar-foto.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://poppix.app/guides/private-background-removal.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://poppix.app/fr/guides/detourage-sans-envoi.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://poppix.app/es/guias/quitar-fondo-sin-subir-foto.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://poppix.app/de/ratgeber/freistellen-ohne-upload.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://poppix.app/guides/private-background-removal.html"/>
+  </url>
+  <url><loc>https://poppix.app/pt/guias/thumbnail-youtube.html</loc>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://poppix.app/pt/guias/thumbnail-youtube.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://poppix.app/guides/youtube-thumbnail.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://poppix.app/fr/guides/miniature-youtube.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://poppix.app/es/guias/miniatura-youtube.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://poppix.app/de/ratgeber/youtube-thumbnail.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://poppix.app/guides/youtube-thumbnail.html"/>
+  </url>
 </urlset>

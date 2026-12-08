@@ -27,7 +27,7 @@
       "Prüfe die Kanten auf dem Schachbrett: Radieren entfernt Reste, Wiederherstellen holt fehlende Teile zurück.",
       "Bei Haaren oder Fell sorgt etwas Kantenglättung für ein natürlicheres Ergebnis auf hellem und dunklem Grund."
     ],
-    "guide_t": "",
+    "guide_t": "Transparentes PNG: was es ist und wie man es erstellt",
     "faq": [
       ["Warum ist mein PNG beim Öffnen nicht transparent?", "Manche Bildbetrachter zeigen transparente Flächen weiß oder schwarz an. Öffne die Datei im Browser oder in einem Bildbearbeitungsprogramm, oder lege sie auf einen farbigen Hintergrund."],
       ["Kann ich ein JPG transparent machen?", "Ja: Lade dein JPG hoch, der Hintergrund wird entfernt, dann lädst du es als PNG oder WEBP herunter. Das JPG-Format selbst kann keine Transparenz speichern."],
@@ -62,7 +62,7 @@
       "Nutze „Auf Motiv zuschneiden“ und achte darauf, dass das Produkt den Großteil des Bildes füllt.",
       "Bearbeite die Farben nicht zu stark: Käufer erwarten, dass das Produkt wie in echt aussieht."
     ],
-    "guide_t": "",
+    "guide_t": "Produktfotos mit weißem Hintergrund",
     "faq": [
       ["Ist das Weiß wirklich reinweiß?", "Ja. Der Hintergrund wird mit #FFFFFF (RGB 255, 255, 255) gefüllt, nicht mit Hellgrau."],
       ["Kann ich eine andere Farbe nehmen?", "Ja. Im Tab Hintergrund kannst du jede Farbe, einen Verlauf, ein eigenes Bild oder eine weichgezeichnete Version des Originals wählen."],
@@ -97,7 +97,7 @@
       "Wirken die Kanten zu hart, erhöhe die Glättung im Tab Retusche ein wenig.",
       "Gleiche im Tab Verbessern Helligkeit und Wärme des Motivs an den neuen Hintergrund an."
     ],
-    "guide_t": "",
+    "guide_t": "Hintergrundfarbe eines Fotos ändern",
     "faq": [
       ["Kann ich ein eigenes Bild als Hintergrund nehmen?", "Ja. Wähle im Tab Hintergrund „Eigenes Bild“ und eine Datei von deinem Gerät. Sie wird so skaliert, dass sie den Rahmen füllt."],
       ["Welche Farben gibt es?", "Eine Palette gängiger Farben, eine Farbauswahl für jeden Farbton und mehrere fertige Verläufe."],
@@ -132,7 +132,7 @@
       "Lade einen unscharfen Hintergrund lieber als JPG oder WEBP herunter: Die Datei ist viel kleiner als ein PNG.",
       "Mehr Kontrast gewünscht? Kombiniere die Unschärfe mit etwas automatischer Verbesserung."
     ],
-    "guide_t": "",
+    "guide_t": "Hintergrund eines Fotos unscharf machen",
     "faq": [
       ["Wird die Unschärfe auf dieser Seite automatisch angewendet?", "Ja. Sobald das Motiv freigestellt ist, wird das weichgezeichnete Original als Hintergrund gesetzt. Im Tab Hintergrund kannst du jederzeit wechseln."],
       ["Kann ich Gesichter oder Gegenstände im Hintergrund unkenntlich machen?", "Der gesamte Hintergrund wird gleichmäßig weichgezeichnet, sodass Personen und Gegenstände hinter dem Motiv schwer erkennbar werden."],

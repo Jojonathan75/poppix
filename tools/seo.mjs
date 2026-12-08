@@ -8,12 +8,12 @@ import fs from 'node:fs';
 
 // kind 'bg' : éditeur de détourage (src/template.html) ; kind 'ci' : compresseur d'images (src/tools/compress-image.html)
 // preset : réglage appliqué automatiquement (bg : 'white' | 'blur' | '' ; ci : format de sortie)
-// guide : guide lié (anglais / français)
+// guide : guide lié, par langue (anglais, français, espagnol, allemand, portugais)
 export const LANDINGS = [
-  { slug: 'transparent-background', kind: 'bg', preset: '', guide: { en: 'guides/transparent-png.html', fr: 'fr/guides/png-transparent.html' } },
-  { slug: 'white-background', kind: 'bg', preset: 'white', guide: { en: 'guides/white-background.html', fr: 'fr/guides/fond-blanc.html' } },
-  { slug: 'change-background', kind: 'bg', preset: '', guide: { en: 'guides/change-background-color.html', fr: 'fr/guides/changer-couleur-fond.html' } },
-  { slug: 'blur-background', kind: 'bg', preset: 'blur', guide: { en: 'guides/blur-background.html', fr: 'fr/guides/flouter-arriere-plan.html' } },
+  { slug: 'transparent-background', kind: 'bg', preset: '', guide: { en: 'guides/transparent-png.html', fr: 'fr/guides/png-transparent.html', es: 'es/guias/png-transparente.html', de: 'de/ratgeber/png-transparent.html', pt: 'pt/guias/png-transparente.html' } },
+  { slug: 'white-background', kind: 'bg', preset: 'white', guide: { en: 'guides/white-background.html', fr: 'fr/guides/fond-blanc.html', es: 'es/guias/fondo-blanco.html', de: 'de/ratgeber/weisser-hintergrund.html', pt: 'pt/guias/fundo-branco.html' } },
+  { slug: 'change-background', kind: 'bg', preset: '', guide: { en: 'guides/change-background-color.html', fr: 'fr/guides/changer-couleur-fond.html', es: 'es/guias/cambiar-color-fondo.html', de: 'de/ratgeber/hintergrundfarbe-aendern.html', pt: 'pt/guias/mudar-cor-do-fundo.html' } },
+  { slug: 'blur-background', kind: 'bg', preset: 'blur', guide: { en: 'guides/blur-background.html', fr: 'fr/guides/flouter-arriere-plan.html', es: 'es/guias/desenfocar-fondo.html', de: 'de/ratgeber/hintergrund-unscharf-machen.html', pt: 'pt/guias/desfocar-fundo.html' } },
   { slug: 'compress-jpeg', kind: 'ci', preset: 'jpg' },
   { slug: 'compress-png', kind: 'ci', preset: 'png' },
   { slug: 'convert-to-webp', kind: 'ci', preset: 'webp' },

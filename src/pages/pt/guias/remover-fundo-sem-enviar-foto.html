@@ -1,0 +1,45 @@
+<!--{"title":"Remover o fundo de uma foto sem enviá-la para um servidor","lang":"pt","desc":"A maioria dos removedores de fundo online envia sua foto para os servidores deles. Entenda como funciona a IA no navegador, por que isso importa para a sua privacidade e como conferir você mesmo.","alt":{"en":"guides/private-background-removal.html","fr":"fr/guides/detourage-sans-envoi.html","es":"es/guias/quitar-fondo-sin-subir-foto.html","de":"de/ratgeber/freistellen-ohne-upload.html"}}-->
+<h1>Remover o fundo sem enviar sua foto</h1>
+<p class="lead">A maioria dos removedores de fundo gratuitos envia sua foto para um servidor, processa lá e devolve o resultado. Para uma foto de produto, isso raramente importa. Para uma foto dos seus filhos, um documento ou um protótipo confidencial, talvez você prefira que a imagem nunca saia do seu aparelho.</p>
+
+<h2>Duas formas de remover um fundo online</h2>
+
+{{fig privacy-diagram | Esquema que compara uma ferramenta online típica, que envia a foto a um servidor, com o Poppix, em que a IA roda no aparelho | Com o processamento no navegador, o modelo de IA vem até a sua foto, em vez de a sua foto ir até um servidor.}}
+
+<ul>
+<li><strong>Ferramentas no servidor</strong> enviam a imagem. A política de privacidade da empresa decide por quanto tempo ela fica guardada, se é registrada e se pode ser usada para melhorar os modelos dela.</li>
+<li><strong>Ferramentas no navegador</strong>, como o {{brand}}, baixam o modelo de IA para o seu navegador e o executam no seu próprio processador. A foto fica na memória do navegador.</li>
+</ul>
+
+<h2>O que acontece na primeira vez</h2>
+<p>Na primeira vez que você usa o {{brand}}, o navegador baixa o modelo de IA: cerca de 30 MB, ou cerca de 80 MB na versão de alta precisão. É o único download grande. Depois ele fica em cache, e os próximos recortes começam quase na hora.</p>
+
+{{fig privacy-first-run | A tela do Poppix mostrando o download único do modelo de IA | O download único é o modelo de IA chegando ao seu aparelho, não a sua foto indo para algum lugar.}}
+
+<h2>Como conferir você mesmo</h2>
+<p>Você não precisa acreditar só na nossa palavra:</p>
+<ol>
+<li>No computador, abra o {{brand}}, aperte F12 para abrir as ferramentas de desenvolvedor e vá até a aba <em>Rede</em> (<em>Network</em>).</li>
+<li>Remova o fundo de uma foto.</li>
+<li>Veja as requisições: aparecem os arquivos da página e as partes do modelo sendo baixados, mas nenhuma requisição enviando a sua imagem.</li>
+</ol>
+<p>Outro teste simples: quando o modelo já estiver em cache, desligue o Wi-Fi e processe outra foto. O recorte continua funcionando, porque não há nada para enviar.</p>
+<p>Como a maioria dos sites gratuitos, o {{brand}} mostra anúncios e usa cookies, como explica a nossa <a href="{{base}}privacy.html">política de privacidade</a>. Isso não muda o funcionamento do recorte: a imagem nunca é enviada em nenhuma requisição, e é exatamente isso que o teste da aba Rede permite conferir.</p>
+
+<h2>Prós e contras</h2>
+<ul>
+<li><strong>A velocidade depende do seu aparelho.</strong> Um computador recente processa uma foto em poucos segundos; um celular antigo pode demorar mais.</li>
+<li><strong>O modelo é menor</strong> que os modelos enormes que alguns serviços pagos rodam em servidores potentes. Em fotos muito difíceis, os resultados podem variar.</li>
+<li><strong>Rodar não custa nada:</strong> como quem trabalha é o seu aparelho, não há custo de servidor por imagem, e é por isso que a ferramenta pode continuar grátis e sem limites.</li>
+</ul>
+
+<h2>Bons hábitos com fotos sensíveis</h2>
+<ul>
+<li>Apague os resultados baixados de que não precisa mais, principalmente em computadores compartilhados.</li>
+<li>Remova os dados de localização das fotos antes de compartilhá-las nas redes sociais.</li>
+<li>Para documentos oficiais, confira antes se uma foto editada é aceita (veja <a href="foto-3x4-documento.html">foto 3x4 e de documento</a>).</li>
+</ul>
+
+<p class="landing-guide"><a href="{{base}}pt/">Remova um fundo com privacidade →</a></p>
+<p class="related">Guias relacionados: <a href="remover-fundo-no-celular.html">Remover o fundo no celular</a> · <a href="assinatura-transparente.html">Criar uma assinatura com fundo transparente</a></p>
+<p class="credits">Capturas de tela feitas com o {{brand}}.</p>

@@ -1,0 +1,45 @@
+<!--{"title":"Quitar el fondo de una foto sin subirla a un servidor","lang":"es","desc":"La mayoría de los quitafondos online suben tu foto a sus servidores. Descubre cómo funciona la IA en el navegador, por qué importa para tu privacidad y cómo comprobarlo tú mismo.","alt":{"en":"guides/private-background-removal.html","fr":"fr/guides/detourage-sans-envoi.html","de":"de/ratgeber/freistellen-ohne-upload.html","pt":"pt/guias/remover-fundo-sem-enviar-foto.html"}}-->
+<h1>Quitar el fondo sin subir tu foto</h1>
+<p class="lead">La mayoría de los quitafondos gratuitos envían tu foto a un servidor, la procesan allí y te devuelven el resultado. Para la foto de un producto, da igual. Para una foto de tus hijos, un documento de identidad o un prototipo confidencial, quizá prefieras que la imagen no salga nunca de tu dispositivo.</p>
+
+<h2>Dos formas de quitar un fondo online</h2>
+
+{{fig privacy-diagram | Esquema que compara una herramienta online típica, que sube la foto a un servidor, con Poppix, donde la IA funciona en el dispositivo | Con el procesamiento en el navegador, el modelo de IA viene a tu foto en lugar de que tu foto vaya a un servidor.}}
+
+<ul>
+<li><strong>Las herramientas en servidor</strong> suben la imagen. Su política de privacidad decide cuánto tiempo se guarda, si se registra y si puede usarse para mejorar sus modelos.</li>
+<li><strong>Las herramientas en el navegador</strong>, como {{brand}}, descargan el modelo de IA en tu navegador y lo ejecutan con tu propio procesador. La foto se queda en la memoria del navegador.</li>
+</ul>
+
+<h2>Qué pasa la primera vez</h2>
+<p>La primera vez que usas {{brand}}, el navegador descarga el modelo de IA: unos 30 MB, o unos 80 MB para la versión de alta precisión. Es la única descarga grande. Después queda en caché y los siguientes recortes empiezan casi al instante.</p>
+
+{{fig privacy-first-run | La pantalla de Poppix mostrando la descarga única del modelo de IA | La descarga única es el modelo de IA llegando a tu dispositivo, no tu foto saliendo hacia ninguna parte.}}
+
+<h2>Cómo comprobarlo tú mismo</h2>
+<p>No tienes por qué creernos sin más:</p>
+<ol>
+<li>En un ordenador, abre {{brand}}, pulsa F12 para abrir las herramientas para desarrolladores y ve a la pestaña <em>Red</em> (<em>Network</em>).</li>
+<li>Quita el fondo de una foto.</li>
+<li>Mira las peticiones: verás la descarga de los archivos de la página y de las partes del modelo, pero ninguna petición que envíe tu imagen.</li>
+</ol>
+<p>Otra prueba sencilla: cuando el modelo ya esté en caché, desactiva el wifi y procesa otra foto. El recorte sigue funcionando, porque no hay nada que enviar.</p>
+<p>Como la mayoría de las webs gratuitas, {{brand}} muestra anuncios y usa cookies, tal como explica nuestra <a href="{{base}}privacy.html">política de privacidad</a>. Eso no cambia cómo funciona el recorte: la imagen nunca se envía en ninguna petición, y es precisamente lo que te permite comprobar la prueba de la pestaña Red.</p>
+
+<h2>Ventajas e inconvenientes</h2>
+<ul>
+<li><strong>La velocidad depende de tu dispositivo.</strong> Un ordenador reciente procesa una foto en unos segundos; un móvil antiguo puede tardar más.</li>
+<li><strong>El modelo es más pequeño</strong> que los enormes modelos que algunos servicios de pago ejecutan en servidores potentes. Con fotos muy difíciles, los resultados pueden variar.</li>
+<li><strong>Su funcionamiento es gratuito:</strong> como el trabajo lo hace tu dispositivo, no hay coste de servidor por imagen, y por eso la herramienta puede seguir siendo gratis y sin límites.</li>
+</ul>
+
+<h2>Buenos hábitos con fotos sensibles</h2>
+<ul>
+<li>Borra los resultados descargados que ya no necesites, sobre todo en ordenadores compartidos.</li>
+<li>Elimina los datos de ubicación de las fotos antes de compartirlas en redes sociales.</li>
+<li>Para documentos oficiales, comprueba primero si se admite una foto editada (consulta <a href="foto-carnet-dni.html">fotos de carnet, DNI y pasaporte</a>).</li>
+</ul>
+
+<p class="landing-guide"><a href="{{base}}es/">Quita un fondo con total privacidad →</a></p>
+<p class="related">Guías relacionadas: <a href="quitar-fondo-en-el-movil.html">Quitar el fondo en el móvil</a> · <a href="firma-fondo-transparente.html">Crear una firma con fondo transparente</a></p>
+<p class="credits">Capturas hechas con {{brand}}.</p>

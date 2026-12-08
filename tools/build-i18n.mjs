@@ -13,6 +13,8 @@ const SOURCE_URL = 'https://github.com/Jojonathan75/poppix';                    
 const ORDER = ['en', 'es', 'fr', 'de', 'pt', 'it', 'nl', 'ar', 'hi', 'zh', 'ja', 'ko', 'ru', 'tr', 'id'];
 const RTL = new Set(['ar', 'he', 'fa', 'ur']);
 const HREFLANG = { zh: 'zh-Hans' };
+// Dossier des guides par langue (les autres langues renvoient aux guides anglais)
+const GUIDES_DIR = { en: 'guides/', fr: 'fr/guides/', es: 'es/guias/', de: 'de/ratgeber/', pt: 'pt/guias/' };
 // ========================
 
 const tpl = fs.readFileSync('src/template.html', 'utf8');
@@ -65,7 +67,7 @@ function renderMain(code, { slug = '', L = null, preset = '', langs = ORDER, gui
   else ld.push({ '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [{ '@type': 'ListItem', position: 1, name: BRAND, item: urlFor(code) }, { '@type': 'ListItem', position: 2, name: L.name, item: url(code) }] });
   const guideHref = guide && (guide[code] ? base + guide[code] : null);
   const vars = {
-    lang: code, dir: RTL.has(code) ? 'rtl' : 'ltr', brand: esc(BRAND), base, home, site_url: SITE_URL, guides: base + (code === 'fr' ? 'fr/guides/' : 'guides/'),
+    lang: code, dir: RTL.has(code) ? 'rtl' : 'ltr', brand: esc(BRAND), base, home, site_url: SITE_URL, guides: base + (GUIDES_DIR[code] || GUIDES_DIR.en),
     canonical: url(code), alternates: altLinks(langs, url), jsonld: ldScript(ld), preset,
     redirect: code === 'en' ? redirectTo(langs, slug ? `'../'+s+'/${slug}/'` : `s+'/'`) : '', langselect,
     landing: L ? landingSection(L, ui, guideHref) : '',
@@ -111,13 +113,19 @@ fs.writeFileSync('site/robots.txt', `User-agent: *\nAllow: /\nSitemap: ${SITE_UR
 
 // ======= Pages annexes (src/pages/**.html) =======
 // Chaque fichier commence par un commentaire JSON :
-//   <!--{"title":"…","lang":"en","desc":"…","noindex":false,"alt":{"fr":"fr/guides/x.html"}}-->
+//   <!--{"title":"…","lang":"en","desc":"…","noindex":false,"alt":{"fr":"fr/guides/x.html","es":"es/guias/x.html"}}-->
+// « alt » liste les autres versions linguistiques : balises hreflang (+ x-default vers l'anglais) et plan du site.
 // Le reste du fichier est le contenu de la page (sans <html>, <head>, en-tête ni pied de page).
 const FOOT = {
   en: [['about.html', 'About'], ['guides/', 'Guides'], ['contact.html', 'Contact'], ['terms.html', 'Terms of use'], ['privacy.html', 'Privacy'], ['cookies.html', 'Cookies'], ['legal.html', 'Legal notice'], ['licenses.html', 'Licenses']],
   fr: [['about.html', 'À propos'], ['fr/guides/', 'Guides'], ['contact.html', 'Contact'], ['terms.html', 'CGU'], ['privacy.html', 'Confidentialité'], ['cookies.html', 'Cookies'], ['legal.html', 'Mentions légales'], ['licenses.html', 'Licences']],
 };
-const CTA = { en: 'Remove a background', fr: 'Détourer une image' };
+// Pour les autres langues de guides, le pied de page reprend les libellés de src/i18n/<code>.json
+for (const code of ['es', 'de', 'pt']) {
+  const d = dicts[code];
+  FOOT[code] = [['about.html', d.foot_about], [GUIDES_DIR[code], d.foot_guides], ['contact.html', d.foot_contact], ['terms.html', d.foot_terms], ['privacy.html', d.foot_privacy], ['cookies.html', d.foot_cookies], ['legal.html', d.foot_legal], ['licenses.html', d.foot_licenses]];
+}
+const CTA = { en: 'Remove a background', fr: 'Détourer une image', es: 'Quitar el fondo', de: 'Hintergrund entfernen', pt: 'Remover o fundo' };
 // Illustrations des guides : {{fig nom | texte alternatif | légende}} → <figure> avec l'image site/assets/guides/nom.webp
 // (largeur et hauteur lues dans le fichier WebP, pour éviter les décalages de mise en page)
 function webpSize(file) {
@@ -145,9 +153,11 @@ for (const src of walk('src/pages').filter(f => f.endsWith('.html'))) {
   const lang = meta.lang || 'en';
   const base = '../'.repeat(rel.split('/').length - 1);
   const urlOf = (r) => `${SITE_URL}/${r.replace(/index\.html$/, '')}`;
-  const alts = meta.alt ? Object.entries({ [lang]: rel, ...meta.alt }).map(([l, r]) => `<link rel="alternate" hreflang="${l}" href="${urlOf(r)}">`).join('') : '';
+  const altMap = meta.alt ? { [lang]: rel, ...meta.alt } : null;
+  const alts = altMap ? Object.entries(altMap).map(([l, r]) => `<link rel="alternate" hreflang="${l}" href="${urlOf(r)}">`).join('')
+    + (altMap.en ? `<link rel="alternate" hreflang="x-default" href="${urlOf(altMap.en)}">` : '') : '';
   const foot = (FOOT[lang] || FOOT.en).map(([h, t]) => `<a href="${base}${h}">${esc(t)}</a>`).join('');
-  const home = lang === 'fr' ? `${base}fr/` : `${base}`;
+  const home = lang === 'en' ? `${base}` : `${base}${lang}/`;
   const html = `<!doctype html>
 <html lang="${lang}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>${esc(meta.title)} · ${esc(BRAND)}</title>${meta.desc ? `<meta name="description" content="${esc(meta.desc)}">` : ''}${meta.noindex ? '<meta name="robots" content="noindex">' : ''}
@@ -163,11 +173,11 @@ ${body.replace(/\{\{fig ([^|}]+)\|([^|}]+)(?:\|([^}]*))?\}\}/g, figure(base)).re
 `;
   fs.mkdirSync(path.dirname(`site/${rel}`), { recursive: true });
   fs.writeFileSync(`site/${rel}`, html);
-  if (!meta.noindex) pages.push(urlOf(rel));
+  if (!meta.noindex) pages.push({ loc: urlOf(rel), alts: altMap ? Object.entries(altMap).map(([l, r]) => [l, urlOf(r)]) : [] });
 }
 // Ajoute les pages indexables au plan du site
 if (pages.length) {
-  const sm = fs.readFileSync('site/sitemap.xml', 'utf8').replace('</urlset>', pages.map(u => `  <url><loc>${u}</loc></url>`).join('\n') + '\n</urlset>');
+  const sm = fs.readFileSync('site/sitemap.xml', 'utf8').replace('</urlset>', pages.map(({ loc, alts }) => `  <url><loc>${loc}</loc>${alts.map(([l, u]) => `\n    <xhtml:link rel="alternate" hreflang="${l}" href="${u}"/>`).join('')}${alts.some(([l]) => l === 'en') ? `\n    <xhtml:link rel="alternate" hreflang="x-default" href="${alts.find(([l]) => l === 'en')[1]}"/>\n  ` : (alts.length ? '\n  ' : '')}</url>`).join('\n') + '\n</urlset>');
   fs.writeFileSync('site/sitemap.xml', sm);
 }
 

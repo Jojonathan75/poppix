@@ -27,7 +27,7 @@
       "Confira as bordas sobre o quadriculado: Apagar remove sobras e Restaurar traz de volta partes que faltam.",
       "Em cabelo ou pelo, um pouco de suavização das bordas deixa o resultado mais natural em fundos claros e escuros."
     ],
-    "guide_t": "",
+    "guide_t": "PNG transparente: o que é e como fazer",
     "faq": [
       ["Por que meu PNG não aparece transparente?", "Alguns visualizadores mostram as áreas transparentes em branco ou preto. Abra o arquivo no navegador ou em um editor, ou coloque-o sobre um fundo colorido para ver a transparência."],
       ["Dá para deixar um JPG transparente?", "Sim: envie seu JPG, o fundo é removido e você baixa em PNG ou WEBP. O formato JPG em si não guarda transparência."],
@@ -62,7 +62,7 @@
       "Use “Recortar no objeto” e confira se o produto ocupa a maior parte da imagem.",
       "Não exagere na edição das cores: o comprador espera receber o produto como ele é."
     ],
-    "guide_t": "",
+    "guide_t": "Fotos com fundo branco para marketplaces",
     "faq": [
       ["O branco é mesmo puro?", "Sim. O fundo é preenchido com #FFFFFF (RGB 255, 255, 255), não com cinza claro."],
       ["Posso usar outra cor?", "Sim. Na aba Fundo você pode escolher qualquer cor, um degradê, sua própria imagem ou um desfoque do original."],
@@ -97,7 +97,7 @@
       "Se as bordas estiverem duras demais, aumente um pouco a suavização na aba Retocar.",
       "Use a aba Melhorar para ajustar o brilho e o calor do objeto ao novo fundo."
     ],
-    "guide_t": "",
+    "guide_t": "Como mudar a cor do fundo de uma foto",
     "faq": [
       ["Posso usar minha própria imagem como fundo?", "Sim. Na aba Fundo, escolha “Minha própria imagem” e selecione um arquivo do seu dispositivo. Ela é ajustada para preencher o quadro."],
       ["Quais cores estão disponíveis?", "Uma paleta de cores comuns, um seletor para qualquer tom e vários degradês prontos."],
@@ -132,7 +132,7 @@
       "Prefira JPG ou WEBP para baixar um fundo desfocado: o arquivo fica bem mais leve que em PNG.",
       "Quer mais contraste? Combine o desfoque com um pouco de melhoria automática."
     ],
-    "guide_t": "",
+    "guide_t": "Como desfocar o fundo de uma foto",
     "faq": [
       ["O desfoque é aplicado automaticamente nesta página?", "Sim. Depois que o objeto é recortado, o original desfocado vira o fundo. Você pode trocar para qualquer outro fundo na aba Fundo."],
       ["Dá para desfocar rostos ou objetos no fundo?", "Todo o fundo é desfocado por igual, então pessoas e objetos atrás do objeto principal ficam difíceis de reconhecer."],

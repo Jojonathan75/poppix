@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="pt"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Remover o fundo de uma foto sem enviá-la para um servidor · Poppix</title><meta name="description" content="A maioria dos removedores de fundo online envia sua foto para os servidores deles. Entenda como funciona a IA no navegador, por que isso importa para a sua privacidade e como conferir você mesmo.">
+<link rel="canonical" href="https://poppix.app/pt/guias/remover-fundo-sem-enviar-foto.html"><link rel="alternate" hreflang="pt" href="https://poppix.app/pt/guias/remover-fundo-sem-enviar-foto.html"><link rel="alternate" hreflang="en" href="https://poppix.app/guides/private-background-removal.html"><link rel="alternate" hreflang="fr" href="https://poppix.app/fr/guides/detourage-sans-envoi.html"><link rel="alternate" hreflang="es" href="https://poppix.app/es/guias/quitar-fondo-sin-subir-foto.html"><link rel="alternate" hreflang="de" href="https://poppix.app/de/ratgeber/freistellen-ohne-upload.html"><link rel="alternate" hreflang="x-default" href="https://poppix.app/guides/private-background-removal.html">
+<link rel="icon" href="../../favicon.ico" sizes="any"><link rel="icon" href="../../assets/favicon-32.png" type="image/png" sizes="32x32"><link rel="apple-touch-icon" href="../../assets/apple-touch-icon.png">
+<link rel="stylesheet" href="../../assets/styles.css"><meta name="google-adsense-account" content="ca-pub-8431223760130789">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8431223760130789" crossorigin="anonymous"></script>
+</head>
+<body><header class="site-header"><a class="brand" href="../../pt/"><img class="brand-logo" src="../../assets/logo-40.png" srcset="../../assets/logo-80.png 2x" width="43" height="40" alt=""><span class="brand-name">Poppix</span></a><a class="btn btn-primary btn-sm page-cta" href="../../pt/">Remover o fundo</a></header>
+<main class="legal">
+<h1>Remover o fundo sem enviar sua foto</h1>
+<p class="lead">A maioria dos removedores de fundo gratuitos envia sua foto para um servidor, processa lá e devolve o resultado. Para uma foto de produto, isso raramente importa. Para uma foto dos seus filhos, um documento ou um protótipo confidencial, talvez você prefira que a imagem nunca saia do seu aparelho.</p>
+
+<h2>Duas formas de remover um fundo online</h2>
+
+<figure><img src="../../assets/guides/privacy-diagram.webp" width="960" height="420" alt="Esquema que compara uma ferramenta online típica, que envia a foto a um servidor, com o Poppix, em que a IA roda no aparelho" loading="lazy" decoding="async"><figcaption>Com o processamento no navegador, o modelo de IA vem até a sua foto, em vez de a sua foto ir até um servidor.</figcaption></figure>
+
+<ul>
+<li><strong>Ferramentas no servidor</strong> enviam a imagem. A política de privacidade da empresa decide por quanto tempo ela fica guardada, se é registrada e se pode ser usada para melhorar os modelos dela.</li>
+<li><strong>Ferramentas no navegador</strong>, como o Poppix, baixam o modelo de IA para o seu navegador e o executam no seu próprio processador. A foto fica na memória do navegador.</li>
+</ul>
+
+<h2>O que acontece na primeira vez</h2>
+<p>Na primeira vez que você usa o Poppix, o navegador baixa o modelo de IA: cerca de 30 MB, ou cerca de 80 MB na versão de alta precisão. É o único download grande. Depois ele fica em cache, e os próximos recortes começam quase na hora.</p>
+
+<figure><img src="../../assets/guides/privacy-first-run.webp" width="960" height="600" alt="A tela do Poppix mostrando o download único do modelo de IA" loading="lazy" decoding="async"><figcaption>O download único é o modelo de IA chegando ao seu aparelho, não a sua foto indo para algum lugar.</figcaption></figure>
+
+<h2>Como conferir você mesmo</h2>
+<p>Você não precisa acreditar só na nossa palavra:</p>
+<ol>
+<li>No computador, abra o Poppix, aperte F12 para abrir as ferramentas de desenvolvedor e vá até a aba <em>Rede</em> (<em>Network</em>).</li>
+<li>Remova o fundo de uma foto.</li>
+<li>Veja as requisições: aparecem os arquivos da página e as partes do modelo sendo baixados, mas nenhuma requisição enviando a sua imagem.</li>
+</ol>
+<p>Outro teste simples: quando o modelo já estiver em cache, desligue o Wi-Fi e processe outra foto. O recorte continua funcionando, porque não há nada para enviar.</p>
+<p>Como a maioria dos sites gratuitos, o Poppix mostra anúncios e usa cookies, como explica a nossa <a href="../../privacy.html">política de privacidade</a>. Isso não muda o funcionamento do recorte: a imagem nunca é enviada em nenhuma requisição, e é exatamente isso que o teste da aba Rede permite conferir.</p>
+
+<h2>Prós e contras</h2>
+<ul>
+<li><strong>A velocidade depende do seu aparelho.</strong> Um computador recente processa uma foto em poucos segundos; um celular antigo pode demorar mais.</li>
+<li><strong>O modelo é menor</strong> que os modelos enormes que alguns serviços pagos rodam em servidores potentes. Em fotos muito difíceis, os resultados podem variar.</li>
+<li><strong>Rodar não custa nada:</strong> como quem trabalha é o seu aparelho, não há custo de servidor por imagem, e é por isso que a ferramenta pode continuar grátis e sem limites.</li>
+</ul>
+
+<h2>Bons hábitos com fotos sensíveis</h2>
+<ul>
+<li>Apague os resultados baixados de que não precisa mais, principalmente em computadores compartilhados.</li>
+<li>Remova os dados de localização das fotos antes de compartilhá-las nas redes sociais.</li>
+<li>Para documentos oficiais, confira antes se uma foto editada é aceita (veja <a href="foto-3x4-documento.html">foto 3x4 e de documento</a>).</li>
+</ul>
+
+<p class="landing-guide"><a href="../../pt/">Remova um fundo com privacidade →</a></p>
+<p class="related">Guias relacionados: <a href="remover-fundo-no-celular.html">Remover o fundo no celular</a> · <a href="assinatura-transparente.html">Criar uma assinatura com fundo transparente</a></p>
+<p class="credits">Capturas de tela feitas com o Poppix.</p>
+
+</main>
+<footer class="site-footer"><p>© 2026 Poppix</p><nav><a href="../../about.html">Sobre</a><a href="../../pt/guias/">Guias</a><a href="../../contact.html">Contato</a><a href="../../terms.html">Termos de uso</a><a href="../../privacy.html">Privacidade</a><a href="../../cookies.html">Cookies</a><a href="../../legal.html">Aviso legal</a><a href="../../licenses.html">Licenças e código-fonte</a></nav><a class="alt-badge" href="https://alternativeto.net/software/poppix/about/?utm_source=badge&amp;utm_medium=referral" target="_blank" rel="noopener"><img src="https://alternativeto.net/static/badges/badge-compact-color.svg" alt="Poppix | AlternativeTo" width="124" height="40" loading="lazy"></a></footer>
+</body></html>

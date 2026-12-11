@@ -1,0 +1,12 @@
+{
+  "guides_h": "Ratgeber mit echten Beispielen",
+  "guides_lead": "Jeder Ratgeber wurde mit echten Fotos in Poppix getestet, auch mit den Fällen, in denen die automatische Freistellung scheitert, und wie man sie korrigiert.",
+  "guides_all": "Alle 14 Ratgeber ansehen",
+  "notes_h": "Gut zu wissen, bevor Sie loslegen",
+  "notes": [
+    ["Wohin Ihr Foto geht", "Nirgendwohin. Das KI-Modell wird einmalig in Ihren Browser geladen (etwa 30 MB, oder 80 MB für das hochpräzise Modell) und läuft auf Ihrem eigenen Gerät. Sie können es selbst prüfen: Sobald das Modell im Cache ist, schalten Sie das WLAN aus, und die Freistellung funktioniert weiterhin."],
+    ["Was am besten funktioniert", "Ein klares Motiv, das sich vom Hintergrund abhebt: eine Person, ein Haustier, ein Produkt auf einem Tisch. Gutes Licht und ein scharfes Foto sind wichtiger als die Kamera."],
+    ["Was noch schwierig ist", "Feine Schrift in Logos, Glas und durchsichtige Gegenstände sowie Motive in derselben Farbe wie der Hintergrund. Rechnen Sie dann mit Nacharbeit mit dem Wiederherstellen-Pinsel oder dem Radierer, und prüfen Sie das Ergebnis immer auf einem dunklen Hintergrund."],
+    ["Warum es kostenlos ist", "Ihr Gerät erledigt die Arbeit, deshalb kostet uns jedes Bild nichts. Die Seite finanziert sich über Werbung, ohne Konto, ohne Wasserzeichen und ohne Download-Limit."]
+  ]
+}

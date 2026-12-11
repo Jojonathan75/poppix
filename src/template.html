@@ -1,7 +1,7 @@
 <!doctype html>
 <html lang="{{lang}}" dir="{{dir}}" data-brand="{{brand}}">
 <head>
-  <meta charset="utf-8">
+  <meta charset="utf-8">{{robots}}
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <title>{{meta_title}} · {{brand}}</title>
   <meta name="description" content="{{meta_desc}}">
@@ -32,6 +32,7 @@
     <nav class="site-nav" aria-label="{{brand}}">
       <a href="{{home}}compress-image/">{{nav_compress_img}}</a>
       <a href="{{home}}compress-pdf/">{{nav_compress_pdf}}</a>
+      <a href="{{guides}}">{{foot_guides}}</a>
       <a href="#how">{{nav_how}}</a>
       <a href="#faq">{{nav_faq}}</a>
     </nav>
@@ -99,6 +100,7 @@
     </section>
 
 {{landing}}
+{{homeguides}}
 {{faq}}
 {{moretools}}
   </main>

@@ -15,6 +15,9 @@ const RTL = new Set(['ar', 'he', 'fa', 'ur']);
 const HREFLANG = { zh: 'zh-Hans' };
 // Dossier des guides par langue (les autres langues renvoient aux guides anglais)
 const GUIDES_DIR = { en: 'guides/', fr: 'fr/guides/', es: 'es/guias/', de: 'de/ratgeber/', pt: 'pt/guias/' };
+// Langues indexées par Google (contenu complet + guides). Les autres langues restent accessibles depuis le menu,
+// mais en noindex, hors plan du site et hors hreflang, tant que leurs traductions n'ont pas été relues par des natifs.
+const INDEXED = new Set(['en', 'es', 'fr', 'de', 'pt']);
 // ========================
 
 const tpl = fs.readFileSync('src/template.html', 'utf8');
@@ -44,6 +47,37 @@ const altLinks = (langs, url) => langs.map(c => `  <link rel="alternate" hreflan
 
 const LTEXTS = loadLandingTexts(ORDER);
 
+// ======= Accueil : guides à la une + « bon à savoir » (contenu éditorial sous l'outil) =======
+// Les guides sont lus dans l'index des guides de la langue (src/pages/<GUIDES_DIR>/index.html), la vignette est
+// la première illustration {{fig …}} du guide. Textes de la section : src/i18n/home/<code>.json.
+const FEATURED = [0, 2, 4, 7, 8, 13]; // positions dans l'index (profil, flou, vente, YouTube, logo, sans envoi)
+function homeGuides(code, base) {
+  const dir = GUIDES_DIR[code];
+  const tf = `src/i18n/home/${code}.json`;
+  if (!dir || !fs.existsSync(tf)) return '';
+  const T = JSON.parse(fs.readFileSync(tf, 'utf8'));
+  const idx = fs.readFileSync(`src/pages/${dir}index.html`, 'utf8');
+  const items = [...idx.matchAll(/<li><a href="([^"]+)">([^<]+)<\/a><p>([^<]+)<\/p><\/li>/g)].map(m => ({ href: m[1], title: m[2], desc: m[3] }));
+  const cards = FEATURED.map(i => items[i]).filter(Boolean).map(g => {
+    const src = fs.readFileSync(`src/pages/${dir}${g.href}`, 'utf8');
+    const fig = src.match(/\{\{fig ([^|}]+)\|([^|}]+)/);
+    const img = fig ? `<img src="${base}assets/guides/${fig[1].trim()}.webp" alt="" width="320" height="200" loading="lazy" decoding="async">` : '';
+    return `        <a class="guide-card" href="${base}${dir}${g.href}">${img}<strong>${esc(g.title)}</strong><span>${esc(g.desc)}</span></a>`;
+  }).join('\n');
+  return `    <section class="home-guides" id="guides">
+      <h2 class="section-title">${esc(T.guides_h)}</h2>
+      <p class="home-lead">${esc(T.guides_lead)}</p>
+      <div class="guide-cards">
+${cards}
+      </div>
+      <p class="landing-guide"><a href="${base}${dir}">${esc(T.guides_all)} →</a></p>
+    </section>
+    <section class="home-notes">
+      <h2 class="section-title">${esc(T.notes_h)}</h2>
+${T.notes.map(([h, p]) => `      <h3>${esc(h)}</h3>\n      <p>${esc(p)}</p>`).join('\n')}
+    </section>`;
+}
+
 // Page de l'éditeur de détourage : accueil (slug vide) ou page d'atterrissage (slug = nom du dossier)
 function renderMain(code, { slug = '', L = null, preset = '', langs = ORDER, guide = null } = {}) {
   const d = { ...en, ...dicts[code] };
@@ -68,8 +102,10 @@ function renderMain(code, { slug = '', L = null, preset = '', langs = ORDER, gui
   const guideHref = guide && (guide[code] ? base + guide[code] : null);
   const vars = {
     lang: code, dir: RTL.has(code) ? 'rtl' : 'ltr', brand: esc(BRAND), base, home, site_url: SITE_URL, guides: base + (GUIDES_DIR[code] || GUIDES_DIR.en),
-    canonical: url(code), alternates: altLinks(langs, url), jsonld: ldScript(ld), preset,
-    redirect: code === 'en' ? redirectTo(langs, slug ? `'../'+s+'/${slug}/'` : `s+'/'`) : '', langselect,
+    canonical: url(code), alternates: INDEXED.has(code) ? altLinks(langs.filter(c => INDEXED.has(c)), url) : '', jsonld: ldScript(ld), preset,
+    redirect: code === 'en' ? redirectTo(langs.filter(c => INDEXED.has(c)), slug ? `'../'+s+'/${slug}/'` : `s+'/'`) : '', langselect,
+    robots: INDEXED.has(code) ? '' : '\n  <meta name="robots" content="noindex, follow">',
+    homeguides: slug ? '' : homeGuides(code, base),
     landing: L ? landingSection(L, ui, guideHref) : '',
     faq: faqSection(d.faq_title, faqItems),
     moretools: moreToolsSection({ code, d, texts: LTEXTS, current: slug, rootRel: home, ORDER }),
@@ -88,18 +124,18 @@ function renderMain(code, { slug = '', L = null, preset = '', langs = ORDER, gui
 
 // Accueil dans chaque langue
 for (const code of ORDER) renderMain(code);
-const SITEMAP = [{ url: urlFor, langs: ORDER }];
+const SITEMAP = [{ url: urlFor, langs: ORDER.filter(c => INDEXED.has(c)) }];
 
 // Pages d'atterrissage « détourage » (fond transparent, fond blanc…)
 for (const Ld of LANDINGS.filter(l => l.kind === 'bg')) {
   const langs = landingLangs(LTEXTS, ORDER, Ld.slug);
   for (const code of langs) renderMain(code, { slug: Ld.slug, L: LTEXTS[code][Ld.slug], preset: Ld.preset, langs, guide: Ld.guide });
-  SITEMAP.push({ url: (c) => `${SITE_URL}/${c === 'en' ? '' : c + '/'}${Ld.slug}/`, langs });
+  SITEMAP.push({ url: (c) => `${SITE_URL}/${c === 'en' ? '' : c + '/'}${Ld.slug}/`, langs: langs.filter(c => INDEXED.has(c)) });
 }
 console.log(`OK : ${LANDINGS.filter(l => l.kind === 'bg').length} pages d'atterrissage « détourage »`);
 
 // Pages des outils (compression d'images, de PDF) : une page par outil et par langue
-SITEMAP.push(...await import('./build-tools.mjs').then(m => m.buildTools({ ORDER, RTL, HREFLANG, dicts, BRAND, SITE_URL, esc, LTEXTS })));
+SITEMAP.push(...await import('./build-tools.mjs').then(m => m.buildTools({ ORDER, RTL, HREFLANG, dicts, BRAND, SITE_URL, esc, LTEXTS, INDEXED, GUIDES_DIR })));
 
 // Plan du site pour Google
 const sitemapGroup = ({ url, langs }) => langs.map(c => `  <url><loc>${url(c)}</loc>\n${langs.map(a => `    <xhtml:link rel="alternate" hreflang="${HREFLANG[a] || a}" href="${url(a)}"/>`).join('\n')}${langs.includes('en') ? `\n    <xhtml:link rel="alternate" hreflang="x-default" href="${url('en')}"/>` : ''}\n  </url>`).join('\n');

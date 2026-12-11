@@ -1,0 +1,12 @@
+{
+  "guides_h": "Des guides avec de vrais exemples",
+  "guides_lead": "Chaque guide est testé sur de vraies photos avec Poppix, y compris les cas où le détourage automatique échoue, et la façon de les corriger.",
+  "guides_all": "Voir les 14 guides",
+  "notes_h": "Bon à savoir avant de commencer",
+  "notes": [
+    ["Où va votre photo", "Nulle part. Le modèle d'IA est téléchargé une seule fois dans votre navigateur (environ 30 Mo, ou 80 Mo pour le modèle haute précision) et tourne sur votre appareil. Vous pouvez le vérifier : une fois le modèle en cache, coupez le Wi-Fi, le détourage fonctionne toujours."],
+    ["Ce qui marche le mieux", "Un sujet net qui se détache du fond : une personne, un animal, un produit posé sur une table. Une bonne lumière et une photo nette comptent plus que l'appareil."],
+    ["Ce qui reste difficile", "Le texte fin des logos, le verre et les objets transparents, et les sujets de la même couleur que le fond. Dans ces cas, prévoyez une retouche au pinceau Restaurer ou à la gomme, et vérifiez toujours le résultat sur un fond sombre."],
+    ["Pourquoi c'est gratuit", "C'est votre appareil qui fait le calcul : chaque image ne nous coûte rien. Le site est financé par la publicité, sans compte, sans filigrane et sans limite de téléchargement."]
+  ]
+}

@@ -264,3 +264,29 @@ if (ADSENSE_PUB) {
   }
   console.log(`AdSense ajouté à ${n} pages`);
 }
+
+// ======= Adresses propres (sans « .html ») =======
+// Cloudflare Pages redirige /page.html vers /page (redirection 308) et /dossier/index.html vers /dossier/.
+// Si le plan du site, les balises canonical/hreflang ou les liens internes pointent vers la version en .html,
+// Google tombe sur une redirection et classe la page en « Page avec redirection » au lieu de l'indexer.
+// On réécrit donc toutes les adresses internes vers leur forme finale, dans les pages et dans sitemap.xml.
+{
+  const clean = (u) => {
+    const m = u.match(/^([^?#]*?)(index)?\.html([?#].*)?$/);
+    if (!m) return u;
+    if (m[2]) return (m[1] || './') + (m[3] || '');   // …/index.html → …/
+    return m[1] + (m[3] || '');                       // …/page.html → …/page
+  };
+  const isInternal = (u) => !/^(?:[a-z][a-z0-9+.-]*:|\/\/|#)/i.test(u) || u.startsWith(SITE_URL + '/');
+  const fix = (h) => h
+    .replace(/\b(href|content)="([^"]*)"/g, (all, a, u) => (isInternal(u) ? `${a}="${clean(u)}"` : all))
+    .replace(new RegExp(SITE_URL.replace(/[.]/g, '\\.') + '/[^"\'\\s<>]*\\.html(?=["\'\\s<>#?])', 'g'), clean);
+  const walkSite = (d) => fs.readdirSync(d, { withFileTypes: true }).flatMap(e => e.isDirectory() ? walkSite(path.join(d, e.name)) : [path.join(d, e.name)]);
+  let n = 0;
+  for (const f of [...walkSite('site').filter(f => f.endsWith('.html')), 'site/sitemap.xml']) {
+    const h = fs.readFileSync(f, 'utf8');
+    const out = fix(h);
+    if (out !== h) { fs.writeFileSync(f, out); n++; }
+  }
+  console.log(`Adresses sans .html : ${n} fichiers mis à jour`);
+}

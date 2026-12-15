@@ -79,8 +79,8 @@ ${navItems.map(([s, label]) => `      <a href="${link(s)}">${esc(label)}</a>`).j
       const vars = {
         lang: code, dir: RTL.has(code) ? 'rtl' : 'ltr', brand: esc(BRAND), base, site_url: SITE_URL, slug: tool.slug,
         canonical: urlFor(code), alternates, jsonld, redirect: code === 'en' ? redirect : '',
-        header, footer, moretools, fmt: tool.fmt || '', video: videoSection(tool.video, code, base),
-        landing: L ? landingSection(L, ui, null) : '', faq: faqSection(d.faq_title, faqItems), i18njson: JSON.stringify(jsKeys).replace(/</g, '\\u003c'),
+        header, footer, moretools, fmt: tool.fmt || '',
+        video: videoSection(tool.video, code, base), landing: L ? landingSection(L, ui, null) : '', faq: faqSection(d.faq_title, faqItems), i18njson: JSON.stringify(jsKeys).replace(/</g, '\\u003c'),
       };
       const html = tpl.replace(/\{\{(\w+)\}\}/g, (_, key) => {
         if (key in vars) return vars[key];

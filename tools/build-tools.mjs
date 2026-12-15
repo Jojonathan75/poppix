@@ -3,11 +3,11 @@
 // Anglais : site/<outil>/index.html ; autres langues : site/<code>/<outil>/index.html
 import fs from 'node:fs';
 import path from 'node:path';
-import { LANDINGS, landingLangs, landingSection, faqSection, faqLd, ldScript, moreToolsSection } from './seo.mjs';
+import { LANDINGS, landingLangs, landingSection, faqSection, faqLd, ldScript, moreToolsSection, videoSection, videoLd } from './seo.mjs';
 
 export const TOOLS = [
-  { slug: 'compress-image', tpl: 'src/tools/compress-image.html', key: 'ci', nav: 'nav_compress_img', desc: 'tool_img_d' },
-  { slug: 'compress-pdf', tpl: 'src/tools/compress-pdf.html', key: 'cp', nav: 'nav_compress_pdf', desc: 'tool_pdf_d' },
+  { slug: 'compress-image', tpl: 'src/tools/compress-image.html', key: 'ci', nav: 'nav_compress_img', desc: 'tool_img_d', video: 'ci' },
+  { slug: 'compress-pdf', tpl: 'src/tools/compress-pdf.html', key: 'cp', nav: 'nav_compress_pdf', desc: 'tool_pdf_d', video: 'cp' },
 ];
 
 export function buildTools({ ORDER, RTL, HREFLANG, dicts, BRAND, SITE_URL, esc, LTEXTS }) {
@@ -18,7 +18,7 @@ export function buildTools({ ORDER, RTL, HREFLANG, dicts, BRAND, SITE_URL, esc, 
   // Outils de base + pages d'atterrissage construites sur le compresseur d'images (JPEG, PNG, WebP)
   const pages = [
     ...TOOLS.map(t => ({ ...t, langs: ORDER })),
-    ...LANDINGS.filter(l => l.kind === 'ci').map(l => ({ slug: l.slug, tpl: 'src/tools/compress-image.html', key: 'ci', nav: 'nav_compress_img', fmt: l.preset, landing: true, parent: 'compress-image', langs: landingLangs(LTEXTS, ORDER, l.slug) })),
+    ...LANDINGS.filter(l => l.kind === 'ci').map(l => ({ slug: l.slug, tpl: 'src/tools/compress-image.html', key: 'ci', nav: 'nav_compress_img', video: 'ci', fmt: l.preset, landing: true, parent: 'compress-image', langs: landingLangs(LTEXTS, ORDER, l.slug) })),
   ];
   for (const tool of pages) {
     const tpl = fs.readFileSync(tool.tpl, 'utf8');
@@ -72,6 +72,7 @@ ${navItems.map(([s, label]) => `      <a href="${link(s)}">${esc(label)}</a>`).j
         { '@context': 'https://schema.org', '@type': 'WebApplication', name: `${BRAND} · ${L ? L.name : d[tool.nav]}`, url: urlFor(code), applicationCategory: 'MultimediaApplication', operatingSystem: 'Any', browserRequirements: 'Requires JavaScript and WebAssembly', inLanguage: code, isAccessibleForFree: true, offers: { '@type': 'Offer', price: '0', priceCurrency: 'USD' }, description: d[`${k}_meta_desc`] },
         faqLd(faqItems),
         { '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [{ '@type': 'ListItem', position: 1, name: BRAND, item: `${SITE_URL}/${code === 'en' ? '' : code + '/'}` }, { '@type': 'ListItem', position: 2, name: L ? L.name : d[tool.nav], item: urlFor(code) }] },
+        videoLd(tool.video, SITE_URL),
       ];
       const jsonld = ldScript(ld);
       const jsKeys = Object.fromEntries(Object.entries(d).filter(([key]) => key.startsWith('tj_')));
@@ -79,7 +80,7 @@ ${navItems.map(([s, label]) => `      <a href="${link(s)}">${esc(label)}</a>`).j
         lang: code, dir: RTL.has(code) ? 'rtl' : 'ltr', brand: esc(BRAND), base, site_url: SITE_URL, slug: tool.slug,
         canonical: urlFor(code), alternates, jsonld, redirect: code === 'en' ? redirect : '',
         header, footer, moretools, fmt: tool.fmt || '',
-        landing: L ? landingSection(L, ui, null) : '', faq: faqSection(d.faq_title, faqItems), i18njson: JSON.stringify(jsKeys).replace(/</g, '\\u003c'),
+        video: videoSection(tool.video, code, base), landing: L ? landingSection(L, ui, null) : '', faq: faqSection(d.faq_title, faqItems), i18njson: JSON.stringify(jsKeys).replace(/</g, '\\u003c'),
       };
       const html = tpl.replace(/\{\{(\w+)\}\}/g, (_, key) => {
         if (key in vars) return vars[key];

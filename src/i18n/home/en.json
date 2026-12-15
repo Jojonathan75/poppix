@@ -1,0 +1,12 @@
+{
+  "guides_h": "Guides with real examples",
+  "guides_lead": "Each guide is tested on real photos with Poppix, including the cases where automatic cutouts fail and how to fix them.",
+  "guides_all": "See all 14 guides",
+  "notes_h": "Good to know before you start",
+  "notes": [
+    ["Where your photo goes", "Nowhere. The AI model is downloaded to your browser once (about 30 MB, or 80 MB for the high-precision model) and runs on your own device. You can check it: once the model is cached, turn off Wi-Fi and the cutout still works."],
+    ["What works best", "One clear subject that stands out from the background: a person, a pet, a product on a table. Good light and a sharp photo matter more than the camera."],
+    ["What is still hard", "Thin text in logos, glass and transparent objects, and subjects the same colour as the background. In those cases, expect to use the Restore brush or the eraser, and always check the result on a dark background."],
+    ["Why it is free", "Your device does the work, so each image costs us nothing to process. The site is paid for by ads, with no account, no watermark and no download limit."]
+  ]
+}

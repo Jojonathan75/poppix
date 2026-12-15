@@ -1,0 +1,12 @@
+{
+  "guides_h": "Guias com exemplos reais",
+  "guides_lead": "Cada guia foi testado com fotos reais no Poppix, incluindo os casos em que o recorte automático falha e como corrigi-los.",
+  "guides_all": "Ver os 14 guias",
+  "notes_h": "Bom saber antes de começar",
+  "notes": [
+    ["Para onde vai a sua foto", "Para lugar nenhum. O modelo de IA é baixado uma única vez no seu navegador (cerca de 30 MB, ou 80 MB para o modelo de alta precisão) e roda no seu próprio aparelho. Dá para conferir: com o modelo já em cache, desligue o Wi-Fi e o recorte continua funcionando."],
+    ["O que funciona melhor", "Um objeto principal claro, que se destaque do fundo: uma pessoa, um pet, um produto sobre uma mesa. Boa luz e uma foto nítida contam mais do que a câmera."],
+    ["O que ainda é difícil", "Texto fino em logotipos, vidro e objetos transparentes, e objetos da mesma cor do fundo. Nesses casos, conte com retoques no pincel Restaurar ou na borracha, e sempre confira o resultado sobre um fundo escuro."],
+    ["Por que é grátis", "O seu aparelho faz o trabalho, então processar cada imagem não nos custa nada. O site é mantido por anúncios, sem cadastro, sem marca d'água e sem limite de downloads."]
+  ]
+}

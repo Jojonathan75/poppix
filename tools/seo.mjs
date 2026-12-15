@@ -77,3 +77,46 @@ ${links.map(([h, t, s]) => `        <a class="tool-link" href="${rootRel}${h}"><
       </div>
     </section>`;
 }
+
+// ======= Tutoriels vidéo (YouTube, en anglais) =======
+// Une vidéo par outil : accueil et pages « détourage » → bg ; compression d'images → ci ; PDF → cp.
+// Façade légère : on affiche une miniature hébergée sur poppix.app (site/assets/video/<id>.webp)
+// et l'iframe youtube-nocookie.com n'est créée qu'au clic. Avant le clic, aucune requête vers YouTube/Google.
+// Textes affichés : src/i18n/video.json. Titre, date et durée réels (pour le balisage VideoObject) : ci-dessous.
+export const VIDEOS = {
+  bg: { id: 'G-e58XAFxKA', title: 'How to Remove the Background from an Image for Free (AI, No Sign-Up)', desc: 'Remove the background from any photo for free with AI: transparent PNG in one click. No sign-up, no watermark, no limit, full download.', duration: 'PT1M4S', time: '1:04', uploadDate: '2026-12-15' },
+  ci: { id: 'aTCCQX21l90', title: 'Make Any Image 69% Smaller in 3 Clicks (Free & Unlimited)', desc: 'Compress JPG, PNG, WEBP and AVIF images for free, in seconds, without losing visible quality. No sign-up, no watermark, no limit.', duration: 'PT52S', time: '0:52', uploadDate: '2026-12-15' },
+  cp: { id: 'vKymxpGofDc', title: 'How to Compress a PDF for Free (72 MB → 1.4 MB) / No Upload, Unlimited', desc: 'Reduce the size of a PDF for free so it fits in an email or an upload form. Text stays sharp and selectable. No sign-up, no watermark, no limit.', duration: 'PT1M1S', time: '1:01', uploadDate: '2026-12-15' },
+};
+const VTEXTS = JSON.parse(fs.readFileSync('src/i18n/video.json', 'utf8'));
+const vt = (code) => ({ ...VTEXTS.en, ...(VTEXTS[code] || {}) });
+
+// Script du lecteur : remplace la miniature par l'iframe au clic (une seule fois par page)
+const VIDEO_JS = `<script>if(!window.__ppxYt){window.__ppxYt=1;document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[data-yt]');if(!a||e.ctrlKey||e.metaKey||e.shiftKey)return;e.preventDefault();var f=document.createElement('iframe');f.src='https://www.youtube-nocookie.com/embed/'+a.getAttribute('data-yt')+'?autoplay=1&rel=0&hl='+(document.documentElement.lang||'en');f.title=a.getAttribute('data-title');f.allow='accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share';f.allowFullscreen=true;f.referrerPolicy='strict-origin-when-cross-origin';a.parentNode.replaceChild(f,a);f.focus()})}</script>`;
+
+// Lecteur seul (miniature cliquable + mention) : utilisé dans les guides via {{video bg}}
+// base : chemin relatif vers la racine du site
+export function videoPlayer(key, code, base) {
+  const v = VIDEOS[key], T = vt(code), t = T[key];
+  return `<div class="yt"><a class="yt-facade" href="https://www.youtube.com/watch?v=${v.id}" data-yt="${v.id}" data-title="${escH(t)}" target="_blank" rel="noopener" aria-label="${escH(T.play)} – ${escH(t)} (${v.time}, EN)">`
+    + `<img src="${base}assets/video/${v.id}.webp" width="960" height="540" alt="" loading="lazy" decoding="async">`
+    + `<span class="yt-play" aria-hidden="true"><svg viewBox="0 0 68 48" width="68" height="48"><rect width="68" height="48" rx="14" fill="currentColor"/><path d="M27 14v20l18-10z" fill="#fff"/></svg></span>`
+    + `<span class="yt-meta"><span class="yt-title">${escH(t)}</span><span class="yt-time">${v.time} · EN</span></span></a></div>`
+    + `<p class="yt-note">${escH(T.note)}</p>${VIDEO_JS}`;
+}
+
+// Section complète (titre + intro + lecteur), sous l'outil
+export function videoSection(key, code, base) {
+  const T = vt(code);
+  return `    <section class="video-block" id="video">
+      <h2 class="section-title">${escH(T.h)}</h2>
+      <p class="video-lead">${escH(T.lead)}</p>
+      ${videoPlayer(key, code, base)}
+    </section>`;
+}
+
+// Balisage schema.org VideoObject (Google : résultats vidéo)
+export const videoLd = (key, SITE_URL) => {
+  const v = VIDEOS[key];
+  return { '@context': 'https://schema.org', '@type': 'VideoObject', name: v.title, description: v.desc, thumbnailUrl: [`${SITE_URL}/assets/video/${v.id}.jpg`], uploadDate: v.uploadDate, duration: v.duration, embedUrl: `https://www.youtube.com/embed/${v.id}`, url: `https://www.youtube.com/watch?v=${v.id}`, inLanguage: 'en', isFamilyFriendly: true };
+};

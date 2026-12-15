@@ -3,7 +3,7 @@
 // L'anglais est à la racine (site/index.html), les autres langues dans site/<code>/index.html.
 import fs from 'node:fs';
 import path from 'node:path';
-import { LANDINGS, loadLandingTexts, landingLangs, landingSection, faqSection, faqLd, ldScript, moreToolsSection } from './seo.mjs';
+import { LANDINGS, loadLandingTexts, landingLangs, landingSection, faqSection, faqLd, ldScript, moreToolsSection, videoSection, videoPlayer, videoLd } from './seo.mjs';
 
 // ======= À RÉGLER =======
 const BRAND = 'Poppix';                        // nom du site
@@ -62,6 +62,7 @@ function renderMain(code, { slug = '', L = null, preset = '', langs = ORDER, gui
   const ld = [
     { '@context': 'https://schema.org', '@type': 'WebApplication', name: L ? `${BRAND} · ${L.name}` : BRAND, url: url(code), applicationCategory: 'MultimediaApplication', operatingSystem: 'Any', browserRequirements: 'Requires JavaScript and WebAssembly', inLanguage: code, isAccessibleForFree: true, offers: { '@type': 'Offer', price: '0', priceCurrency: 'USD' }, description: dd.meta_desc },
     faqLd(faqItems),
+    videoLd('bg', SITE_URL),
   ];
   if (!slug) ld.push({ '@context': 'https://schema.org', '@type': 'WebSite', name: BRAND, url: url(code), inLanguage: code }, { '@context': 'https://schema.org', '@type': 'Organization', name: BRAND, url: `${SITE_URL}/`, logo: `${SITE_URL}/assets/icon-512.png` });
   else ld.push({ '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [{ '@type': 'ListItem', position: 1, name: BRAND, item: urlFor(code) }, { '@type': 'ListItem', position: 2, name: L.name, item: url(code) }] });
@@ -71,6 +72,7 @@ function renderMain(code, { slug = '', L = null, preset = '', langs = ORDER, gui
     canonical: url(code), alternates: altLinks(langs, url), jsonld: ldScript(ld), preset,
     redirect: code === 'en' ? redirectTo(langs, slug ? `'../'+s+'/${slug}/'` : `s+'/'`) : '', langselect,
     landing: L ? landingSection(L, ui, guideHref) : '',
+    video: videoSection('bg', code, base),
     faq: faqSection(d.faq_title, faqItems),
     moretools: moreToolsSection({ code, d, texts: LTEXTS, current: slug, rootRel: home, ORDER }),
     i18njson: JSON.stringify(jsKeys).replace(/</g, '\\u003c'),
@@ -166,7 +168,7 @@ for (const src of walk('src/pages').filter(f => f.endsWith('.html'))) {
 <link rel="stylesheet" href="${base}assets/styles.css"></head>
 <body><header class="site-header"><a class="brand" href="${home}"><img class="brand-logo" src="${base}assets/logo-40.png" srcset="${base}assets/logo-80.png 2x" width="43" height="40" alt=""><span class="brand-name">${esc(BRAND)}</span></a><a class="btn btn-primary btn-sm page-cta" href="${home}">${esc(CTA[lang] || CTA.en)}</a></header>
 <main class="legal">
-${body.replace(/\{\{fig ([^|}]+)\|([^|}]+)(?:\|([^}]*))?\}\}/g, figure(base)).replace(/\{\{brand\}\}/g, esc(BRAND)).replace(/\{\{base\}\}/g, base).replace(/\{\{source\}\}/g, `<a href="${esc(SOURCE_URL)}">${esc(SOURCE_URL)}</a>`)}
+${body.replace(/\{\{fig ([^|}]+)\|([^|}]+)(?:\|([^}]*))?\}\}/g, figure(base)).replace(/\{\{video (\w+)\}\}/g, (_, k) => videoPlayer(k, lang, base)).replace(/\{\{brand\}\}/g, esc(BRAND)).replace(/\{\{base\}\}/g, base).replace(/\{\{source\}\}/g, `<a href="${esc(SOURCE_URL)}">${esc(SOURCE_URL)}</a>`)}
 </main>
 <footer class="site-footer"><p>© ${new Date().getFullYear()} ${esc(BRAND)}</p><nav>${foot}</nav><a class="alt-badge" href="https://alternativeto.net/software/poppix/about/?utm_source=badge&amp;utm_medium=referral" target="_blank" rel="noopener"><img src="https://alternativeto.net/static/badges/badge-compact-color.svg" alt="Poppix | AlternativeTo" width="124" height="40" loading="lazy"></a></footer>
 </body></html>

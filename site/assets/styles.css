@@ -336,6 +336,23 @@ body:has(.editor:not([hidden])) .toast { top: 70px; bottom: auto; }
 .landing-guide a { color: var(--accent); font-weight: 650; text-decoration: none; }
 .landing-guide a:hover { text-decoration: underline; }
 
+/* ---------- Tutoriel vidéo (façade YouTube : l'iframe n'est chargée qu'au clic) ---------- */
+.video-block { max-width: 820px; padding: 24px 0 56px; }
+.video-lead { color: var(--ink-2); font-size: 17px; margin: -8px 0 18px; }
+.yt { position: relative; aspect-ratio: 16 / 9; border-radius: var(--radius); overflow: hidden; background: #000; box-shadow: var(--shadow); margin: 8px 0 10px; }
+.yt iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
+.yt-facade { position: absolute; inset: 0; display: block; color: #fff; text-decoration: none; }
+.yt-facade img { width: 100%; height: 100%; object-fit: cover; }
+.yt-play { position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); color: var(--accent); filter: drop-shadow(0 4px 14px rgba(0,0,0,.35)); transition: transform .15s ease; }
+.yt-play svg { display: block; }
+.yt-facade:hover .yt-play, .yt-facade:focus-visible .yt-play { transform: translate(-50%, -50%) scale(1.08); }
+.yt-facade:focus-visible { outline: 3px solid var(--accent); outline-offset: -3px; }
+.yt-meta { position: absolute; left: 0; right: 0; bottom: 0; display: flex; justify-content: space-between; align-items: flex-end; gap: 12px; padding: 28px 16px 12px; background: linear-gradient(transparent, rgba(0,0,0,.72)); font-size: 15px; font-weight: 650; }
+.yt-time { flex: none; font-size: 13px; background: rgba(0,0,0,.6); border-radius: 6px; padding: 2px 7px; }
+.yt-note { color: var(--ink-3); font-size: 13px; margin: 0; }
+.legal .yt { margin-top: 20px; }
+@media (max-width: 560px) { .yt-title { display: none; } .yt-meta { justify-content: flex-end; } .yt-play svg { width: 54px; height: 38px; } }
+
 /* Illustrations des guides */
 .legal figure { margin: 24px 0; }
 .legal figure img { display: block; width: 100%; height: auto; border-radius: 12px; border: 1px solid var(--line, #e6e2da); background: #fff; }

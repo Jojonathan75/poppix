@@ -83,10 +83,11 @@ ${links.map(([h, t, s]) => `        <a class="tool-link" href="${rootRel}${h}"><
 // Façade légère : on affiche une miniature hébergée sur poppix.app (site/assets/video/<id>.webp)
 // et l'iframe youtube-nocookie.com n'est créée qu'au clic. Avant le clic, aucune requête vers YouTube/Google.
 // Textes affichés : src/i18n/video.json. Titre, date et durée réels (pour le balisage VideoObject) : ci-dessous.
+// uploadDate : ISO 8601 complet AVEC fuseau horaire (exigé par Google). Date de mise en ligne : 15/12/2026, heure approximative.
 export const VIDEOS = {
-  bg: { id: 'G-e58XAFxKA', title: 'How to Remove the Background from an Image for Free (AI, No Sign-Up)', desc: 'Remove the background from any photo for free with AI: transparent PNG in one click. No sign-up, no watermark, no limit, full download.', duration: 'PT1M4S', time: '1:04', uploadDate: '2026-12-15' },
-  ci: { id: 'aTCCQX21l90', title: 'Make Any Image 69% Smaller in 3 Clicks (Free & Unlimited)', desc: 'Compress JPG, PNG, WEBP and AVIF images for free, in seconds, without losing visible quality. No sign-up, no watermark, no limit.', duration: 'PT52S', time: '0:52', uploadDate: '2026-12-15' },
-  cp: { id: 'vKymxpGofDc', title: 'How to Compress a PDF for Free (72 MB → 1.4 MB) / No Upload, Unlimited', desc: 'Reduce the size of a PDF for free so it fits in an email or an upload form. Text stays sharp and selectable. No sign-up, no watermark, no limit.', duration: 'PT1M1S', time: '1:01', uploadDate: '2026-12-15' },
+  bg: { id: 'G-e58XAFxKA', title: 'How to Remove the Background from an Image for Free (AI, No Sign-Up)', desc: 'Remove the background from any photo for free with AI: transparent PNG in one click. No sign-up, no watermark, no limit, full download.', duration: 'PT1M4S', time: '1:04', uploadDate: '2026-12-15T12:00:00+01:00' },
+  ci: { id: 'aTCCQX21l90', title: 'Make Any Image 69% Smaller in 3 Clicks (Free & Unlimited)', desc: 'Compress JPG, PNG, WEBP and AVIF images for free, in seconds, without losing visible quality. No sign-up, no watermark, no limit.', duration: 'PT52S', time: '0:52', uploadDate: '2026-12-15T12:00:00+01:00' },
+  cp: { id: 'vKymxpGofDc', title: 'How to Compress a PDF for Free (72 MB → 1.4 MB) / No Upload, Unlimited', desc: 'Reduce the size of a PDF for free so it fits in an email or an upload form. Text stays sharp and selectable. No sign-up, no watermark, no limit.', duration: 'PT1M1S', time: '1:01', uploadDate: '2026-12-15T12:00:00+01:00' },
 };
 const VTEXTS = JSON.parse(fs.readFileSync('src/i18n/video.json', 'utf8'));
 const vt = (code) => ({ ...VTEXTS.en, ...(VTEXTS[code] || {}) });
